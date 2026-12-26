@@ -1,7 +1,7 @@
 # Administrative Quality Ranking of Indian Universities 2026
 
 > [!WARNING]
-> **Disclaimer.** This is an independent data-driven analysis, not an official ranking. Do not use it for formal rankings, admission or counselling decisions, hiring, funding, accreditation or any other official purpose. [Read the full disclaimer](../DISCLAIMER.md).
+> **Disclaimer.** This is an independent data-driven analysis, not an official ranking. Do not use it for formal rankings, admission or counselling decisions, hiring, funding, accreditation or any other official purpose. Students should not use the ranking tables to make admission decisions. Use the insights together with feedback from several other sources. [Read the full disclaimer](../DISCLAIMER.md).
 
 This study looks at who leads India's universities, how open they are, how they earn, and what their research and inventions add up to. It covers 1,470 universities and national institutes and ranks 356 of them. It is an independent data-driven ranking, not an official one.
 

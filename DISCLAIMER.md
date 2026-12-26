@@ -14,9 +14,15 @@ Do not use this analysis for:
 - publicity or advertising by an institution
 - any other official or legal purpose
 
-## Before choosing a course or an institution
+## Students: do not choose a college from these tables
 
-This is not advice to students or parents. Check the official admission authority, the regulator and the institution itself.
+**Students should not use the ranking tables to make admission decisions.** Make an informed decision instead. Use the insights here together with feedback from several other sources, such as:
+
+- current students and alumni
+- teachers and career advisers
+- a visit to the campus
+- the institution itself
+- the official admission authority and the regulator
 
 ## The data can be wrong
 

@@ -1,7 +1,7 @@
 # Standing of every Keralam college
 
 > [!WARNING]
-> **Disclaimer.** This is an independent data-driven analysis, not an official ranking. Do not use it for formal rankings, admission or counselling decisions, hiring, funding, accreditation or any other official purpose. [Read the full disclaimer](../DISCLAIMER.md).
+> **Disclaimer.** This is an independent data-driven analysis, not an official ranking. Do not use it for formal rankings, admission or counselling decisions, hiring, funding, accreditation or any other official purpose. Students should not use the ranking tables to make admission decisions. Use the insights together with feedback from several other sources. [Read the full disclaimer](../DISCLAIMER.md).
 
 This page lists all 130 rated engineering colleges affiliated to Kerala Technological University (KTU), then the institutions outside that list. The same table is in the [CSV file](csv/38-keralam-college-standings.csv) and on pages 30 to 34 of the [report](../reports/academic-quality-ranking-framework-2026.pdf).
 

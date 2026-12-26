@@ -1,7 +1,7 @@
 # Ratings of Indian colleges and universities 2026
 
 > [!WARNING]
-> **Disclaimer.** This is an independent data-driven analysis, not an official ranking. Do not use it for formal rankings, admission or counselling decisions, hiring, funding, accreditation or any other official purpose. [Read the full disclaimer](DISCLAIMER.md).
+> **Disclaimer.** This is an independent data-driven analysis, not an official ranking. Do not use it for formal rankings, admission or counselling decisions, hiring, funding, accreditation or any other official purpose. Students should not use the ranking tables to make admission decisions. Use the insights together with feedback from several other sources. [Read the full disclaimer](DISCLAIMER.md).
 
 This repository holds two independent data-driven rankings of higher education in India, with a closer look at Keralam. It has the illustrated reports, the data behind them, and an explanation of how every score is worked out. The figures are as of December 2026.
 
