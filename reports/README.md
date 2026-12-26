@@ -1,0 +1,7 @@
+# Reports
+
+> [!WARNING]
+> **Disclaimer.** This is an independent data-driven analysis, not an official ranking. Do not use it for formal rankings, admission or counselling decisions, hiring, funding, accreditation or any other official purpose. [Read the full disclaimer](../DISCLAIMER.md).
+
+- [Academic Quality Ranking Framework 2026 (Keralam Focus)](academic-quality-ranking-framework-2026.pdf), 58 pages. [How it works](../academic-quality-framework-2026/README.md)
+- [Administrative Quality Ranking of Indian Universities 2026](administrative-quality-ranking-2026.pdf), 45 pages. [How it works](../administrative-quality-ranking-2026/README.md)

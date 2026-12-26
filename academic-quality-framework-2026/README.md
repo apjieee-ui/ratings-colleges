@@ -1,8 +1,11 @@
 # Academic Quality Ranking Framework 2026 (Keralam Focus)
 
+> [!WARNING]
+> **Disclaimer.** This is an independent data-driven analysis, not an official ranking. Do not use it for formal rankings, admission or counselling decisions, hiring, funding, accreditation or any other official purpose. [Read the full disclaimer](../DISCLAIMER.md).
+
 This study rates engineering colleges, research institutions, subjects, innovation and postgraduate programmes. It is an independent data-driven ranking. It is not an official one, and its weights are a judgement.
 
-[Read the illustrated report (57 pages)](../reports/academic-quality-ranking-framework-2026.pdf) or open the [Excel workbook](Academic%20Quality%20Ranking%20Framework%202026%20%28Keralam%20Focus%29.xlsx), where changing a weight updates the scores that depend on it.
+[Read the illustrated report (58 pages)](../reports/academic-quality-ranking-framework-2026.pdf) or open the [Excel workbook](Academic%20Quality%20Ranking%20Framework%202026%20%28Keralam%20Focus%29.xlsx), where changing a weight updates the scores that depend on it.
 
 ## How a college score is built
 
@@ -28,7 +31,14 @@ This study rates engineering colleges, research institutions, subjects, innovati
 
 The India list uses the same eleven weights, with some different evidence. Its [method table](csv/05-india-rating-method.csv) explains how entrance ranks from different states are compared.
 
-**Bands:** A is 50 or more, B is 40 to 50, C is 28 to 40, D is 18 to 28, and E is below 18. A low band can also mean that little evidence was found.
+**Bands**
+
+| List | A | B | C | D | E |
+| --- | --- | --- | --- | --- | --- |
+| Keralam colleges | 50 or more | 40 to 50 | 28 to 40 | 18 to 28 | Below 18 |
+| India | 55 or more | 42 to 55 | 30 to 42 | 20 to 30 | Below 20 |
+
+A low band can also mean that little evidence was found.
 
 ## Worked example: College of Engineering Trivandrum (CET)
 
@@ -78,6 +88,7 @@ In the tables, "My setting" marks a value the authors chose. "Your rule" marks t
 
 | File | What it holds | Rows |
 | --- | --- | --- |
+| [00-disclaimer.csv](csv/00-disclaimer.csv) | What this analysis must not be used for | 6 |
 | [01-college-ratings.csv](csv/01-college-ratings.csv) | 130 engineering colleges in Keralam, with the score, band and eleven measures | 130 |
 | [02-eri-ratings.csv](csv/02-eri-ratings.csv) | The same colleges rated 1 to 5 against international benchmarks | 130 |
 | [03-india-engineering-ratings.csv](csv/03-india-engineering-ratings.csv) | 490 engineering institutions across India | 490 |

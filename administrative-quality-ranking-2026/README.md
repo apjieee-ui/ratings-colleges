@@ -1,8 +1,11 @@
 # Administrative Quality Ranking of Indian Universities 2026
 
+> [!WARNING]
+> **Disclaimer.** This is an independent data-driven analysis, not an official ranking. Do not use it for formal rankings, admission or counselling decisions, hiring, funding, accreditation or any other official purpose. [Read the full disclaimer](../DISCLAIMER.md).
+
 This study looks at who leads India's universities, how open they are, how they earn, and what their research and inventions add up to. It covers 1,470 universities and national institutes and ranks 356 of them. It is an independent data-driven ranking, not an official one.
 
-[Read the illustrated report (44 pages)](../reports/administrative-quality-ranking-2026.pdf) or open the [Excel workbook](Administrative%20Quality%20Ranking%20of%20Indian%20Universities%202026.xlsx), where changing a weight in the Method tab updates every score and rank.
+[Read the illustrated report (45 pages)](../reports/administrative-quality-ranking-2026.pdf) or open the [Excel workbook](Administrative%20Quality%20Ranking%20of%20Indian%20Universities%202026.xlsx), where changing a weight in the Method tab updates every score and rank.
 
 ## How the score is built
 
@@ -65,6 +68,7 @@ Files named "first study" keep an earlier ranking of 117 institutions, which use
 
 | File | What it holds | Rows |
 | --- | --- | --- |
+| [00-disclaimer.csv](csv/00-disclaimer.csv) | What this analysis must not be used for | 6 |
 | [01-all-universities.csv](csv/01-all-universities.csv) | 1,470 institutions, with ranks, scores, parts and marks | 1,470 |
 | [02-data-returns.csv](csv/02-data-returns.csv) | Income, costs, patents and students from 528 published returns, with a link to each | 528 |
 | [03-worked-example.csv](csv/03-worked-example.csv) | The University of Calicut score, step by step | 17 |
