@@ -1,0 +1,118 @@
+Rank,University,Type,Head of institution,Score /100,Head: research record,Head: recognition,Continuity in office,Administrative openness,h-index of the head,Subject group,Recognition found,Registrar,Why not ranked,h-index in Scopus,h-index in OpenAlex,h-index in Google Scholar,h-index source used
+1,IIT Hyderabad,National institute,Regular,95,100,100,100,80,76,Science,World Academy of Sciences fellow; Bhatnagar Prize,Regular,,76,80,,Scopus
+1,IIT Kharagpur,National institute,Regular,95,100,100,100,80,64,Science,National academy fellow; Bhatnagar and Infosys prizes,Regular,,,64,72,OpenAlex
+3,IIT Roorkee,National institute,Regular,88,100,70,100,70,74,Science,National academy fellow,Not found,,74,77,,Scopus
+4,"Birla Institute of Technology and Science, Pilani",Private or deemed university,Regular,85.5,76.6666666667,100,100,70,46,Science,National academy fellow; Bhatnagar and Infosys prizes,Regular,,46,46,52,Scopus
+5,Maharaja Sayajirao University of Baroda,State university,Regular,85.25,100,35,100,80,70,Science,Learned society fellow,Not found,,70,71,,Scopus
+6,IIT Delhi,National institute,Regular,84,70,70,100,90,42,Science,National academy fellow,Not found,,42,46,,Scopus
+7,Sri Venkateswara University,State university,Regular,81,93.3333333333,70,100,50,56,Science,National academy fellow,Regular,,56,59,,Scopus
+8,University of Burdwan,State university,Regular,78.5,53.3333333333,100,100,70,32,Science,National academy fellow; Bhatnagar Prize,Regular,,32,31,,Scopus
+9,Guru Gobind Singh Indraprastha University,State university,Regular,77.5,33.3333333333,100,100,90,20,Science,National academy of medicine fellow; Padma Shri,Regular,,20,28,,Scopus
+10,IIT Kanpur,National institute,Regular,75,33.3333333333,100,100,80,20,Science,Fellow of the Royal Society; Infosys Prize,Regular,,20,25,27,Scopus
+11,Indian Institute of Science,National institute,Regular,73.5,60,70,100,60,36,Science,National academy fellow,Regular,,36,31,34,Scopus
+12,University of Calcutta,State university,Regular,73,93.3333333333,0,100,60,56,Science,None found,Regular,,56,59,77,Scopus
+13,Visva-Bharati University,Central university,Regular,71,70,0,100,80,42,Science,None found,Regular,,42,48,,Scopus
+14,Savitribai Phule Pune University,State university,Regular,68.2,76.6666666667,0,84,80,46,Science,None found,In charge,,46,47,,Scopus
+15,Panjab University,State university,Regular,67.25,40,35,100,80,24,Science,Learned society fellow,Not found,,4,24,,OpenAlex
+15,Pondicherry University,Central university,Regular,67.25,48.3333333333,35,100,70,29,Science,Learned society fellow,Not found,,29,28,,Scopus
+17,IIT Palakkad,National institute,Regular,65,58.3333333333,0,100,70,35,Science,None found,Regular,,35,35,39,Scopus
+17,Shivaji University,State university,Regular,65,50,0,100,80,30,Science,None found,Not found,,30,33,,Scopus
+19,Jadavpur University,State university,Regular,64,63.3333333333,0,100,60,38,Science,None found,Not found,,38,41,,Scopus
+19,University of Mumbai,State university,Regular,64,38.3333333333,0,100,90,23,Science,None found,Regular,,23,30,,Scopus
+21,University of Jammu,State university,Regular,63.5,36.6666666667,0,100,90,22,Science,None found,Regular,,22,25,,Scopus
+21,University of Lucknow,State university,Regular,63.5,45,0,100,80,27,Science,None found,Regular,,27,28,,Scopus
+23,SRM Institute of Science and Technology,Private or deemed university,Regular,63,76.6666666667,0,100,40,46,Science,None found,Not found,,,46,,OpenAlex
+24,Central University of Jammu,Central university,Regular,62.5,33.3333333333,0,100,90,20,Science,None found,Regular,,20,31,,Scopus
+24,University of Delhi,Central university,Regular,62.5,33.3333333333,0,100,90,20,Science,None found,Regular,,20,34,,Scopus
+26,University of Calicut,"State university, Keralam",Regular,62,31.6666666667,0,100,90,19,Science,None found,Regular,,19,21,,Scopus
+27,Amrita Vishwa Vidyapeetham,Private or deemed university,Regular,61.25,45,35,100,50,27,Science,Learned society fellow,Regular,,27,14,,Scopus
+28,Ashoka University,Private or deemed university,Regular,60.7,44,0,100,70,11,Humanities and social,None found,Not found,,11,14,,Scopus
+29,IIT Bombay,National institute,Regular,60.5,43.3333333333,0,100,70,26,Science,None found,Not found,,26,29,31,Scopus
+30,Banaras Hindu University,Central university,Regular,60,25,0,100,90,15,Science,None found,Regular,,15,15,,Scopus
+31,IIT Madras,National institute,Regular,59.5,33.3333333333,30,100,60,20,Science,Padma Shri,Regular,,20,19,,Scopus
+32,Maharshi Dayanand University,State university,Regular,59,30,0,100,80,18,Science,None found,Not found,,18,18,,Scopus
+33,North Eastern Hill University,Central university,Acting or in charge,58.8,53.3333333333,70,32.6666666667,90,32,Science,National academy fellow,In charge,,32,36,,Scopus
+34,Central University of Punjab,Central university,Acting or in charge,58.6,71.6666666667,0,48.6666666667,90,43,Science,None found,Regular,,43,45,,Scopus
+35,IIT Guwahati,National institute,Regular,58,18.3333333333,0,100,90,11,Science,None found,Not found,,11,11,11,Scopus
+36,Central University of Gujarat,Central university,Regular,57.4,24,0,84,100,6,Humanities and social,None found,In charge,,6,11,,Scopus
+37,Mizoram University,Central university,Regular,57.2,31.6666666667,0,84,90,19,Science,None found,In charge,,19,18,,Scopus
+38,Andhra University,State university,Regular,56.5,38.3333333333,0,100,60,23,Science,None found,Regular,,23,24,,Scopus
+38,Central University of Karnataka,Central university,Regular,56.5,21.6666666667,0,100,80,13,Science,None found,Regular,,13,14,,Scopus
+38,Chandigarh University,Private or deemed university,Regular,56.5,46.6666666667,0,100,50,28,Science,None found,Regular,,28,22,,Scopus
+38,Lovely Professional University,Private or deemed university,Regular,56.5,30,0,100,70,18,Science,None found,Regular,,18,22,,Scopus
+42,Guru Ghasidas Vishwavidyalaya,Central university,Regular,56.2,4,0,100,100,1,Humanities and social,None found,Regular,,1,5,,Scopus
+43,Central University of Haryana,Central university,Acting or in charge,55.6,61.6666666667,0,48.6666666667,90,37,Science,None found,Regular,,37,,,Scopus
+44,Ahmedabad University,Private or deemed university,Regular,55.5,60,0,100,30,15,Humanities and social,None found,Not found,,,15,,OpenAlex
+44,Central University of Kerala,Central university,Regular,55.5,10,0,100,90,6,Science,None found,Regular,,6,11,,Scopus
+46,Assam University,Central university,Regular,54.9,8,0,100,90,2,Humanities and social,None found,Not found,,2,2,,Scopus
+47,O. P. Jindal Global University,Private or deemed university,Regular,54.6,32,0,100,60,8,Humanities and social,None found,Regular,,,8,,OpenAlex
+48,"Amity University, Noida",Private or deemed university,Regular,54.3,56,0,100,30,14,Humanities and social,None found,Not found,,14,16,,Scopus
+49,Dibrugarh University,State university,Regular,54,13.3333333333,0,100,80,8,Science,None found,Not found,,8,9,,Scopus
+49,Osmania University,State university,Regular,54,13.3333333333,0,100,80,8,Science,None found,Regular,,8,9,,Scopus
+51,Gauhati University,State university,Regular,53.6,12,0,100,80,3,Humanities and social,None found,Regular,,3,2,,Scopus
+52,"Kerala University of Digital Sciences, Innovation and Technology","State university, Keralam",Regular,52.3,16,0,100,70,4,Humanities and social,None found,Not found,,4,5,,Scopus
+53,University of Kashmir,State university,Regular,51.2,4,0,100,80,1,Humanities and social,None found,Regular,,1,2,,Scopus
+54,Central University of Rajasthan,Central university,Regular,51,3.33333333333,0,100,80,2,Science,None found,Regular,,2,6,,Scopus
+54,KIIT University,Private or deemed university,Regular,51,20,0,100,60,12,Science,None found,Not found,,12,11,,Scopus
+56,Vellore Institute of Technology,Private or deemed university,Regular,50.5,26.6666666667,0,100,50,16,Science,None found,Regular,,16,17,,Scopus
+57,Central University of Himachal Pradesh,Central university,Regular,50,0,0,100,80,0,Humanities and social,None found,Regular,,0,3,,Scopus
+58,Jawaharlal Nehru University,Central university,Regular,49.9,8,0,100,70,2,Humanities and social,None found,Regular,,2,3,,Scopus
+58,Thapar Institute of Engineering and Technology,Private or deemed university,Regular,49.9,8,0,100,70,2,Humanities and social,None found,Not found,,,2,,OpenAlex
+58,Utkal University,State university,Regular,49.9,8,0,100,70,2,Humanities and social,None found,Regular,,2,2,,Scopus
+61,Guru Nanak Dev University,State university,Regular,48.7,4,0,100,70,1,Humanities and social,None found,Regular,,1,5,,Scopus
+61,University of Allahabad,Central university,Regular,48.7,4,0,100,70,1,Humanities and social,None found,Regular,,1,3,,Scopus
+63,Indira Gandhi National Open University,Central university,Regular,47.3,16,0,100,50,4,Humanities and social,None found,Not found,,4,6,,Scopus
+64,Central University of Kashmir,Central university,Regular,46.5,21.6666666667,0,100,40,13,Science,None found,Not found,,13,5,,Scopus
+64,Siksha 'O' Anusandhan,Private or deemed university,Regular,46.5,21.6666666667,0,100,40,13,Science,None found,Regular,,,13,,OpenAlex
+66,Shiv Nadar University,Private or deemed university,Regular,46.1,12,0,100,50,3,Humanities and social,None found,Regular,,3,8,,Scopus
+67,Central University of Jharkhand,Central university,Acting or in charge,45.6,28.3333333333,0,48.6666666667,90,17,Science,None found,Regular,,17,17,,Scopus
+68,Cochin University of Science and Technology,"State university, Keralam",Acting or in charge,42.8,35,0,32.6666666667,90,21,Science,None found,In charge,,21,21,,Scopus
+69,Azim Premji University,Private or deemed university,Regular,41.1,12,0,100,30,3,Humanities and social,None found,Not found,,3,5,,Scopus
+69,Central University of Tamil Nadu,Central university,Acting or in charge,41.1,21.6666666667,0,48.6666666667,80,13,Science,None found,Regular,,13,17,,Scopus
+71,Bharathidasan University,State university,Acting or in charge,39.3,31.6666666667,0,32.6666666667,80,19,Science,None found,In charge,,19,20,,Scopus
+72,Kerala Agricultural University,"State university, Keralam",Acting or in charge,38.1,3.33333333333,0,48.6666666667,90,2,Science,None found,Regular,,2,4,,Scopus
+73,Kannur University,"State university, Keralam",Acting or in charge,36.5,16.6666666667,0,30,90,10,Science,None found,Not found,,10,11,,Scopus
+74,Tezpur University,Central university,Acting or in charge,36.3,13.3333333333,0,32.6666666667,90,8,Science,None found,In charge,,8,10,,Scopus
+75,SASTRA University,Private or deemed university,Regular,36.2,4,0,100,20,1,Humanities and social,None found,Regular,,1,3,,Scopus
+76,University of Kerala,"State university, Keralam",Acting or in charge,33.9,8,0,30,90,2,Humanities and social,None found,Not found,,2,3,6,Scopus
+77,Kerala Veterinary and Animal Sciences University,"State university, Keralam",Acting or in charge,33.3,3.33333333333,0,32.6666666667,90,2,Science,None found,In charge,,2,,,Scopus
+78,Kerala University of Health Sciences,"State university, Keralam",Acting or in charge,33,13.3333333333,0,30,80,8,Science,None found,Not found,,8,12,,Scopus
+79,University of Madras,State university,Vacant,28,0,0,26.6666666667,80,,,Post vacant,Regular,,,,,
+80,Anna University,State university,Vacant,25.7,0,0,10.6666666667,90,,,Post vacant,In charge,,,,,
+81,Madurai Kamaraj University,State university,Vacant,20.7,0,0,10.6666666667,70,,,Post vacant,In charge,,,,,
+,APJ Abdul Kalam Technological University,"State university, Keralam",Regular,,26.6666666667,0,100,,16,Science,None found,Not found,The website could not be read well enough,16,19,,Scopus
+,Alagappa University,State university,Not confirmed,,,0,,80,,,None found,Regular,The head's papers could not be matched with confidence; head of institution not confirmed,,,,
+,Aligarh Muslim University,Central university,Regular,,,0,100,70,,,None found,Regular,The head's papers could not be matched with confidence,,,,
+,Annamalai University,State university,Acting or in charge,,10,0,30,,6,Science,None found,Not found,The website could not be read well enough,6,9,,Scopus
+,Babasaheb Bhimrao Ambedkar University,Central university,Regular,,20,0,100,,5,Humanities and social,None found,Not found,The website could not be read well enough,5,,,Scopus
+,Bangalore University,State university,Regular,,,0,100,,,,None found,Not found,The head's papers could not be matched with confidence; the website could not be read well enough,,,,
+,Bharathiar University,State university,Acting or in charge,,,0,48.6666666667,70,,,None found,Regular,The head's papers could not be matched with confidence,,,,
+,Central University of South Bihar,Central university,Regular,,,0,100,,,,None found,Not found,The head's papers could not be matched with confidence; the website could not be read well enough,,,,
+,Christ University,Private or deemed university,Regular,,,0,100,50,,,None found,Regular,The head's papers could not be matched with confidence,,,,
+,Delhi Technological University,State university,Regular,,40,0,100,,24,Science,None found,Not found,The website could not be read well enough,24,26,,Scopus
+,Dr. Hari Singh Gour University,Central university,Acting or in charge,,,0,48.6666666667,90,,,None found,Regular,The head's papers could not be matched with confidence,,,,
+,English and Foreign Languages University,Central university,Regular,,,0,100,,,,None found,Not found,The head's papers could not be matched with confidence; the website could not be read well enough,,,,
+,Gujarat University,State university,Regular,,,0,84,70,,,None found,In charge,The head's papers could not be matched with confidence,,,,
+,Hemwati Nandan Bahuguna Garhwal University,Central university,Regular,,,0,100,90,,,None found,Regular,The head's papers could not be matched with confidence,,,,
+,Himachal Pradesh University,State university,Regular,,73.3333333333,0,100,,44,Science,None found,Not found,The website could not be read well enough,44,,,Scopus
+,Institute of Chemical Technology,State university,Regular,,100,100,100,,99,Science,Indian and US national academy fellow,Not found,The website could not be read well enough,99,105,,Scopus
+,Jamia Hamdard,Private or deemed university,Regular,,35,0,100,,21,Science,None found,Not found,The website could not be read well enough,,21,,OpenAlex
+,Jamia Millia Islamia,Central university,Regular,,,0,100,80,,,None found,Regular,The head's papers could not be matched with confidence,,,,
+,Kerala University of Fisheries and Ocean Studies,"State university, Keralam",Acting or in charge,,31.6666666667,0,30,,19,Science,None found,Not found,The website could not be read well enough,19,20,,Scopus
+,Kurukshetra University,State university,Regular,,23.3333333333,0,100,,14,Science,None found,Not found,The website could not be read well enough,14,16,,Scopus
+,"Mahatma Gandhi University, Kottayam","State university, Keralam",Acting or in charge,,,0,48.6666666667,90,,,None found,Regular,The head's papers could not be matched with confidence,,,,
+,Manipal Academy of Higher Education,Private or deemed university,Regular,,40,0,100,,24,Science,None found,Not found,The website could not be read well enough,,24,,OpenAlex
+,Maulana Azad National Urdu University,Central university,Regular,,,30,100,90,,,Padma Shri,Regular,The head's papers could not be matched with confidence,,,,
+,National University of Advanced Legal Studies,"State university, Keralam",Regular,,,0,100,,,,None found,Not found,The head's papers could not be matched with confidence; the website could not be read well enough,,,,
+,Punjab Agricultural University,State university,Regular,,20,0,100,,12,Science,None found,Not found,The website could not be read well enough,12,,,Scopus
+,Punjabi University,State university,Regular,,,0,100,60,,,None found,Not found,The head's papers could not be matched with confidence,,,,
+,Sikkim University,Central university,Regular,,,0,100,80,,,None found,Regular,The head's papers could not be matched with confidence,,,,
+,Sree Sankaracharya University of Sanskrit,"State university, Keralam",Acting or in charge,,26.6666666667,0,30,,16,Science,None found,Not found,The website could not be read well enough,16,19,,Scopus
+,Sreenarayanaguru Open University,"State university, Keralam",Acting or in charge,,26.6666666667,0,48.6666666667,,16,Science,None found,Regular,The website could not be read well enough,16,20,,Scopus
+,Symbiosis International University,Private or deemed university,Regular,,,0,100,,,,None found,Not found,The head's papers could not be matched with confidence; the website could not be read well enough,,,,
+,Tamil Nadu Agricultural University,State university,Acting or in charge,,20,0,30,,12,Science,None found,Not found,The website could not be read well enough,12,16,,Scopus
+,Thunchath Ezhuthachan Malayalam University,"State university, Keralam",Acting or in charge,,,0,30,,,,None found,Not found,The head's papers could not be matched with confidence; the website could not be read well enough,,,,
+,Tripura University,Central university,Regular,,,0,100,80,,,None found,Not found,The head's papers could not be matched with confidence,,,,
+,University of Hyderabad,Central university,Acting or in charge,,,0,30,80,,,None found,Not found,The head's papers could not be matched with confidence,,,,
+,University of Mysore,State university,Regular,,63.3333333333,0,100,,38,Science,None found,Not found,The website could not be read well enough,38,39,,Scopus
+,University of Rajasthan,State university,Regular,,,0,100,,,,None found,Not found,The head's papers could not be matched with confidence; the website could not be read well enough,,,,

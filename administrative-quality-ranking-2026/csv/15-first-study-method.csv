@@ -1,0 +1,38 @@
+Setting,Value,What it means
+Weights,,
+Head: research record,0.3,"h-index of the vice-chancellor or director (Scopus where a matching author record was found, otherwise OpenAlex), against the yardstick for the subject group"
+Head: recognition,0.15,"100: top world academy, or national academy with a major national award. 70: Indian national academy. 35: learned society fellow. 30: civilian award alone. 0: none found in the public profiles checked"
+Continuity in office,0.3,"Is there a regular head, and a regular registrar"
+Administrative openness,0.25,"Ten things a university website should offer; see ""Website checks"""
+Total,1,Should be 100%
+Yardsticks,,
+"h-index for full marks, science",60,Close to the median of the world science heads in OpenAlex
+"h-index for full marks, humanities and social",25,My setting; these subjects publish and cite less
+Points for an acting head,30,My setting
+Points for a registrar in charge,40,My setting
+Share of continuity that depends on the head,0.733333333333,The rest depends on the registrar
+,,
+Read this before using the ranking,,
+"This is my own model, not an official ranking. The weights and yardsticks are my judgement. Change a yellow cell and the ranking recalculates.",,
+"It scores offices, not people. Heads change often, so a rank can change within weeks. Names of heads were read from university Wikipedia pages last edited between August and December 2026. Scopus, Google Scholar and the added websites were read on 26 December 2026.",,
+"An h-index measures published research, not how well a person runs a university. It is lower in mathematics, law, languages and home science than in chemistry or medicine.",,
+"A fellowship counts only if it appears on the university website, on Wikipedia or in an academy document that I could open. The academies' full rolls could not be searched, so some fellowships are missing.",,
+h-index sources: 84 heads were read from Scopus Preview. World heads and the Scopus gaps use OpenAlex. A Scopus record with a single paper was treated as no match. Panjab University uses OpenAlex because its Scopus record covers one posting only. Google Scholar is shown as a cross-check and is not used in the score.,,
+The Hierarchy tab describes how offices are arranged. It is not part of the score.,,
+"Website checks look for a link, not at the quality of what is behind it. ""Not found"" can mean that the page exists elsewhere on the site. Fifteen sites were read from the home page in a web browser; the rest also from inner pages.",,
+"Universities without enough evidence are listed but not ranked. That is a gap in the evidence, not a judgement on them.",,
+"Kannur, KUFOS and Sreenarayanaguru Open University are counted as acting. That is my reading of the minister's statement that only three of 15 Keralam universities had permanent heads.",,
+Registrars were scored only on whether the post is filled regularly. Retractions were not checked for individual heads.,,
+,,
+,,
+Research performance,,
+Weight: citation impact,0.35,"Average citations for the field and year, world = 1. 1,000 papers sampled for large universities; each paper is capped at 20"
+Weight: papers in the world top 10%,0.35,Share of papers among the 10% most cited in their field and year
+Weight: volume of strong papers,0.3,"Top-10% papers left after removing 100 papers for each retraction, on a log scale"
+Full marks: citation impact,2.4615,Median of the 30 world universities
+Full marks: top-10% share,0.249162248855,Median of the 30 world universities
+Full marks: strong papers,14911.1678242,Median of the 30 world universities
+"Research covers every subject, papers of 2021 to 2025 with up to 50 authors, from OpenAlex. Universities with fewer than 200 papers are not ranked. It is a separate ranking and does not change the administrative score.",,
+"The rank in engineering and science comes from the Academic Quality Ranking Framework 2026, which counts those subjects only and includes laboratories and colleges.",,
+A retraction does not prove wrongdoing.,,
+"Governing bodies: seats were counted from each university's own list. Officials are people serving in a government department by office; retired officials and nominees are not counted. ""Not shown"" means the list does not say.",,

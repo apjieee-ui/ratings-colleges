@@ -1,0 +1,35 @@
+University,h-index of the head,Subject group,National academy membership found
+Massachusetts Institute of Technology,64,Science,Yes
+Imperial College London,56,Science,Not found
+Stanford University,49,Humanities and social,Yes
+University of Oxford,110,Science,Yes
+Harvard University,62,Science,Yes
+University of Cambridge,35,Humanities and social,Not found
+ETH Zurich,61,Science,Not found
+National University of Singapore,10,Science,Yes
+University College London,,Not matched,Not found
+California Institute of Technology,68,Science,Not found
+University of Hong Kong,145,Science,Yes
+Nanyang Technological University,54,Humanities and social,Not found
+University of Chicago,191,Science,Yes
+Peking University,108,Science,Yes
+University of Pennsylvania,89,Science,Yes
+Cornell University,65,Science,Not found
+Tsinghua University,36,Science,Not found
+"University of California, Berkeley",40,Humanities and social,Not found
+University of Melbourne,,Not matched,Yes
+University of New South Wales,7,Science,Yes
+Yale University,6,Humanities and social,Not found
+École Polytechnique Fédérale de Lausanne,71,Science,Not found
+Technical University of Munich,94,Science,Yes
+Johns Hopkins University,17,Humanities and social,Yes
+Princeton University,13,Humanities and social,Yes
+Columbia University,20,Humanities and social,Yes
+University of Toronto,32,Science,Not found
+University of Tokyo,56,Science,Not found
+University of Edinburgh,69,Science,Yes
+University of Michigan,54,Humanities and social,Yes
+,,,
+"Median h-index, science heads, world",65,,
+"Median h-index, science heads, India",20,,
+"Share with a national academy, world",0.566666666667,,

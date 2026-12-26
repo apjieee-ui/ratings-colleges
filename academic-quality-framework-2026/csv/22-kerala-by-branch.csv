@@ -1,0 +1,246 @@
+Area,Rank in Kerala,Institution,Rank in India,Institutions ranked,Score /100,Research quality,Impact,Papers 2021-25,Reading
+All computing,1,Digital University Kerala,18,370,46.0508352754,51.9484154795,41.1147882227,194,National top 10%
+All computing,2,IIT Palakkad,42,370,40.8954299668,35.768633515,48.5856246446,193,National top quarter
+All computing,3,TKM College of Engineering,71,370,35.5973240814,37.904801108,32.8326167139,130,National top quarter
+All computing,4,University of Kerala,80,370,34.5559484023,36.644304779,33.2524272152,275,National top quarter
+All computing,5,IIIT Kottayam,90,370,31.4696946025,33.7962943955,31.8024248824,317,National top quarter
+All computing,6,NIT Calicut,93,370,31.0529361363,31.6564407111,31.9121083834,544,Upper half
+All computing,7,"Amrita Vishwa Vidyapeetham, Amritapuri campus",94,370,30.9759264793,32.8727929046,33.1078737127,989,Upper half
+All computing,8,CUSAT (Cochin University of Science and Technology),102,370,29.3993629628,30.8123108308,30.6359108386,667,Upper half
+All computing,9,IIST,104,370,28.9425719451,27.8351654115,30.6036817456,186,Upper half
+All computing,10,Mahatma Gandhi University,107,370,28.4555553961,30.0671440712,28.9637965167,138,Upper half
+All computing,11,College of Engineering Trivandrum,117,370,26.9567255231,28.4524587596,26.6962034051,310,Upper half
+All computing,12,Saintgits College of Engineering,127,370,23.445705197,26.0036463216,25.1397669616,111,Upper half
+All computing,13,"Amal Jyothi College of Engineering, Kanjirappally",133,370,22.802732508,21.0344532615,26.1495958223,301,Upper half
+All computing,14,SCMS School of Engineering and Technology,141,370,20.3712585629,22.6886881415,21.4405687404,104,Upper half
+All computing,15,Rajagiri School of Engineering and Technology (RSET),196,370,0,0,0,146,Lower half
+All computing,15,"Adi Shankara Institute of Engineering and Technology, Kalady",196,370,0,0,0,101,Lower half
+Artificial intelligence and machine learning,1,Digital University Kerala,17,339,42.498277078,44.5387088925,43.3479526097,79,National top 10%
+Artificial intelligence and machine learning,2,IIT Palakkad,24,339,40.2851517511,35.4728008644,47.5036780811,54,"National top 10%, few papers"
+Artificial intelligence and machine learning,3,University of Kerala,43,339,35.3795378551,35.2275273749,37.4365669534,62,National top quarter
+Artificial intelligence and machine learning,4,IIIT Kottayam,58,339,32.7881336918,37.0116571577,30.2754784624,84,National top quarter
+Artificial intelligence and machine learning,5,TKM College of Engineering,70,339,29.9080682811,28.6356394506,32.5132196992,35,"National top quarter, few papers"
+Artificial intelligence and machine learning,6,Mahatma Gandhi University,72,339,29.7663034964,29.9895105627,32.3571170301,34,"National top quarter, few papers"
+Artificial intelligence and machine learning,7,College of Engineering Trivandrum,82,339,28.4137319638,28.7937448553,29.8267903631,89,National top quarter
+Artificial intelligence and machine learning,8,University of Calicut,88,339,27.494616538,28.5338556157,30.5107884217,33,"Upper half, few papers"
+Artificial intelligence and machine learning,9,NIT Calicut,90,339,27.2149799987,26.7213697733,29.719824446,137,Upper half
+Artificial intelligence and machine learning,10,"Amrita Vishwa Vidyapeetham, Amritapuri campus",95,339,26.5437402799,29.242506747,27.4728374506,252,Upper half
+Artificial intelligence and machine learning,11,CUSAT (Cochin University of Science and Technology),104,339,24.3411056852,23.9456556812,28.2902503691,185,Upper half
+Artificial intelligence and machine learning,12,"Amal Jyothi College of Engineering, Kanjirappally",115,339,21.7580526307,20.5329026319,24.2902220735,79,Upper half
+Artificial intelligence and machine learning,13,"Adi Shankara Institute of Engineering and Technology, Kalady",182,339,0,0,0,30,"Lower half, few papers"
+Computer vision and pattern recognition,1,IIT Palakkad,18,344,38.1566393632,33.5834390363,45.0164398535,36,"National top 10%, few papers"
+Computer vision and pattern recognition,2,Mar Baselios College of Engineering and Technology (MBCET),37,344,32.1154657557,29.2731200513,36.3789843122,30,"National top quarter, few papers"
+Computer vision and pattern recognition,3,TKM College of Engineering,55,344,29.3916668565,27.2825384406,33.2518676526,36,"National top quarter, few papers"
+Computer vision and pattern recognition,4,NIT Calicut,57,344,28.910814836,29.4093118383,29.9274984417,143,National top quarter
+Computer vision and pattern recognition,5,IIST,71,344,27.4853334831,24.9817593714,31.2406946506,113,National top quarter
+Computer vision and pattern recognition,6,University of Kerala,72,344,27.3831349005,28.1213927943,28.1047614377,76,National top quarter
+Computer vision and pattern recognition,7,CUSAT (Cochin University of Science and Technology),81,344,26.1245831033,27.6284229181,27.2247930589,156,National top quarter
+Computer vision and pattern recognition,8,"Amal Jyothi College of Engineering, Kanjirappally",82,344,26.0905125849,22.8717240326,31.6131398577,95,National top quarter
+Computer vision and pattern recognition,9,Mahatma Gandhi University,86,344,25.079456374,26.258909988,26.2359000862,46,"National top quarter, few papers"
+Computer vision and pattern recognition,10,College of Engineering Trivandrum,89,344,24.5141439531,23.5323780326,27.9698705705,113,Upper half
+Computer vision and pattern recognition,11,IIIT Kottayam,93,344,22.7438708267,23.2606286808,25.7913640151,71,Upper half
+Computer vision and pattern recognition,12,Saintgits College of Engineering,99,344,22.2012924729,24.9104697132,23.6685000638,38,"Upper half, few papers"
+Computer vision and pattern recognition,13,"Amrita Vishwa Vidyapeetham, Amritapuri campus",115,344,19.9396608013,18.5662687205,26.9769957941,238,Upper half
+Computer vision and pattern recognition,14,"Jyothi Engineering College, Cheruthuruthy",177,344,0,1.05708630553,1.50845682434,42,"Lower half, few papers"
+Computer vision and pattern recognition,14,"Adi Shankara Institute of Engineering and Technology, Kalady",177,344,0,0,0,38,"Lower half, few papers"
+Computer vision and pattern recognition,14,Rajagiri School of Engineering and Technology (RSET),177,344,0,0,0,36,"Lower half, few papers"
+Computer networks and communications,1,NIT Calicut,41,310,46.3256684734,48.4062023803,44.9692967223,84,National top quarter
+Computer networks and communications,2,Digital University Kerala,59,310,42.037522382,48.0823147313,36.8806571115,33,"National top quarter, few papers"
+Computer networks and communications,3,"Amrita Vishwa Vidyapeetham, Amritapuri campus",74,310,39.0812804702,40.6339525448,41.7295192297,122,National top quarter
+Computer networks and communications,4,IIIT Kottayam,84,310,36.7664825132,38.7221622966,37.6555928076,71,Upper half
+Computer networks and communications,5,CUSAT (Cochin University of Science and Technology),86,310,35.8925777611,38.1261985822,35.8981162073,65,Upper half
+Information systems and data,1,CUSAT (Cochin University of Science and Technology),51,298,43.3567287656,48.016537718,39.7229850149,71,National top quarter
+Information systems and data,2,NIT Calicut,52,298,43.2712576438,48.8635145804,36.647301348,44,"National top quarter, few papers"
+Information systems and data,3,IIIT Kottayam,60,298,40.2811192158,47.2919047819,33.5875708361,49,"National top quarter, few papers"
+Information systems and data,4,"Amal Jyothi College of Engineering, Kanjirappally",66,298,38.3200092265,42.9884229258,32.0118331221,71,National top quarter
+Information systems and data,5,"Amrita Vishwa Vidyapeetham, Amritapuri campus",84,298,33.2679640252,39.0729630493,29.5377123605,189,Upper half
+"Software, theory and applications",1,IIT Palakkad,28,184,40.4347202725,47.3724590246,30.0281121444,48,"National top quarter, few papers"
+"Software, theory and applications",2,CUSAT (Cochin University of Science and Technology),35,184,38.7468736145,48.5796702954,27.353648271,96,National top quarter
+"Software, theory and applications",3,"Amrita Vishwa Vidyapeetham, Amritapuri campus",37,184,37.9055459957,51.1707379831,22.9850048861,115,National top quarter
+"Software, theory and applications",4,NIT Calicut,43,184,35.8142925683,42.4582306175,27.6128146038,80,National top quarter
+"Software, theory and applications",5,University of Kerala,44,184,35.3483685213,43.9007066847,24.3488746541,83,National top quarter
+"Software, theory and applications",6,"Amal Jyothi College of Engineering, Kanjirappally",48,184,34.2066517812,38.4941210507,28.4698923214,31,"Upper half, few papers"
+"Hardware, architecture and signal processing",1,IIT Palakkad,18,135,33.7567917238,32.7015372285,35.3396734667,39,"National top quarter, few papers"
+"Hardware, architecture and signal processing",2,IIIT Kottayam,40,135,27.4563343327,28.6813206248,29.4414848639,35,"Upper half, few papers"
+"Hardware, architecture and signal processing",3,College of Engineering Trivandrum,41,135,27.1509235842,33.7976567296,19.1639016026,58,"Upper half, few papers"
+"Hardware, architecture and signal processing",4,NIT Calicut,42,135,26.7477937023,29.5349884219,24.3314307321,56,"Upper half, few papers"
+"Hardware, architecture and signal processing",5,CUSAT (Cochin University of Science and Technology),57,135,21.150089258,24.5579953347,19.3941998209,94,Upper half
+"Hardware, architecture and signal processing",6,"Amrita Vishwa Vidyapeetham, Amritapuri campus",62,135,19.3788956614,21.2692434778,21.5206208083,73,Upper half
+"Hardware, architecture and signal processing",7,NPOL,71,135,14.8271884534,17.5109175258,13.4387256465,33,"Lower half, few papers"
+All engineering,1,IIT Palakkad,15,445,57.4515492784,61.7119550453,51.0609406281,853,National top 10%
+All engineering,2,Central University of Kerala,24,445,55.7051073776,55.3513212778,56.2357865273,223,National top 10%
+All engineering,3,"Amal Jyothi College of Engineering, Kanjirappally",34,445,53.6570972739,55.7270279288,51.2466457359,271,National top 10%
+All engineering,4,Sree Chitra Tirunal Institute (SCTIMST),38,445,52.3604898557,53.056306416,51.3167650152,209,National top 10%
+All engineering,5,NIT Calicut,70,445,47.8940963795,44.7298260695,54.4049309535,2846,National top quarter
+All engineering,6,Mahatma Gandhi University,75,445,47.6226180705,45.3285677658,53.9893176608,1417,National top quarter
+All engineering,7,Kannur University,77,445,47.2847599377,48.6436183544,45.2464723126,272,National top quarter
+All engineering,8,Mar Baselios College of Engineering and Technology (MBCET),78,445,47.2798803314,46.3913727423,48.612641715,142,National top quarter
+All engineering,9,Federal Institute of Science and Technology (FISAT),80,445,46.9177013945,44.0115358102,51.2769497711,161,National top quarter
+All engineering,10,University of Kerala,83,445,46.8533819407,46.4748928713,49.2501289227,1187,National top quarter
+All engineering,11,Kerala Agricultural University,86,445,46.4436144777,47.3733023614,45.0490826522,133,National top quarter
+All engineering,12,TKM College of Engineering,90,445,46.0606929337,48.2079459299,43.5363216118,465,National top quarter
+All engineering,13,"Amrita Vishwa Vidyapeetham, Amritapuri campus",96,445,45.4902330555,46.4111296846,49.0861349832,1141,National top quarter
+All engineering,14,IIST,98,445,45.0204664163,47.7950288534,40.8586227606,875,National top quarter
+All engineering,15,Government College of Engineering Kannur,101,445,44.582023128,42.3586858873,47.917028989,162,National top quarter
+All engineering,16,IISER Thiruvananthapuram,109,445,43.3617126635,45.4603024826,41.509910884,515,National top quarter
+All engineering,17,CUSAT (Cochin University of Science and Technology),133,445,39.1720588938,37.0295145793,45.7418450435,1583,Upper half
+All engineering,18,College of Engineering Trivandrum,136,445,39.0015639184,36.7969734426,44.2915273689,902,Upper half
+All engineering,19,Kerala University of Fisheries and Ocean Studies (KUFOS),156,445,36.3865313387,39.9336597584,35.5576251567,104,Upper half
+All engineering,20,Digital University Kerala,161,445,35.756367959,38.1934328981,36.0110938038,131,Upper half
+All engineering,21,University of Calicut,166,445,35.1250153603,36.2589284975,37.9991761548,738,Upper half
+All engineering,22,Saintgits College of Engineering,174,445,33.8935447242,35.4271788707,37.1240669557,271,Upper half
+All engineering,23,"NSS College of Engineering, Palakkad",177,445,32.6230176339,33.7015205394,33.2347519795,200,Upper half
+All engineering,24,VSSC,193,445,26.7171435945,30.2979751748,23.7472794207,824,Upper half
+All engineering,25,CSIR-NIIST,196,445,24.6181990618,25.9789114399,35.7243796855,720,Upper half
+All engineering,26,"Rajiv Gandhi Institute of Technology (RIT), Kottayam",204,445,22.692421859,23.6098213683,23.9132755036,118,Upper half
+All engineering,27,SCMS School of Engineering and Technology,206,445,21.6284093741,24.2753876242,22.2033965443,144,Upper half
+All engineering,28,Government Engineering College Thrissur,214,445,18.9528317827,20.1128967643,21.4357072832,190,Upper half
+All engineering,29,Mar Athanasius College of Engineering (MACE),233,445,12.2771705313,14.6662438216,15.7072763065,173,Lower half
+All engineering,30,"Jyothi Engineering College, Cheruthuruthy",264,445,0,2.03124674668,1.83998879481,214,Lower half
+All engineering,30,Rajagiri School of Engineering and Technology (RSET),264,445,0,0,0,179,Lower half
+All engineering,30,"Adi Shankara Institute of Engineering and Technology, Kalady",264,445,0,0,0,130,Lower half
+All engineering,30,Muthoot Institute of Technology and Science (MITS),264,445,0,0,0,128,Lower half
+All engineering,30,Mangalam College of Engineering,264,445,0,0,0,125,Lower half
+Electrical and power systems,1,Mar Baselios College of Engineering and Technology (MBCET),6,304,52.7839921529,54.8687974907,49.6567841463,44,"National top 10%, few papers"
+Electrical and power systems,2,IIT Palakkad,19,304,47.6995070697,43.415704396,54.1252110802,67,National top 10%
+Electrical and power systems,3,Government College of Engineering Kannur,34,304,44.2933959536,43.2678327988,45.8317406857,61,National top quarter
+Electrical and power systems,4,TKM College of Engineering,42,304,43.1308094107,41.881382713,45.7014576296,61,National top quarter
+Electrical and power systems,5,IIST,44,304,42.2711098695,40.1427880868,45.4635925437,81,National top quarter
+Electrical and power systems,6,NIT Calicut,53,304,40.8994226411,35.0918185552,51.375257879,424,National top quarter
+Electrical and power systems,7,CUSAT (Cochin University of Science and Technology),62,304,39.6948111837,42.8291062669,38.3493382369,63,National top quarter
+Electrical and power systems,8,"Amrita Vishwa Vidyapeetham, Amritapuri campus",65,304,39.1611162039,44.4393024472,36.2210837104,120,National top quarter
+Electrical and power systems,9,College of Engineering Trivandrum,69,304,38.7752120855,38.4645835901,41.2242325652,236,National top quarter
+Electrical and power systems,10,"Rajiv Gandhi Institute of Technology (RIT), Kottayam",111,304,25.5571940775,27.4203879068,25.3593562422,32,"Upper half, few papers"
+Electrical and power systems,11,Government Engineering College Thrissur,121,304,22.1648276921,24.8663246588,22.3355552152,36,"Upper half, few papers"
+Electrical and power systems,12,Mar Athanasius College of Engineering (MACE),142,304,13.1251683986,16.1495927835,15.6022475319,35,"Upper half, few papers"
+Electrical and power systems,13,"Jyothi Engineering College, Cheruthuruthy",164,304,0,1.67956942557,1.5544613096,56,"Lower half, few papers"
+Electrical and power systems,13,Muthoot Institute of Technology and Science (MITS),164,304,0,0,0,35,"Lower half, few papers"
+"Electronics: devices, sensors and photonics",1,IIST,20,151,37.1494718885,45.1084153842,25.2110566449,44,"National top quarter, few papers"
+"Electronics: devices, sensors and photonics",2,IISER Thiruvananthapuram,21,151,36.5543894212,43.3299070077,27.6871959908,38,"National top quarter, few papers"
+"Electronics: devices, sensors and photonics",3,NIT Calicut,27,151,35.024456843,38.4033098826,31.7206063927,69,National top quarter
+"Electronics: devices, sensors and photonics",4,Mahatma Gandhi University,29,151,34.7937019078,45.0636679147,22.3143770306,31,"National top quarter, few papers"
+"Electronics: devices, sensors and photonics",5,"Amrita Vishwa Vidyapeetham, Amritapuri campus",47,151,29.9674157971,39.0621644251,21.3025397267,37,"Upper half, few papers"
+"Electronics: devices, sensors and photonics",6,University of Calicut,50,151,29.306655499,37.4353988458,21.688570979,31,"Upper half, few papers"
+"Electronics: devices, sensors and photonics",7,VSSC,60,151,26.9919319211,34.198062846,18.5841187304,31,"Upper half, few papers"
+"Electronics: devices, sensors and photonics",8,CUSAT (Cochin University of Science and Technology),62,151,25.8594611111,32.7308534959,18.9083422116,59,"Upper half, few papers"
+VLSI and chip design,1,IIST,16,185,37.7401252559,44.5010519461,27.5987352207,59,"National top 10%, few papers"
+VLSI and chip design,2,College of Engineering Trivandrum,26,185,34.3842533245,40.4142579176,27.3223241716,32,"National top quarter, few papers"
+VLSI and chip design,3,Digital University Kerala,48,185,28.0623136002,33.1387109554,24.3580408207,56,"Upper half, few papers"
+VLSI and chip design,4,NIT Calicut,50,185,27.544643855,31.3318535623,23.6282584031,61,Upper half
+VLSI and chip design,5,CUSAT (Cochin University of Science and Technology),54,185,27.0614711172,29.993753535,26.0190171685,74,Upper half
+VLSI and chip design,6,"Amrita Vishwa Vidyapeetham, Amritapuri campus",65,185,23.677390505,26.8142873924,23.9492920452,98,Upper half
+"Communications, RF and antennas",1,IIT Palakkad,12,257,45.5622565398,59.3345368233,24.9038361144,124,National top 10%
+"Communications, RF and antennas",2,IIST,26,257,40.544618499,45.3860070121,33.2825357294,160,National top quarter
+"Communications, RF and antennas",3,NIT Calicut,43,257,36.0672414958,35.4391469195,38.7738124694,114,National top quarter
+"Communications, RF and antennas",4,"Amrita Vishwa Vidyapeetham, Amritapuri campus",51,257,33.9427288578,34.2677943453,38.4323774978,73,National top quarter
+"Communications, RF and antennas",5,College of Engineering Trivandrum,56,257,33.1025256045,35.742320249,31.1259113744,58,"National top quarter, few papers"
+"Communications, RF and antennas",6,CUSAT (Cochin University of Science and Technology),94,257,22.1900924187,26.1447307334,19.6141046246,138,Upper half
+Control and systems,1,IIST,13,200,48.9584689226,52.7421251532,43.2829845768,44,"National top 10%, few papers"
+Control and systems,2,IIT Palakkad,23,200,45.4741281933,45.0876013745,46.0539184215,60,National top quarter
+Control and systems,3,TKM College of Engineering,33,200,43.4217153442,42.9335952567,44.8504036479,30,"National top quarter, few papers"
+Control and systems,4,"Amrita Vishwa Vidyapeetham, Amritapuri campus",48,200,38.8397811096,39.3439113542,43.0608326142,109,National top quarter
+Control and systems,5,College of Engineering Trivandrum,52,200,37.8320086272,36.8608039081,41.2718934426,118,Upper half
+Control and systems,6,NIT Calicut,55,200,36.8676957151,34.7395260691,41.8243792934,276,Upper half
+Control and systems,7,VSSC,75,200,29.0143756835,29.6190137533,30.5088017756,41,"Upper half, few papers"
+Mechanical and automotive,1,"St. Joseph's College of Engineering and Technology, Palai",7,325,57.1249327731,63.8583210443,47.0248503663,31,"National top 10%, few papers"
+Mechanical and automotive,2,IIT Palakkad,8,325,56.1737859615,68.5142929077,37.6630255421,106,National top 10%
+Mechanical and automotive,3,IIST,32,325,49.8794646227,59.4462950462,35.5292189875,81,National top 10%
+Mechanical and automotive,4,Kerala Agricultural University,33,325,49.6972253179,52.472283862,45.5346375018,35,"National top quarter, few papers"
+Mechanical and automotive,5,TKM College of Engineering,40,325,48.0605271556,53.8612592901,40.0559371262,63,National top quarter
+Mechanical and automotive,6,"Amal Jyothi College of Engineering, Kanjirappally",42,325,47.509102561,53.0081437728,39.9549851877,47,"National top quarter, few papers"
+Mechanical and automotive,7,NIT Calicut,50,325,45.1795270708,54.4584818983,33.0255239388,394,National top quarter
+Mechanical and automotive,8,College of Engineering Trivandrum,70,325,41.1183372317,47.4189379171,33.6505139404,134,National top quarter
+Mechanical and automotive,9,"NSS College of Engineering, Palakkad",77,325,38.7912669821,44.8515255985,31.9303677615,30,"National top quarter, few papers"
+Mechanical and automotive,10,"Amrita Vishwa Vidyapeetham, Amritapuri campus",85,325,37.5229423229,40.5804337609,37.9139520373,130,Upper half
+Mechanical and automotive,11,CUSAT (Cochin University of Science and Technology),89,325,35.9407646491,41.6358919949,30.7540433082,58,"Upper half, few papers"
+Mechanical and automotive,12,VSSC,105,325,30.8783563825,38.8154988193,21.3740259239,184,Upper half
+Mechanical and automotive,13,Government Engineering College Thrissur,127,325,21.9843295436,27.0307749583,18.6376343945,32,"Upper half, few papers"
+Mechanical and automotive,14,SCMS School of Engineering and Technology,142,325,16.8741989298,21.1185998778,15.0530520533,30,"Upper half, few papers"
+Mechanical and automotive,15,Mar Athanasius College of Engineering (MACE),147,325,15.4146635328,19.8507981716,15.7741772852,38,"Upper half, few papers"
+Mechanical and automotive,16,"Jyothi Engineering College, Cheruthuruthy",175,325,0,2.03227084796,1.23076888187,31,"Lower half, few papers"
+Manufacturing and industrial,1,IIT Palakkad,10,151,63.872432286,76.3076357992,45.2196270163,39,"National top 10%, few papers"
+Manufacturing and industrial,2,NIT Calicut,36,151,46.4886905383,54.3843815523,36.4095831264,89,National top quarter
+Mechanics of materials,1,IIT Palakkad,5,90,45.0197916684,55.7042089958,28.9931656774,30,"National top 10%, few papers"
+Mechanics of materials,2,VSSC,37,90,30.0311187751,38.0288552205,20.4358973038,63,Upper half
+"Civil, structural and building",1,NIT Calicut,16,234,55.260207515,57.7513553902,53.2879148113,401,National top 10%
+"Civil, structural and building",2,"Amal Jyothi College of Engineering, Kanjirappally",17,234,54.9819501969,63.5996813297,42.7497979421,30,"National top 10%, few papers"
+"Civil, structural and building",3,Government College of Engineering Kannur,29,234,51.7197846662,56.8232054345,44.0646535138,36,"National top quarter, few papers"
+"Civil, structural and building",4,IIT Palakkad,32,234,50.8295075784,54.8365020814,44.8190158239,124,National top quarter
+"Civil, structural and building",5,Federal Institute of Science and Technology (FISAT),34,234,50.310899244,54.4929241087,44.0378619469,53,"National top quarter, few papers"
+"Civil, structural and building",6,TKM College of Engineering,36,234,50.0507254474,57.572646683,39.4643517663,98,National top quarter
+"Civil, structural and building",7,College of Engineering Trivandrum,47,234,47.1795629809,52.2761011546,41.517833457,134,National top quarter
+"Civil, structural and building",8,"Amrita Vishwa Vidyapeetham, Amritapuri campus",52,234,44.2919836476,54.8180284463,33.4801633209,45,"National top quarter, few papers"
+"Civil, structural and building",9,CUSAT (Cochin University of Science and Technology),69,234,38.1392921144,42.4018203659,35.1014694149,142,Upper half
+"Civil, structural and building",10,"NSS College of Engineering, Palakkad",76,234,36.4713126065,41.5039413567,31.151858185,35,"Upper half, few papers"
+"Civil, structural and building",11,Saintgits College of Engineering,89,234,27.8456804664,32.4485474599,26.4723534275,67,Upper half
+"Civil, structural and building",12,Toc H Institute of Science and Technology,112,234,12.2589184021,14.740909748,11.4840445908,38,"Upper half, few papers"
+"Civil, structural and building",13,Mangalam College of Engineering,131,234,0,0,0,42,"Lower half, few papers"
+Environmental and water,1,National Centre for Earth Science Studies (NCESS),6,222,70.213487885,81.5983926691,53.1361307088,75,National top 10%
+Environmental and water,2,IIT Palakkad,9,222,68.4011103102,75.6824644951,57.4790790328,39,"National top 10%, few papers"
+Environmental and water,3,Kerala Agricultural University,19,222,62.9241738176,72.3004912285,48.8596977014,40,"National top 10%, few papers"
+Environmental and water,4,Centre for Water Resources Development and Management (CWRDM),32,222,59.6314701521,64.5717780864,52.2210082507,63,National top quarter
+Environmental and water,5,University of Kerala,33,222,59.5730465508,70.0515931213,45.6842400731,117,National top quarter
+Environmental and water,6,Kannur University,38,222,58.8022425145,66.8446741992,46.7385949875,44,"National top quarter, few papers"
+Environmental and water,7,TKM College of Engineering,41,222,57.0265390424,63.3936151892,48.1724329945,65,National top quarter
+Environmental and water,8,Mahatma Gandhi University,50,222,54.0587009157,56.6142770716,53.1509608151,86,National top quarter
+Environmental and water,9,NIT Calicut,67,222,49.9477516615,53.4552466877,46.4509382313,204,Upper half
+Environmental and water,10,"Amrita Vishwa Vidyapeetham, Amritapuri campus",68,222,49.6564231252,61.5083663736,36.855755124,83,Upper half
+Environmental and water,11,College of Engineering Trivandrum,71,222,48.881509172,55.6167851636,40.7616729211,30,"Upper half, few papers"
+Environmental and water,12,University of Calicut,84,222,44.5782628208,51.7287967095,38.427492488,42,"Upper half, few papers"
+Environmental and water,13,CUSAT (Cochin University of Science and Technology),91,222,43.4263663756,46.5193119326,42.1429177178,146,Upper half
+Environmental and water,14,Kerala University of Fisheries and Ocean Studies (KUFOS),101,222,40.9326513231,48.9606557555,33.3824311221,50,"Upper half, few papers"
+Biomedical,1,IIT Palakkad,9,153,57.2657687099,61.8812060547,50.3426126926,98,National top 10%
+Biomedical,2,Sree Chitra Tirunal Institute (SCTIMST),18,153,51.7644445655,53.6120100512,48.9930963369,106,National top quarter
+Biomedical,3,IISER Thiruvananthapuram,25,153,48.9857782399,51.1966945268,46.9654867589,40,"National top quarter, few papers"
+Biomedical,4,Mahatma Gandhi University,30,153,47.5659141341,46.5264293755,52.0507654052,62,National top quarter
+Biomedical,5,University of Kerala,33,153,46.3028713552,46.1711388508,48.3294834899,32,"National top quarter, few papers"
+Biomedical,6,NIT Calicut,35,153,45.7523998753,46.8372613499,45.8895367726,85,National top quarter
+Biomedical,7,CUSAT (Cochin University of Science and Technology),48,153,41.8189005423,40.8892285968,46.5693781383,71,Upper half
+Biomedical,8,College of Engineering Trivandrum,52,153,40.4594717028,40.7131594211,42.0620178619,30,"Upper half, few papers"
+Biomedical,9,"Amrita Vishwa Vidyapeetham, Amritapuri campus",59,153,37.8215539407,42.6794677069,35.5119301629,80,Upper half
+Biomedical,10,"NSS College of Engineering, Palakkad",67,153,34.2897786525,35.9225763311,34.0700708387,31,"Upper half, few papers"
+Biomedical,11,CSIR-NIIST,87,153,23.6339197354,30.5195804685,26.4526778266,35,"Lower half, few papers"
+Aerospace,1,IIST,9,75,44.8834882064,50.8560879034,35.9245886609,79,National top quarter
+Aerospace,2,NIT Calicut,17,75,37.9711867028,44.4853111203,29.9644291858,30,"National top quarter, few papers"
+Aerospace,3,College of Engineering Trivandrum,33,75,30.2563009622,35.4593407715,24.4348189848,52,"Upper half, few papers"
+Aerospace,4,VSSC,42,75,18.7075888226,23.4034382517,14.0651978756,161,Lower half
+Chemical,1,IIST,29,148,50.4479489189,55.1745128946,43.3581029554,34,"National top quarter, few papers"
+Chemical,2,CUSAT (Cochin University of Science and Technology),33,148,48.8639806978,54.6666779045,43.5159045655,31,"National top quarter, few papers"
+Chemical,3,NIT Calicut,36,148,47.8266180839,53.8354187159,40.5778462451,62,National top quarter
+"Energy, batteries and solar cells",1,Kannur University,12,322,61.6084589717,64.8220198209,56.7881176979,54,"National top 10%, few papers"
+"Energy, batteries and solar cells",2,Central University of Kerala,24,322,56.4469174149,56.0363416486,57.0627810644,36,"National top 10%, few papers"
+"Energy, batteries and solar cells",3,IIT Palakkad,32,322,55.4041949241,53.0848333578,58.8832372736,35,"National top 10%, few papers"
+"Energy, batteries and solar cells",4,IIST,39,322,54.0838117446,54.5627182701,53.3654519564,33,"National top quarter, few papers"
+"Energy, batteries and solar cells",5,NIT Calicut,50,322,52.506701311,54.2493994657,51.6570831881,244,National top quarter
+"Energy, batteries and solar cells",6,IISER Thiruvananthapuram,57,322,50.0019101322,49.7443679849,51.6843063024,107,National top quarter
+"Energy, batteries and solar cells",7,University of Kerala,69,322,47.8963721092,46.9727173653,51.110867603,191,National top quarter
+"Energy, batteries and solar cells",8,College of Engineering Trivandrum,78,322,46.2817817013,47.6570216126,46.201999571,55,"National top quarter, few papers"
+"Energy, batteries and solar cells",9,CUSAT (Cochin University of Science and Technology),83,322,45.7547060446,45.4065822125,49.6328614704,181,Upper half
+"Energy, batteries and solar cells",10,Mahatma Gandhi University,85,322,45.4153731838,42.8560893853,52.1799230146,146,Upper half
+"Energy, batteries and solar cells",11,University of Calicut,106,322,41.4622761875,42.0462918434,45.1612832039,138,Upper half
+"Energy, batteries and solar cells",12,VSSC,109,322,40.9344204777,43.2258685622,39.8986315476,54,"Upper half, few papers"
+"Energy, batteries and solar cells",13,"Amrita Vishwa Vidyapeetham, Amritapuri campus",125,322,37.2567491288,40.0691827534,38.0153455632,102,Upper half
+"Energy, batteries and solar cells",14,CSIR-NIIST,155,322,25.0609457736,27.0133423339,35.2796001241,142,Upper half
+"Energy, batteries and solar cells",15,Rajagiri School of Engineering and Technology (RSET),195,322,0,0,0,45,"Lower half, few papers"
+"Energy, batteries and solar cells",15,"Jyothi Engineering College, Cheruthuruthy",195,322,0,2.45203766924,1.91075613026,34,"Lower half, few papers"
+Materials,1,IIT Palakkad,1,372,64.8622164601,74.8215040922,49.9232850119,96,National top 10%
+Materials,2,Rajiv Gandhi Centre for Biotechnology (RGCB),8,372,55.2221989482,54.4633771981,56.3604315734,43,"National top 10%, few papers"
+Materials,3,IIST,13,372,52.563624218,60.6446360764,40.4421064304,182,National top 10%
+Materials,4,Central University of Kerala,14,372,52.4940515546,56.6878840557,46.2033028031,136,National top 10%
+Materials,5,Sree Chitra Tirunal Institute (SCTIMST),19,372,51.5029813491,51.5223653507,51.4739053467,91,National top 10%
+Materials,6,"Amal Jyothi College of Engineering, Kanjirappally",28,372,49.0359844513,56.7599862241,38.1444262367,59,"National top 10%, few papers"
+Materials,7,Central Institute of Fisheries Technology (CIFT),31,372,48.4165442216,50.7993145474,44.842388733,49,"National top 10%, few papers"
+Materials,8,TKM College of Engineering,43,372,46.8928434411,54.410805194,36.312408984,60,National top quarter
+Materials,9,Mahatma Gandhi University,55,372,45.0030689989,44.8072833393,48.2223716214,1016,National top quarter
+Materials,10,University of Kerala,66,372,43.3213442259,45.6700749176,41.6272615663,722,National top quarter
+Materials,11,Kannur University,75,372,42.2803984839,47.9982743595,33.7035846705,117,National top quarter
+Materials,12,CUSAT (Cochin University of Science and Technology),94,372,39.3020627076,40.7124905086,40.5423906841,580,Upper half
+Materials,13,NIT Calicut,96,372,39.264529786,43.945920824,34.0068723381,421,Upper half
+Materials,14,College of Engineering Trivandrum,100,372,38.4594937152,43.2677233799,33.2302269549,47,"Upper half, few papers"
+Materials,15,IISER Thiruvananthapuram,108,372,37.6487835429,43.179026032,30.6495027585,273,Upper half
+Materials,16,"Amrita Vishwa Vidyapeetham, Amritapuri campus",112,372,37.1903778938,40.2525798025,37.5743219021,276,Upper half
+Materials,17,Saintgits College of Engineering,123,372,34.8649960493,39.813458893,32.9732752352,49,"Upper half, few papers"
+Materials,18,Kerala University of Fisheries and Ocean Studies (KUFOS),125,372,34.7245342643,38.6157898152,33.3794373856,40,"Upper half, few papers"
+Materials,19,University of Calicut,136,372,33.6785352786,37.236249667,32.9169941962,488,Upper half
+Materials,20,VSSC,150,372,30.8041210721,37.4383261196,23.2541966977,185,Upper half
+Materials,21,CSIR-NIIST,176,372,22.1611744309,25.6309006334,30.1038343182,419,Upper half
