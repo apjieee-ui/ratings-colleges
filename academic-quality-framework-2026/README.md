@@ -5,7 +5,7 @@
 
 This study rates engineering colleges, research institutions, subjects, innovation and postgraduate programmes. It is an independent data-driven ranking. It is not an official one, and its weights are a judgement.
 
-[Read the illustrated report (58 pages)](../reports/academic-quality-ranking-framework-2026.pdf) or open the [Excel workbook](Academic%20Quality%20Ranking%20Framework%202026%20%28Keralam%20Focus%29.xlsx), where changing a weight updates the scores that depend on it.
+[Read the illustrated report (63 pages)](../reports/academic-quality-ranking-framework-2026.pdf) or open the [Excel workbook](Academic%20Quality%20Ranking%20Framework%202026%20%28Keralam%20Focus%29.xlsx), where changing a weight updates the scores that depend on it.
 
 ## How a college score is built
 
@@ -28,6 +28,8 @@ This study rates engineering colleges, research institutions, subjects, innovati
 | Placements | 10% | Half share of graduates placed, half median salary. Averages of the last three graduating batches where the college filed them, otherwise the one batch found. |
 | Professional bodies | 2% | Number of different professional bodies with a chapter at the college, such as IEEE, ISTE, SAE, ASME or IEI. Eight or more earn 100. From the official IEEE, ISTE and ACM lists, plus the websites of 38 colleges. |
 | Awards and recognition | 3% | Half: best official ranking (NIRF 2025 band 101-150: 90; KIRF 2025 ranks 1-5: 80, ranks 6-15: 70; other official national listing 45). Half: awards to the college or its chapters in 2021-26, log scale. Each award earns 1 to 3 points, listed in "Bodies and awards". Magazine rankings do not count. |
+
+**[See the standing of every Keralam college](KERALAM-COLLEGES.md)**, by rank and by district.
 
 The India list uses the same eleven weights, with some different evidence. Its [method table](csv/05-india-rating-method.csv) explains how entrance ranks from different states are compared.
 
@@ -126,3 +128,4 @@ In the tables, "My setting" marks a value the authors chose. "Your rule" marks t
 | [35-mtech-and-msc-ranking.csv](csv/35-mtech-and-msc-ranking.csv) | Postgraduate programmes, ranked | 121 |
 | [36-mtech-and-msc-programmes.csv](csv/36-mtech-and-msc-programmes.csv) | Programmes and seats | 120 |
 | [37-research-ranking-method.csv](csv/37-research-ranking-method.csv) | Weights and settings for the research, innovation and postgraduate rankings | 81 |
+| [38-keralam-college-standings.csv](csv/38-keralam-college-standings.csv) | Every Keralam college: rank, district, score, band and rank in India, plus those not rated | 150 |

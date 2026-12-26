@@ -7,7 +7,7 @@ This repository holds two independent data-driven rankings of higher education i
 
 | Study | Report | Data and explanation |
 | --- | --- | --- |
-| **Academic Quality Ranking Framework 2026 (Keralam Focus)**: engineering colleges, research, subjects, innovation and postgraduate programmes | [PDF, 58 pages](reports/academic-quality-ranking-framework-2026.pdf) | [academic-quality-framework-2026](academic-quality-framework-2026/README.md) |
+| **Academic Quality Ranking Framework 2026 (Keralam Focus)**: engineering colleges, research, subjects, innovation and postgraduate programmes | [PDF, 63 pages](reports/academic-quality-ranking-framework-2026.pdf) | [academic-quality-framework-2026](academic-quality-framework-2026/README.md) |
 | **Administrative Quality Ranking of Indian Universities 2026**: leadership, openness, international standing, finance, innovation and research | [PDF, 45 pages](reports/administrative-quality-ranking-2026.pdf) | [administrative-quality-ranking-2026](administrative-quality-ranking-2026/README.md) |
 
 ## Who comes first
@@ -15,6 +15,7 @@ This repository holds two independent data-driven rankings of higher education i
 | Ranking | First three, with scores out of 100 |
 | --- | --- |
 | [Engineering colleges in Keralam](academic-quality-framework-2026/csv/01-college-ratings.csv), 130 rated | College of Engineering Trivandrum (67.1), TKM College of Engineering (64.0), Amal Jyothi College of Engineering, Kanjirappally (53.6) |
+| [**Every Keralam college and its standing**](academic-quality-framework-2026/KERALAM-COLLEGES.md) | The full list, by rank and by district |
 | [Engineering institutions in India](academic-quality-framework-2026/csv/03-india-engineering-ratings.csv), 490 rated | IIT Bombay (82.7), IIT Madras (81.9), IIT Delhi (81.1) |
 | [Research institutions in India](academic-quality-framework-2026/csv/29-national-research-ranking.csv), 1,006 rated | ICRISAT (74.2), IIT Kharagpur (72.4), IIT Delhi (70.1) |
 | [Administrative quality](administrative-quality-ranking-2026/csv/01-all-universities.csv), 356 ranked of 1,470 | IIIT Hyderabad (82.7), IIT Kharagpur (78.0), IIT Delhi (74.9) |
