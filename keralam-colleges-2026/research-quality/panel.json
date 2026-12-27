@@ -1,0 +1,122 @@
+[
+ {
+  "name": "Massachusetts Institute of Technology",
+  "country": "United States",
+  "id": "I63966007",
+  "group": "Leading"
+ },
+ {
+  "name": "ETH Zurich",
+  "country": "Switzerland",
+  "id": "I35440088",
+  "group": "Leading"
+ },
+ {
+  "name": "Nanyang Technological University",
+  "country": "Singapore",
+  "id": "I172675005",
+  "group": "Leading"
+ },
+ {
+  "name": "Imperial College London",
+  "country": "United Kingdom",
+  "id": "I47508984",
+  "group": "Leading"
+ },
+ {
+  "name": "Tsinghua University",
+  "country": "China",
+  "id": "I99065089",
+  "group": "Leading"
+ },
+ {
+  "name": "Purdue University",
+  "country": "United States",
+  "id": "I219193219",
+  "group": "Leading"
+ },
+ {
+  "name": "KTH Royal Institute of Technology",
+  "country": "Sweden",
+  "id": "I86987016",
+  "group": "Leading"
+ },
+ {
+  "name": "UNSW Sydney",
+  "country": "Australia",
+  "id": "I31746571",
+  "group": "Leading"
+ },
+ {
+  "name": "Technical University of Munich",
+  "country": "Germany",
+  "id": "I62916508",
+  "group": "Leading"
+ },
+ {
+  "name": "KU Leuven",
+  "country": "Belgium",
+  "id": "I99464096",
+  "group": "Leading"
+ },
+ {
+  "name": "RMIT University",
+  "country": "Australia",
+  "id": "I82951845",
+  "group": "Established"
+ },
+ {
+  "name": "University of Strathclyde",
+  "country": "United Kingdom",
+  "id": "I181647926",
+  "group": "Established"
+ },
+ {
+  "name": "Colorado School of Mines",
+  "country": "United States",
+  "id": "I167576493",
+  "group": "Established"
+ },
+ {
+  "name": "Loughborough University",
+  "country": "United Kingdom",
+  "id": "I143804889",
+  "group": "Established"
+ },
+ {
+  "name": "Universiti Teknologi Malaysia",
+  "country": "Malaysia",
+  "id": "I4576418",
+  "group": "Established"
+ },
+ {
+  "name": "University of Cape Town",
+  "country": "South Africa",
+  "id": "I157614274",
+  "group": "Established"
+ },
+ {
+  "name": "Tampere University",
+  "country": "Finland",
+  "id": "I166825849",
+  "group": "Established"
+ },
+ {
+  "name": "Rochester Institute of Technology",
+  "country": "United States",
+  "id": "I155173764",
+  "group": "Established"
+ },
+ {
+  "name": "University of Portsmouth",
+  "country": "United Kingdom",
+  "id": "I63072094",
+  "group": "Established"
+ },
+ {
+  "name": "Chulalongkorn University",
+  "country": "Thailand",
+  "id": "I158708052",
+  "group": "Established"
+ }
+]

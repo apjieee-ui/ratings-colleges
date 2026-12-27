@@ -1,0 +1,165 @@
+code,institution,rating,status,likely_low,likely_high,papers,citation_impact,top_10_percent_share,core_source_share,index_before_retractions,rating_before_retractions,retracted,share_kept,index
+TVE,College of Engineering Trivandrum (CET),3,firm,2,3,1510,1.02,0.097,0.54,1.0,3,3,0.801,0.8
+TKM,TKM College of Engineering,3,firm,3,3,825,1.19,0.109,0.606,1.14,3,1,0.879,1.0
+AJC,"Amal Jyothi College of Engineering, Kanjirappally",2,firm,2,3,840,0.88,0.086,0.408,0.84,3,1,0.881,0.74
+TRV,Government Engineering College Barton Hill,3,firm,3,4,137,1.11,0.095,0.635,1.07,3,0,1.0,1.07
+MBT,Mar Baselios College of Engineering and Technology (MBCET),3,firm,2,3,276,0.83,0.072,0.533,0.83,3,0,1.0,0.83
+MGP,Saintgits College of Engineering,2,firm,2,3,506,1.31,0.145,0.581,1.29,4,2,0.605,0.78
+KKE,Government Engineering College Kozhikode,4,firm,3,4,83,1.2,0.12,0.663,1.2,4,0,1.0,1.2
+MDL,"Model Engineering College, Kochi (MEC)",3,firm,2,3,120,0.94,0.117,0.342,0.93,3,0,1.0,0.93
+TCR,Government Engineering College Thrissur,2,firm,1,2,389,0.82,0.075,0.512,0.83,3,2,0.486,0.4
+KTE,"Rajiv Gandhi Institute of Technology (RIT), Kottayam",2,firm,1,2,222,0.67,0.05,0.611,0.74,2,1,0.55,0.41
+SJC,"St. Joseph's College of Engineering and Technology, Palai",3,firm,2,3,129,0.99,0.085,0.566,0.96,3,0,1.0,0.96
+SCT,Sree Chitra Thirunal College of Engineering (SCTCE),3,firm,2,3,113,0.77,0.053,0.726,0.85,3,0,1.0,0.85
+FIT,Federal Institute of Science and Technology (FISAT),3,firm,3,4,426,1.11,0.094,0.718,1.11,3,0,1.0,1.11
+MAC,Mar Athanasius College of Engineering (MACE),1,firm,1,1,291,0.62,0.052,0.806,0.82,3,2,0.313,0.26
+NSS,"NSS College of Engineering, Palakkad",2,firm,2,2,337,0.78,0.062,0.536,0.79,2,1,0.703,0.55
+KNR,Government College of Engineering Kannur,2,firm,2,3,189,0.73,0.048,0.529,0.72,2,0,1.0,0.72
+SCM,SCMS School of Engineering and Technology,2,firm,2,2,320,1.33,0.135,0.704,1.33,4,2,0.375,0.5
+CCE,"Christ College of Engineering, Irinjalakuda",3,provisional,2,4,49,0.98,0.082,0.449,0.88,3,0,1.0,0.88
+RET,Rajagiri School of Engineering and Technology (RSET),1,firm,1,1,448,1.0,0.079,0.633,0.98,3,6,0.0,0.0
+PKD,Government Engineering College Palakkad (Sreekrishnapuram),2,firm,2,2,73,0.57,0.027,0.507,0.58,2,0,1.0,0.58
+MES,"MES College of Engineering, Kuttippuram",4,provisional,2,4,44,1.28,0.114,0.659,1.22,4,0,1.0,1.22
+AIK,Albertian Institute of Science and Technology (AISAT),4,firm,3,4,51,1.31,0.137,0.784,1.37,4,0,1.0,1.37
+MCE,Marian Engineering College,3,firm,2,3,110,0.78,0.064,0.582,0.81,3,0,1.0,0.81
+MUT,Muthoot Institute of Technology and Science (MITS),1,firm,1,1,254,0.7,0.063,0.567,0.77,2,2,0.213,0.16
+WYD,Government Engineering College Wayanad,3,firm,2,4,89,0.98,0.09,0.64,1.01,3,0,1.0,1.01
+VJC,Viswajyothi College of Engineering and Technology,4,firm,3,4,109,1.04,0.128,0.807,1.24,4,0,1.0,1.24
+IDK,Government Engineering College Idukki,2,firm,2,3,103,0.74,0.058,0.553,0.77,2,0,1.0,0.77
+ASI,"Adi Shankara Institute of Engineering and Technology, Kalady",1,firm,1,1,361,1.1,0.104,0.389,0.97,3,4,0.0,0.0
+PRC,"Providence College of Engineering, Chengannur",4,firm,4,4,125,1.78,0.176,0.544,1.56,4,0,1.0,1.56
+MBC,Mar Baselios Christian College of Engineering and Technology,3,firm,2,4,54,1.2,0.111,0.519,1.1,3,0,1.0,1.1
+LBT,"LBS Institute of Technology for Women, Poojappura",3,firm,2,3,110,0.8,0.091,0.609,0.92,3,0,1.0,0.92
+VAS,"Vidya Academy of Science and Technology, Thalakkottukara",2,firm,1,3,61,0.62,0.049,0.426,0.62,2,0,1.0,0.62
+CHN,College of Engineering Chengannur (IHRD),2,firm,2,3,73,0.59,0.041,0.493,0.62,2,0,1.0,0.62
+KGR,College of Engineering Kidangoor (CAPE),2,firm,2,3,59,0.54,0.068,0.559,0.72,2,0,1.0,0.72
+CEC,College of Engineering Cherthala (IHRD),,not rated: fewer than 20 papers,,,11,1.03,0.091,0.727,1.07,,0,1.0,1.07
+PRN,College of Engineering Perumon (CAPE),2,provisional,1,3,36,0.94,0.056,0.389,0.75,2,0,1.0,0.75
+RIE,Rajadhani Institute of Engineering and Technology,3,firm,2,4,74,0.96,0.068,0.608,0.91,3,0,1.0,0.91
+UNT,Universal Engineering College,2,firm,1,3,51,0.91,0.039,0.49,0.74,2,0,1.0,0.74
+MBI,Mar Baselios Institute of Technology and Science (MBITS),3,provisional,2,4,32,0.81,0.031,0.75,0.81,3,0,1.0,0.81
+TOC,Toc H Institute of Science and Technology,1,firm,1,1,132,0.67,0.046,0.733,0.79,2,1,0.242,0.19
+ATP,Ahalia School of Engineering and Technology,2,firm,2,2,72,0.37,0.028,0.653,0.57,2,0,1.0,0.57
+KSD,"LBS College of Engineering, Kasaragod",1,provisional,1,1,42,0.6,0.024,0.537,0.59,2,1,0.0,0.0
+VML,Vimal Jyothi Engineering College,1,firm,1,1,191,0.78,0.058,0.275,0.64,2,2,0.0,0.0
+JCE,Jawaharlal College of Engineering and Technology,1,firm,1,1,72,0.67,0.042,0.648,0.73,2,1,0.0,0.0
+JEC,"Jyothi Engineering College, Cheruthuruthy",1,firm,1,1,414,1.36,0.139,0.576,1.29,4,4,0.034,0.04
+IES,IES College of Engineering,3,firm,2,4,50,0.9,0.08,0.6,0.92,3,0,1.0,0.92
+KNP,College of Engineering Karunagappally (IHRD),2,provisional,1,2,35,0.38,0.0,0.514,0.41,2,0,1.0,0.41
+TKR,College of Engineering Trikaripur (CAPE),,not rated: fewer than 20 papers,,,9,0.85,0.0,0.667,0.68,,0,1.0,0.68
+MHP,"ACE College of Engineering, Thiruvallam",3,provisional,2,4,32,0.76,0.062,0.719,0.87,3,0,1.0,0.87
+SHR,Sahrdaya College of Engineering and Technology,1,firm,1,1,241,1.16,0.114,0.403,1.04,3,5,0.0,0.0
+MCK,"Musaliar College of Engineering and Technology, Pathanamthitta",2,firm,2,2,56,0.37,0.0,0.732,0.52,2,0,1.0,0.52
+TLY,College of Engineering Thalassery (CAPE),2,provisional,1,3,31,0.46,0.032,0.452,0.52,2,0,1.0,0.52
+VDA,College of Engineering Vadakara (CAPE),3,provisional,2,4,24,0.75,0.083,0.833,0.99,3,0,1.0,0.99
+NCE,Nehru College of Engineering and Research Centre,1,firm,1,1,84,0.55,0.036,0.542,0.61,2,1,0.0,0.0
+SBC,"Sree Buddha College of Engineering, Pattoor",1,firm,1,1,131,1.0,0.125,0.531,1.07,3,3,0.0,0.0
+VPE,"Mahaguru Institute of Technology, Mavelikara",3,provisional,2,4,45,0.84,0.089,0.689,0.97,3,0,1.0,0.97
+SPT,Sreepathy Institute of Management and Technology,,not rated: fewer than 20 papers,,,19,1.12,0.105,0.263,0.92,,0,1.0,0.92
+CEM,College of Engineering Muttathara (CAPE),4,provisional,3,5,22,1.27,0.227,0.591,1.54,4,0,1.0,1.54
+UCE,"University College of Engineering, Thodupuzha",,not rated: fewer than 20 papers,,,5,0.55,0.0,0.4,0.42,,0,1.0,0.42
+MCT,Mohandas College of Engineering and Technology,4,provisional,2,4,21,0.78,0.143,0.857,1.21,4,0,1.0,1.21
+PJR,College of Engineering Poonjar (IHRD),2,provisional,1,3,27,0.55,0.037,0.37,0.53,2,0,1.0,0.53
+KMW,KMCT College of Engineering for Women,,not rated: fewer than 20 papers,,,12,1.86,0.25,0.417,1.76,,0,1.0,1.76
+CEA,College of Engineering Attingal (IHRD),,not rated: fewer than 20 papers,,,19,1.01,0.105,0.632,1.06,,0,1.0,1.06
+ICE,Ilahia College of Engineering and Technology,1,firm,1,1,55,0.98,0.111,0.537,1.03,3,1,0.0,0.0
+STI,St. Thomas Institute for Science and Technology,2,provisional,1,3,24,0.35,0.042,0.625,0.59,2,0,1.0,0.59
+CMA,"Carmel College of Engineering and Technology, Punnapra",1,provisional,1,1,38,1.24,0.167,0.806,1.44,4,2,0.0,0.0
+ADR,College of Engineering Adoor (IHRD),,not rated: fewer than 20 papers,,,13,1.2,0.167,0.833,1.44,,1,0.0,0.0
+STC,"St. Thomas College of Engineering and Technology, Chengannur",,not rated: fewer than 20 papers,,,11,0.64,0.091,0.818,0.97,,0,1.0,0.97
+AWH,AWH Engineering College,,not rated: fewer than 20 papers,,,9,1.53,0.111,0.667,1.31,,0,1.0,1.31
+MEA,MEA Engineering College,1,firm,1,1,94,1.39,0.118,0.441,1.16,3,1,0.0,0.0
+VIT,VISAT Engineering College,,not rated: fewer than 20 papers,,,19,2.61,0.211,0.579,2.02,,0,1.0,2.02
+PTA,College of Engineering Kallooppara (IHRD),,not rated: fewer than 20 papers,,,9,0.27,0.0,0.556,0.39,,0,1.0,0.39
+MNR,College of Engineering Munnar,2,provisional,1,4,21,0.91,0.048,0.429,0.74,2,0,1.0,0.74
+STM,"St. Thomas College of Engineering and Technology, Mattannur",,not rated: fewer than 20 papers,,,4,0.37,0.0,0.75,0.53,,0,1.0,0.53
+TJE,Thejus Engineering College,3,provisional,2,4,22,0.88,0.091,0.818,1.06,3,0,1.0,1.06
+MZC,"Mount Zion College of Engineering, Kadammanitta",,not rated: fewer than 20 papers,,,16,3.04,0.25,0.938,2.5,,0,1.0,2.5
+PEC,College of Engineering Pathanapuram (CAPE),,not rated: fewer than 20 papers,,,5,1.3,0.2,0.8,1.57,,0,1.0,1.57
+AEC,College of Engineering Aranmula (CAPE),,not rated: fewer than 20 papers,,,13,1.16,0.077,0.308,0.87,,0,1.0,0.87
+VVT,Vedavyasa Institute of Technology,2,provisional,2,3,26,0.34,0.038,0.962,0.75,2,0,1.0,0.75
+LMC,Lourdes Matha College of Science and Technology,,not rated: fewer than 20 papers,,,16,0.63,0.0,0.812,0.67,,0,1.0,0.67
+SNP,"Sree Narayana Institute of Technology, Adoor",2,provisional,1,2,36,0.57,0.028,0.278,0.46,2,0,1.0,0.46
+EKC,Eranad Knowledge City Technical Campus,,not rated: fewer than 20 papers,,,11,2.14,0.182,0.909,1.9,,0,1.0,1.9
+CKC,"Christ Knowledge City, Muvattupuzha",,not rated: fewer than 20 papers,,,6,7.72,0.667,1.0,5.74,,0,1.0,5.74
+MET,"MET'S School of Engineering, Mala",,not rated: fewer than 20 papers,,,11,0.88,0.0,0.909,0.81,,0,1.0,0.81
+BJK,Bishop Jerome Institute,1,provisional,1,2,27,0.55,0.0,0.333,0.39,1,0,1.0,0.39
+CEK,College of Engineering Kottarakkara (IHRD),,not rated: fewer than 20 papers,,,3,0.64,0.0,1.0,0.77,,0,1.0,0.77
+TKI,TKM Institute of Technology,1,firm,1,1,94,1.91,0.165,0.753,1.68,4,9,0.0,0.0
+KME,KMEA Engineering College,1,firm,1,1,57,1.36,0.179,0.554,1.4,4,1,0.0,0.0
+YCE,Younus College of Engineering and Technology,2,provisional,1,3,26,0.77,0.038,0.346,0.61,2,0,1.0,0.61
+MEC,Malabar College of Engineering and Technology,,not rated: fewer than 20 papers,,,3,0.15,0.0,0.667,0.4,,0,1.0,0.4
+RCE,Royal College of Engineering and Technology,,not rated: fewer than 20 papers,,,6,0.66,0.0,0.5,0.52,,0,1.0,0.52
+KMC,KMCT College of Engineering,,not rated: fewer than 20 papers,,,13,0.3,0.0,0.692,0.47,,0,1.0,0.47
+PRP,"College of Engineering and Management, Punnapra (CAPE)",,not rated: fewer than 20 papers,,,9,0.18,0.0,0.667,0.41,,0,1.0,0.41
+SNC,"Sree Narayana Guru College of Engineering and Technology, Payyanur",,not rated: fewer than 20 papers,,,8,0.09,0.0,0.125,0.1,,0,1.0,0.1
+VKE,Valia Koonambaikulathamma College of Engineering and Technology,,not rated: fewer than 20 papers,,,8,0.61,0.125,0.875,1.09,,0,1.0,1.09
+MLM,Mangalam College of Engineering,1,firm,1,1,246,1.59,0.188,0.596,1.54,4,6,0.0,0.0
+TCT,Trinity College of Engineering,,not rated: fewer than 20 papers,,,3,0.56,0.0,0.667,0.56,,0,1.0,0.56
+AME,Rajadhani Institute of Science and Technology,,not rated: fewer than 20 papers,,,10,0.42,0.0,0.9,0.63,,0,1.0,0.63
+MLT,"Malabar Institute of Technology, Anjarakandy",,not rated: fewer than 20 papers,,,4,3.82,0.25,0.5,2.59,,0,1.0,2.59
+BMC,Baselios Mathews II College of Engineering,1,firm,1,1,62,1.32,0.066,0.311,0.9,3,1,0.0,0.0
+NIE,"Nirmala College of Engineering, Chalakudy",,not rated: fewer than 20 papers,,,7,0.39,0.0,0.857,0.59,,0,1.0,0.59
+HGW,"Holy Grace Academy of Engineering, Mala",,not rated: fewer than 20 papers,,,2,0.73,0.0,0.5,0.55,,0,1.0,0.55
+MEE,"MES College of Engineering and Technology, Kunnukara",,not rated: fewer than 20 papers,,,2,0.35,0.0,1.0,0.65,,0,1.0,0.65
+JBT,Jai Bharath College of Management and Engineering Technology,,not rated: fewer than 20 papers,,,7,0.43,0.0,0.714,0.54,,0,1.0,0.54
+SNM,SNM Institute of Management and Technology,,not rated: fewer than 20 papers,,,1,0.0,0.0,0.0,0.0,,0,1.0,0.0
+MEK,"MES Institute of Technology and Management, Chathannoor",,not rated: fewer than 20 papers,,,8,0.24,0.125,0.0,0.5,,0,1.0,0.5
+UKP,UKF College of Engineering and Technology,1,provisional,1,1,36,1.26,0.147,0.706,1.34,4,2,0.0,0.0
+DMC,M. Dasan Institute of Technology,,not rated: fewer than 20 papers,,,1,0.2,0.0,1.0,0.59,,0,1.0,0.59
+CCV,MGM College of Engineering and Pharmaceutical Sciences,,not rated: fewer than 20 papers,,,8,0.59,0.125,0.375,0.83,,0,1.0,0.83
+MUS,Muslim Association College of Engineering,,not rated: fewer than 20 papers,,,6,0.88,0.0,0.833,0.78,,0,1.0,0.78
+ECE,ICCS College of Engineering and Management,,not rated: fewer than 20 papers,,,6,0.16,0.0,0.833,0.49,,0,1.0,0.49
+TCE,Toms College of Engineering,,not rated: fewer than 20 papers,,,2,0.65,0.0,1.0,0.77,,0,1.0,0.77
+JIT,John Cox Memorial CSI Institute of Technology,,not rated: fewer than 20 papers,,,13,0.65,0.0,0.455,0.49,,2,0.0,0.0
+AAP,"Al-Ameen Engineering College, Shoranur",,not rated: fewer than 20 papers,,,3,1.15,0.0,0.667,0.8,,0,1.0,0.8
+AAE,"Al Azhar College of Engineering and Technology, Thodupuzha",,not rated: fewer than 20 papers,,,2,0.33,0.0,1.0,0.64,,0,1.0,0.64
+MCC,"Musaliar College of Engineering, Chirayinkeezhu",,not rated: fewer than 20 papers,,,2,0.07,0.0,1.0,0.54,,0,1.0,0.54
+SNG,Sree Narayana Gurukulam College of Engineering,1,provisional,1,1,39,0.17,0.0,0.605,0.37,1,1,0.0,0.0
+MGE,MGM College of Engineering and Technology,,not rated: fewer than 20 papers,,,1,0.32,0.0,1.0,0.64,,0,1.0,0.64
+SIT,Sarabhai Institute of Science and Technology,,not rated: fewer than 20 papers,,,6,0.67,0.0,0.667,0.61,,0,1.0,0.61
+SNT,"SNGIST Group of Institutions, North Paravur",,not rated: fewer than 20 papers,,,2,0.21,0.0,1.0,0.6,,0,1.0,0.6
+IGW,Indira Gandhi Institute of Engineering and Technology,,not rated: fewer than 20 papers,,,2,0.08,0.0,0.5,0.29,,0,1.0,0.29
+TEC,"Travancore Engineering College, Oyoor",,not rated: fewer than 20 papers,,,3,0.04,0.0,1.0,0.53,,0,1.0,0.53
+CEN,"College of Engineering and Technology, Payyanur",,not rated: fewer than 20 papers,,,2,0.51,0.0,1.0,0.72,,0,1.0,0.72
+PAA,P.A. Aziz College of Engineering and Technology,,not rated: fewer than 20 papers,,,1,0.0,0.0,1.0,0.51,,0,1.0,0.51
+KIT,Kottayam Institute of Technology and Science,,not rated: fewer than 20 papers,,,3,0.53,0.0,0.667,0.55,,0,1.0,0.55
+SBW,"Sree Buddha College of Engineering, Elavumthitta",,not rated: fewer than 20 papers,,,1,0.2,0.0,1.0,0.59,,0,1.0,0.59
+VAK,"Vidya Academy Technical Campus, Kilimanoor",,not rated: fewer than 20 papers,,,10,0.57,0.0,0.889,0.68,,1,0.0,0.0
+MGC,M G College of Engineering,,not rated: no papers found,,,0,,,,,,0,,
+HCE,Heera College of Engineering and Technology,,not rated: no papers found,,,0,,,,,,0,,
+MZW,Mount Zion Institute of Science and Technology,,not rated: fewer than 20 papers,,,2,0.49,0.0,0.5,0.45,,0,1.0,0.45
+KMT,KMCT College of Engineering for Emerging Technology and Management,,not rated: no papers found,,,0,,,,,,0,,
+KMI,"KMCT Institute of Technology and Management, Kuttippuram",,not rated: no papers found,,,0,,,,,,0,,
+KMV,"KMCT College of Technology and Management, Vadakara",,not rated: no papers found,,,0,,,,,,0,,
+KMY,"KMCT Institute of Engineering and Management, Angadippuram",,not rated: no papers found,,,0,,,,,,0,,
+KMZ,"KMCT College of Engineering and Management, Kasaragod",,not rated: no papers found,,,0,,,,,,0,,
+GIK,"Gregorian Institute of Technology, Kottayam",,not rated: no papers found,,,0,,,,,,0,,
+CIM,"Mentor Academy for Design, Entrepreneurship, Innovation and Technology",,not rated: no papers found,,,0,,,,,,0,,
+KCT,"Kelappaji College of Agricultural Engineering and Food Technology, Tavanur",3,firm,2,3,143,0.8,0.049,0.748,0.86,3,0,1.0,0.86
+CDT,"Verghese Kurien Institute of Dairy and Food Technology, Mannuthy",,not rated: no papers found,,,0,,,,,,0,,
+CDI,"College of Dairy Science and Technology, Kolahalamedu",,not rated: no papers found,,,0,,,,,,0,,
+CDP,"College of Dairy Science and Technology, Pookode",,not rated: no papers found,,,0,,,,,,0,,
+CDV,"College of Dairy Science and Technology, Thiruvananthapuram",,not rated: no papers found,,,0,,,,,,0,,
+COU,KUFOS School of Ocean Engineering and Underwater Technology,,not rated: no papers found,,,0,,,,,,0,,
+UCK,"University College of Engineering, Kariavattom",,not rated: fewer than 20 papers,,,2,1.0,0.5,0.5,2.26,,0,1.0,2.26
+UCC,Calicut University Institute of Engineering and Technology,,not rated: fewer than 20 papers,,,2,0.93,0.0,0.5,0.63,,0,1.0,0.63
+NITC,National Institute of Technology Calicut,3,firm,3,3,4626,1.05,0.094,0.777,1.12,3,8,0.827,0.93
+IITPKD,Indian Institute of Technology Palakkad,4,firm,4,4,1656,1.37,0.129,0.722,1.33,4,0,1.0,1.33
+IIST,Indian Institute of Space Science and Technology,3,firm,3,3,1825,0.97,0.08,0.681,0.99,3,0,1.0,0.99
+IIITK,Indian Institute of Information Technology Kottayam,3,firm,3,3,517,1.34,0.138,0.562,1.26,4,1,0.807,1.02
+IISER,Indian Institute of Science Education and Research Thiruvananthapuram,3,firm,3,3,1761,1.13,0.103,0.927,1.26,4,2,0.886,1.11
+CUSAT,Cochin University of Science and Technology,3,firm,3,3,4727,1.04,0.091,0.801,1.12,3,9,0.81,0.9
+CUCEK,Cochin University College of Engineering Kuttanad,1,provisional,1,1,42,1.63,0.195,0.707,1.64,4,1,0.0,0.0
+AMRITA,"Amrita Vishwa Vidyapeetham, Amritapuri campus",3,firm,3,3,3536,2.02,0.209,0.568,1.77,4,14,0.604,1.07
+AMRITAK,"Amrita Vishwa Vidyapeetham, Kochi campus",,not rated: no papers found,,,0,,,,,,0,,
+ERDCI,ER&DCI Institute of Technology (C-DAC),,not rated: fewer than 20 papers,,,15,0.85,0.067,0.2,0.66,,0,1.0,0.66
+NIELIT,NIELIT Calicut,2,provisional,1,2,37,0.23,0.0,0.703,0.45,2,0,1.0,0.45
+DUK,Digital University Kerala,4,firm,4,5,160,1.75,0.244,0.65,1.82,4,0,1.0,1.82
+KTU,APJ Abdul Kalam Technological University,,not rated: no papers found,,,0,,,,,,0,,
+UOK,University of Kerala,3,firm,3,3,3772,1.09,0.104,0.782,1.17,3,5,0.867,1.01
+MGU,"Mahatma Gandhi University, Kottayam",3,firm,3,3,2886,1.21,0.115,0.738,1.23,4,5,0.827,1.02
+CU,University of Calicut,2,firm,2,2,2450,0.92,0.071,0.787,1.0,3,9,0.633,0.63
+KNU,Kannur University,2,firm,2,3,799,0.98,0.083,0.759,1.04,3,2,0.75,0.78
+CUK,Central University of Kerala,4,firm,4,4,1480,1.79,0.16,0.755,1.61,4,1,0.932,1.5
+SCTIMST,Sree Chitra Tirunal Institute for Medical Sciences and Technology,3,firm,3,3,1879,1.02,0.096,0.879,1.17,3,2,0.894,1.04

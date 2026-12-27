@@ -1,0 +1,1467 @@
+[
+ {
+  "code": "TVE",
+  "institution": "College of Engineering Trivandrum (CET)",
+  "openalex_institution": "",
+  "search": [
+   "College of Engineering Trivandrum",
+   "College of Engineering Thiruvananthapuram"
+  ],
+  "must_match": "^(?!.*(sree chitra|chitra thirunal|barton|marian|mohandas|lourdes|heera|mar baselios|musaliar|government engineering|rajadhani|trinity|muslim|sarabhai|ace college|aziz|vidya|attingal|muttathara)).*college of engineering[ ,\\-(]*(cet\\)?,? ?)?(trivandrum|thiruvananthapuram)"
+ },
+ {
+  "code": "TKM",
+  "institution": "TKM College of Engineering",
+  "openalex_institution": "",
+  "search": [
+   "TKM College of Engineering",
+   "T K M College of Engineering",
+   "Thangal Kunju Musaliar College of Engineering"
+  ],
+  "must_match": "t\\.? ?k\\.? ?m\\.? college of eng|thangal kunju musaliar college"
+ },
+ {
+  "code": "AJC",
+  "institution": "Amal Jyothi College of Engineering, Kanjirappally",
+  "openalex_institution": "",
+  "search": [
+   "Amal Jyothi College"
+  ],
+  "must_match": "amal ?jyothi college"
+ },
+ {
+  "code": "TRV",
+  "institution": "Government Engineering College Barton Hill",
+  "openalex_institution": "",
+  "search": [
+   "Engineering College Barton Hill"
+  ],
+  "must_match": "engineering college,? barton ?hill"
+ },
+ {
+  "code": "MBT",
+  "institution": "Mar Baselios College of Engineering and Technology (MBCET)",
+  "openalex_institution": "",
+  "search": [
+   "Mar Baselios College of Engineering"
+  ],
+  "must_match": "mar baselios college of eng"
+ },
+ {
+  "code": "MGP",
+  "institution": "Saintgits College of Engineering",
+  "openalex_institution": "",
+  "search": [
+   "Saintgits College of Engineering",
+   "Saintgits"
+  ],
+  "must_match": "saint ?gits (college of eng|\\(auton)|saintgits college(?! of (applied|nurs))"
+ },
+ {
+  "code": "KKE",
+  "institution": "Government Engineering College Kozhikode",
+  "openalex_institution": "",
+  "search": [
+   "Government Engineering College Kozhikode",
+   "Govt Engineering College Kozhikode",
+   "Government Engineering College Calicut"
+  ],
+  "must_match": "(government|govt\\.?) engineering college,? (west ?hill,? )?(kozhikode|calicut)"
+ },
+ {
+  "code": "MDL",
+  "institution": "Model Engineering College, Kochi (MEC)",
+  "openalex_institution": "",
+  "search": [
+   "Model Engineering College"
+  ],
+  "must_match": "model engineering college.*(kerala|kochi|cochin|thrikk|ernakulam|india)"
+ },
+ {
+  "code": "TCR",
+  "institution": "Government Engineering College Thrissur",
+  "openalex_institution": "",
+  "search": [
+   "Government Engineering College Thrissur",
+   "Govt Engineering College Thrissur",
+   "Government Engineering College Trichur",
+   "Govt Engineering College Trichur"
+  ],
+  "must_match": "(government|govt\\.?) engineering college,? (thri+ss?ur|trichur|trissur)"
+ },
+ {
+  "code": "KTE",
+  "institution": "Rajiv Gandhi Institute of Technology (RIT), Kottayam",
+  "openalex_institution": "",
+  "search": [
+   "Rajiv Gandhi Institute of Technology Kottayam",
+   "Rajiv Gandhi Institute of Technology Government Engineering College",
+   "Rajiv Gandhi Institute of Technology Kerala"
+  ],
+  "must_match": "rajiv gandhi institute of tech.*(kottayam|pampady|velloor|kerala)"
+ },
+ {
+  "code": "SJC",
+  "institution": "St. Joseph's College of Engineering and Technology, Palai",
+  "openalex_institution": "",
+  "search": [
+   "St Joseph's College of Engineering and Technology Palai",
+   "St Josephs College of Engineering and Technology Palai",
+   "St. Joseph's College of Engineering and Technology Kottayam",
+   "St. Joseph's College of Engineering and Technology"
+  ],
+  "must_match": "joseph.?s? college of engineering (and|&) tech.*(pala|kottayam|choond|kerala)"
+ },
+ {
+  "code": "SCT",
+  "institution": "Sree Chitra Thirunal College of Engineering (SCTCE)",
+  "openalex_institution": "",
+  "search": [
+   "Sree Chitra Thirunal College of Engineering"
+  ],
+  "must_match": "sree chitra th?iruna?l college of eng"
+ },
+ {
+  "code": "FIT",
+  "institution": "Federal Institute of Science and Technology (FISAT)",
+  "openalex_institution": "",
+  "search": [
+   "Federal Institute of Science and Technology"
+  ],
+  "must_match": "federal institute of science"
+ },
+ {
+  "code": "MAC",
+  "institution": "Mar Athanasius College of Engineering (MACE)",
+  "openalex_institution": "",
+  "search": [
+   "Mar Athanasius College of Engineering"
+  ],
+  "must_match": "mar athanasius college of eng"
+ },
+ {
+  "code": "NSS",
+  "institution": "NSS College of Engineering, Palakkad",
+  "openalex_institution": "",
+  "search": [
+   "NSS College of Engineering",
+   "N S S College of Engineering"
+  ],
+  "must_match": "n\\.? ?s\\.? ?s\\.? college of eng"
+ },
+ {
+  "code": "KNR",
+  "institution": "Government College of Engineering Kannur",
+  "openalex_institution": "",
+  "search": [
+   "Government College of Engineering Kannur",
+   "Govt College of Engineering Kannur"
+  ],
+  "must_match": "(government|govt\\.?) college of eng\\w*,? (parassinikadavu,? )?(dharmasala,? )?kannur"
+ },
+ {
+  "code": "SCM",
+  "institution": "SCMS School of Engineering and Technology",
+  "openalex_institution": "",
+  "search": [
+   "SCMS School of Engineering"
+  ],
+  "must_match": "scms school of eng"
+ },
+ {
+  "code": "CCE",
+  "institution": "Christ College of Engineering, Irinjalakuda",
+  "openalex_institution": "",
+  "search": [
+   "Christ College of Engineering"
+  ],
+  "must_match": "christ college of eng.*(irinj|thrissur|kerala|trichur)"
+ },
+ {
+  "code": "RET",
+  "institution": "Rajagiri School of Engineering and Technology (RSET)",
+  "openalex_institution": "",
+  "search": [
+   "Rajagiri School of Engineering"
+  ],
+  "must_match": "rajagiri school of eng"
+ },
+ {
+  "code": "PKD",
+  "institution": "Government Engineering College Palakkad (Sreekrishnapuram)",
+  "openalex_institution": "",
+  "search": [
+   "Government Engineering College Palakkad",
+   "Government Engineering College Sreekrishnapuram",
+   "Govt Engineering College Palakkad",
+   "Govt Engineering College Sreekrishnapuram"
+  ],
+  "must_match": "(government|govt\\.?) engineering college,? (sreekrishnapuram|palakkad|mannampatta)"
+ },
+ {
+  "code": "MES",
+  "institution": "MES College of Engineering, Kuttippuram",
+  "openalex_institution": "",
+  "search": [
+   "MES College of Engineering Kuttippuram",
+   "MES College of Engineering"
+  ],
+  "must_match": "\\bm\\.?e\\.?s\\.? college of engineering(?! (and|&) tech).*(kuttip|malappuram|kerala|thrikkan)"
+ },
+ {
+  "code": "AIK",
+  "institution": "Albertian Institute of Science and Technology (AISAT)",
+  "openalex_institution": "",
+  "search": [
+   "Albertian Institute"
+  ],
+  "must_match": "albertian inst"
+ },
+ {
+  "code": "MCE",
+  "institution": "Marian Engineering College",
+  "openalex_institution": "",
+  "search": [
+   "Marian Engineering College"
+  ],
+  "must_match": "marian engineering college"
+ },
+ {
+  "code": "MUT",
+  "institution": "Muthoot Institute of Technology and Science (MITS)",
+  "openalex_institution": "",
+  "search": [
+   "Muthoot Institute of Technology"
+  ],
+  "must_match": "muthoot institute of tech"
+ },
+ {
+  "code": "WYD",
+  "institution": "Government Engineering College Wayanad",
+  "openalex_institution": "",
+  "search": [
+   "Government Engineering College Wayanad",
+   "Govt Engineering College Wayanad"
+  ],
+  "must_match": "(government|govt\\.?) engineering college,? (mananthavady,? )?(wayanad|mananth)"
+ },
+ {
+  "code": "VJC",
+  "institution": "Viswajyothi College of Engineering and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Viswajyothi College of Engineering"
+  ],
+  "must_match": "viswa ?jyothi college"
+ },
+ {
+  "code": "IDK",
+  "institution": "Government Engineering College Idukki",
+  "openalex_institution": "",
+  "search": [
+   "Government Engineering College Idukki",
+   "Govt Engineering College Idukki"
+  ],
+  "must_match": "(government|govt\\.?) engineering college,? (painavu,? )?idukki"
+ },
+ {
+  "code": "ASI",
+  "institution": "Adi Shankara Institute of Engineering and Technology, Kalady",
+  "openalex_institution": "",
+  "search": [
+   "Adi Shankara Institute"
+  ],
+  "must_match": "adi shankara institute"
+ },
+ {
+  "code": "PRC",
+  "institution": "Providence College of Engineering, Chengannur",
+  "openalex_institution": "",
+  "search": [
+   "Providence College of Engineering"
+  ],
+  "must_match": "providence college of eng"
+ },
+ {
+  "code": "MBC",
+  "institution": "Mar Baselios Christian College of Engineering and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Mar Baselios Christian College"
+  ],
+  "must_match": "mar baselios christian"
+ },
+ {
+  "code": "LBT",
+  "institution": "LBS Institute of Technology for Women, Poojappura",
+  "openalex_institution": "",
+  "search": [
+   "LBS Institute of Technology for Women",
+   "L B S Institute of Technology for Women"
+  ],
+  "must_match": "l\\.? ?b\\.? ?s\\.? institute of technology"
+ },
+ {
+  "code": "VAS",
+  "institution": "Vidya Academy of Science and Technology, Thalakkottukara",
+  "openalex_institution": "",
+  "search": [
+   "Vidya Academy of Science and Technology"
+  ],
+  "must_match": "^(?!.*(technical campus|kilimanoor|thiruvan|trivan)).*vidya academy of science"
+ },
+ {
+  "code": "CHN",
+  "institution": "College of Engineering Chengannur (IHRD)",
+  "openalex_institution": "",
+  "search": [
+   "College of Engineering Chengannur"
+  ],
+  "must_match": "^(?!.*(thomas|providence|zion)).*college of eng\\w*,? chengannur"
+ },
+ {
+  "code": "KGR",
+  "institution": "College of Engineering Kidangoor (CAPE)",
+  "openalex_institution": "",
+  "search": [
+   "College of Engineering Kidangoor"
+  ],
+  "must_match": "college of eng\\w*,? kidang"
+ },
+ {
+  "code": "CEC",
+  "institution": "College of Engineering Cherthala (IHRD)",
+  "openalex_institution": "",
+  "search": [
+   "College of Engineering Cherthala"
+  ],
+  "must_match": "college of eng\\w*,? cherthala"
+ },
+ {
+  "code": "PRN",
+  "institution": "College of Engineering Perumon (CAPE)",
+  "openalex_institution": "",
+  "search": [
+   "College of Engineering Perumon"
+  ],
+  "must_match": "college of eng\\w*,? perumon"
+ },
+ {
+  "code": "RIE",
+  "institution": "Rajadhani Institute of Engineering and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Rajadhani Institute of Engineering"
+  ],
+  "must_match": "rajadhani institute of eng"
+ },
+ {
+  "code": "UNT",
+  "institution": "Universal Engineering College",
+  "openalex_institution": "",
+  "search": [
+   "Universal Engineering College"
+  ],
+  "must_match": "universal engineering college.*(kerala|thrissur|vallivat|irinj|trichur)"
+ },
+ {
+  "code": "MBI",
+  "institution": "Mar Baselios Institute of Technology and Science (MBITS)",
+  "openalex_institution": "",
+  "search": [
+   "Mar Baselios Institute of Technology"
+  ],
+  "must_match": "mar baselios institute of tech"
+ },
+ {
+  "code": "TOC",
+  "institution": "Toc H Institute of Science and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Toc H Institute of Science"
+  ],
+  "must_match": "toc ?-?h institute of sci"
+ },
+ {
+  "code": "ATP",
+  "institution": "Ahalia School of Engineering and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Ahalia School of Engineering"
+  ],
+  "must_match": "ahalia school of eng"
+ },
+ {
+  "code": "KSD",
+  "institution": "LBS College of Engineering, Kasaragod",
+  "openalex_institution": "",
+  "search": [
+   "LBS College of Engineering",
+   "L B S College of Engineering"
+  ],
+  "must_match": "l\\.? ?b\\.? ?s\\.? college of eng"
+ },
+ {
+  "code": "VML",
+  "institution": "Vimal Jyothi Engineering College",
+  "openalex_institution": "",
+  "search": [
+   "Vimal Jyothi Engineering College"
+  ],
+  "must_match": "vimal ?jyothi eng"
+ },
+ {
+  "code": "JCE",
+  "institution": "Jawaharlal College of Engineering and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Jawaharlal College of Engineering"
+  ],
+  "must_match": "jawaharlal college of eng"
+ },
+ {
+  "code": "JEC",
+  "institution": "Jyothi Engineering College, Cheruthuruthy",
+  "openalex_institution": "",
+  "search": [
+   "Jyothi Engineering College"
+  ],
+  "must_match": "^(?!.*vimal).*\\bjyothi engineering college.*(kerala|thrissur|cheruth|trichur)"
+ },
+ {
+  "code": "IES",
+  "institution": "IES College of Engineering",
+  "openalex_institution": "",
+  "search": [
+   "IES College of Engineering"
+  ],
+  "must_match": "\\bies college of eng.*(kerala|thrissur|chitt)"
+ },
+ {
+  "code": "KNP",
+  "institution": "College of Engineering Karunagappally (IHRD)",
+  "openalex_institution": "",
+  "search": [
+   "College of Engineering Karunagappally",
+   "College of Engineering Karunagapally"
+  ],
+  "must_match": "college of eng\\w*,? karunag"
+ },
+ {
+  "code": "TKR",
+  "institution": "College of Engineering Trikaripur (CAPE)",
+  "openalex_institution": "",
+  "search": [
+   "College of Engineering Trikaripur",
+   "College of Engineering Thrikaripur"
+  ],
+  "must_match": "college of eng\\w*,? th?rikk?arip"
+ },
+ {
+  "code": "MHP",
+  "institution": "ACE College of Engineering, Thiruvallam",
+  "openalex_institution": "",
+  "search": [
+   "ACE College of Engineering"
+  ],
+  "must_match": "\\bACE college of engineering.*(thiruv|triv|kerala)"
+ },
+ {
+  "code": "SHR",
+  "institution": "Sahrdaya College of Engineering and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Sahrdaya College of Engineering"
+  ],
+  "must_match": "sahrdaya college of eng"
+ },
+ {
+  "code": "MCK",
+  "institution": "Musaliar College of Engineering and Technology, Pathanamthitta",
+  "openalex_institution": "",
+  "search": [
+   "Musaliar College of Engineering and Technology"
+  ],
+  "must_match": "^(?!.*(thangal|kunju|chiray|thiruvan|trivan|kollam)).*musaliar college of engineering (and|&) tech"
+ },
+ {
+  "code": "TLY",
+  "institution": "College of Engineering Thalassery (CAPE)",
+  "openalex_institution": "",
+  "search": [
+   "College of Engineering Thalassery"
+  ],
+  "must_match": "college of eng\\w*,? thalass"
+ },
+ {
+  "code": "VDA",
+  "institution": "College of Engineering Vadakara (CAPE)",
+  "openalex_institution": "",
+  "search": [
+   "College of Engineering Vadakara",
+   "College of Engineering Vatakara"
+  ],
+  "must_match": "college of eng\\w*,? va[dt]akara"
+ },
+ {
+  "code": "NCE",
+  "institution": "Nehru College of Engineering and Research Centre",
+  "openalex_institution": "",
+  "search": [
+   "Nehru College of Engineering and Research Centre"
+  ],
+  "must_match": "nehru college of engineering (and|&) research"
+ },
+ {
+  "code": "SBC",
+  "institution": "Sree Buddha College of Engineering, Pattoor",
+  "openalex_institution": "",
+  "search": [
+   "Sree Buddha College of Engineering"
+  ],
+  "must_match": "^(?!.*(women|elavum|ayathil)).*sree buddha college of eng"
+ },
+ {
+  "code": "VPE",
+  "institution": "Mahaguru Institute of Technology, Mavelikara",
+  "openalex_institution": "",
+  "search": [
+   "Mahaguru Institute of Technology",
+   "Vellappally Natesan College of Engineering"
+  ],
+  "must_match": "mahaguru inst|vellappally natesan college"
+ },
+ {
+  "code": "SPT",
+  "institution": "Sreepathy Institute of Management and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Sreepathy Institute of Management"
+  ],
+  "must_match": "sreepathy inst"
+ },
+ {
+  "code": "CEM",
+  "institution": "College of Engineering Muttathara (CAPE)",
+  "openalex_institution": "",
+  "search": [
+   "College of Engineering Muttathara"
+  ],
+  "must_match": "college of eng\\w*,? muttathara"
+ },
+ {
+  "code": "UCE",
+  "institution": "University College of Engineering, Thodupuzha",
+  "openalex_institution": "",
+  "search": [
+   "University College of Engineering Thodupuzha"
+  ],
+  "must_match": "university college of eng\\w*,? (muttom,? )?thodup"
+ },
+ {
+  "code": "MCT",
+  "institution": "Mohandas College of Engineering and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Mohandas College of Engineering"
+  ],
+  "must_match": "mohandas college of eng"
+ },
+ {
+  "code": "PJR",
+  "institution": "College of Engineering Poonjar (IHRD)",
+  "openalex_institution": "",
+  "search": [
+   "College of Engineering Poonjar"
+  ],
+  "must_match": "college of eng\\w*,? poonjar"
+ },
+ {
+  "code": "KMW",
+  "institution": "KMCT College of Engineering for Women",
+  "openalex_institution": "",
+  "search": [
+   "KMCT College of Engineering for Women"
+  ],
+  "must_match": "kmct college of engineering for women"
+ },
+ {
+  "code": "CEA",
+  "institution": "College of Engineering Attingal (IHRD)",
+  "openalex_institution": "",
+  "search": [
+   "College of Engineering Attingal"
+  ],
+  "must_match": "college of eng\\w*,? attingal"
+ },
+ {
+  "code": "ICE",
+  "institution": "Ilahia College of Engineering and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Ilahia College of Engineering"
+  ],
+  "must_match": "ilahia college of eng"
+ },
+ {
+  "code": "STI",
+  "institution": "St. Thomas Institute for Science and Technology",
+  "openalex_institution": "",
+  "search": [
+   "St Thomas Institute for Science and Technology"
+  ],
+  "must_match": "thomas institute (for|of) science.*"
+ },
+ {
+  "code": "CMA",
+  "institution": "Carmel College of Engineering and Technology, Punnapra",
+  "openalex_institution": "",
+  "search": [
+   "Carmel College of Engineering"
+  ],
+  "must_match": "\\bcarmel college of eng"
+ },
+ {
+  "code": "ADR",
+  "institution": "College of Engineering Adoor (IHRD)",
+  "openalex_institution": "",
+  "search": [
+   "College of Engineering Adoor"
+  ],
+  "must_match": "college of eng\\w*,? adoor"
+ },
+ {
+  "code": "STC",
+  "institution": "St. Thomas College of Engineering and Technology, Chengannur",
+  "openalex_institution": "",
+  "search": [
+   "St Thomas College of Engineering and Technology"
+  ],
+  "must_match": "thomas college of eng.*(chengann|kozhuv)"
+ },
+ {
+  "code": "AWH",
+  "institution": "AWH Engineering College",
+  "openalex_institution": "",
+  "search": [
+   "AWH Engineering College"
+  ],
+  "must_match": "\\bawh eng"
+ },
+ {
+  "code": "MEA",
+  "institution": "MEA Engineering College",
+  "openalex_institution": "",
+  "search": [
+   "MEA Engineering College"
+  ],
+  "must_match": "\\bmea engineering college"
+ },
+ {
+  "code": "VIT",
+  "institution": "VISAT Engineering College",
+  "openalex_institution": "",
+  "search": [
+   "VISAT Engineering College"
+  ],
+  "must_match": "\\bvisat eng"
+ },
+ {
+  "code": "PTA",
+  "institution": "College of Engineering Kallooppara (IHRD)",
+  "openalex_institution": "",
+  "search": [
+   "College of Engineering Kallooppara",
+   "College of Engineering Kalloopara"
+  ],
+  "must_match": "college of eng\\w*,? kall?oo?p"
+ },
+ {
+  "code": "MNR",
+  "institution": "College of Engineering Munnar",
+  "openalex_institution": "",
+  "search": [
+   "College of Engineering Munnar"
+  ],
+  "must_match": "college of eng\\w*,? munnar"
+ },
+ {
+  "code": "STM",
+  "institution": "St. Thomas College of Engineering and Technology, Mattannur",
+  "openalex_institution": "",
+  "search": [
+   "St Thomas College of Engineering and Technology"
+  ],
+  "must_match": "thomas college of eng.*(mattann|kannur|sivap)"
+ },
+ {
+  "code": "TJE",
+  "institution": "Thejus Engineering College",
+  "openalex_institution": "",
+  "search": [
+   "Thejus Engineering College"
+  ],
+  "must_match": "thejus eng"
+ },
+ {
+  "code": "MZC",
+  "institution": "Mount Zion College of Engineering, Kadammanitta",
+  "openalex_institution": "",
+  "search": [
+   "Mount Zion College of Engineering"
+  ],
+  "must_match": "mount zion college of eng.*(kadamm|pathanam|kerala)"
+ },
+ {
+  "code": "PEC",
+  "institution": "College of Engineering Pathanapuram (CAPE)",
+  "openalex_institution": "",
+  "search": [
+   "College of Engineering Pathanapuram"
+  ],
+  "must_match": "college of eng\\w*,? pathanapuram"
+ },
+ {
+  "code": "AEC",
+  "institution": "College of Engineering Aranmula (CAPE)",
+  "openalex_institution": "",
+  "search": [
+   "College of Engineering Aranmula"
+  ],
+  "must_match": "college of eng\\w*,? aranmula"
+ },
+ {
+  "code": "VVT",
+  "institution": "Vedavyasa Institute of Technology",
+  "openalex_institution": "",
+  "search": [
+   "Vedavyasa Institute of Technology"
+  ],
+  "must_match": "vedavyasa inst"
+ },
+ {
+  "code": "LMC",
+  "institution": "Lourdes Matha College of Science and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Lourdes Matha College"
+  ],
+  "must_match": "lourdes matha college of science"
+ },
+ {
+  "code": "SNP",
+  "institution": "Sree Narayana Institute of Technology, Adoor",
+  "openalex_institution": "",
+  "search": [
+   "Sree Narayana Institute of Technology"
+  ],
+  "must_match": "^(?!.*kollam).*sree narayana institute of tech"
+ },
+ {
+  "code": "EKC",
+  "institution": "Eranad Knowledge City Technical Campus",
+  "openalex_institution": "",
+  "search": [
+   "Eranad Knowledge City"
+  ],
+  "must_match": "eranad know"
+ },
+ {
+  "code": "CKC",
+  "institution": "Christ Knowledge City, Muvattupuzha",
+  "openalex_institution": "",
+  "search": [
+   "Christ Knowledge City"
+  ],
+  "must_match": "christ knowledge"
+ },
+ {
+  "code": "MET",
+  "institution": "MET'S School of Engineering, Mala",
+  "openalex_institution": "",
+  "search": [
+   "METS School of Engineering",
+   "MET'S School of Engineering"
+  ],
+  "must_match": "met.?s school of eng"
+ },
+ {
+  "code": "BJK",
+  "institution": "Bishop Jerome Institute",
+  "openalex_institution": "",
+  "search": [
+   "Bishop Jerome Institute"
+  ],
+  "must_match": "bishop jerome"
+ },
+ {
+  "code": "CEK",
+  "institution": "College of Engineering Kottarakkara (IHRD)",
+  "openalex_institution": "",
+  "search": [
+   "College of Engineering Kottarakkara"
+  ],
+  "must_match": "college of eng\\w*,? kottarak"
+ },
+ {
+  "code": "TKI",
+  "institution": "TKM Institute of Technology",
+  "openalex_institution": "",
+  "search": [
+   "TKM Institute of Technology"
+  ],
+  "must_match": "\\btkm institute of tech"
+ },
+ {
+  "code": "KME",
+  "institution": "KMEA Engineering College",
+  "openalex_institution": "",
+  "search": [
+   "KMEA Engineering College"
+  ],
+  "must_match": "kmea eng"
+ },
+ {
+  "code": "YCE",
+  "institution": "Younus College of Engineering and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Younus College of Engineering"
+  ],
+  "must_match": "younus college of eng"
+ },
+ {
+  "code": "MEC",
+  "institution": "Malabar College of Engineering and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Malabar College of Engineering"
+  ],
+  "must_match": "malabar college of eng"
+ },
+ {
+  "code": "RCE",
+  "institution": "Royal College of Engineering and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Royal College of Engineering and Technology"
+  ],
+  "must_match": "royal college of engineering.*(kerala|thrissur|akkik|chira)"
+ },
+ {
+  "code": "KMC",
+  "institution": "KMCT College of Engineering",
+  "openalex_institution": "",
+  "search": [
+   "KMCT College of Engineering"
+  ],
+  "must_match": "^(?!.*women).*kmct college of eng"
+ },
+ {
+  "code": "PRP",
+  "institution": "College of Engineering and Management, Punnapra (CAPE)",
+  "openalex_institution": "",
+  "search": [
+   "College of Engineering and Management Punnapra",
+   "College of Engineering and Management Alappuzha"
+  ],
+  "must_match": "college of engineering (and|&) management.*(punnapra|alap|kerala)"
+ },
+ {
+  "code": "SNC",
+  "institution": "Sree Narayana Guru College of Engineering and Technology, Payyanur",
+  "openalex_institution": "",
+  "search": [
+   "Sree Narayana Guru College of Engineering"
+  ],
+  "must_match": "sree narayana guru college of eng"
+ },
+ {
+  "code": "VKE",
+  "institution": "Valia Koonambaikulathamma College of Engineering and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Valia Koonambaikulathamma College"
+  ],
+  "must_match": "valia koonamb"
+ },
+ {
+  "code": "MLM",
+  "institution": "Mangalam College of Engineering",
+  "openalex_institution": "",
+  "search": [
+   "Mangalam College of Engineering"
+  ],
+  "must_match": "\\bmangalam college of eng"
+ },
+ {
+  "code": "TCT",
+  "institution": "Trinity College of Engineering",
+  "openalex_institution": "",
+  "search": [
+   "Trinity College of Engineering Trivandrum",
+   "Trinity College of Engineering Thiruvananthapuram",
+   "Trinity College of Engineering Naruvamoodu",
+   "Trinity College of Engineering Kerala"
+  ],
+  "must_match": "trinity college of eng.*(triv|thiruvan|naruv|kerala)"
+ },
+ {
+  "code": "AME",
+  "institution": "Rajadhani Institute of Science and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Rajadhani Institute of Science"
+  ],
+  "must_match": "rajadhani institute of sci"
+ },
+ {
+  "code": "MLT",
+  "institution": "Malabar Institute of Technology, Anjarakandy",
+  "openalex_institution": "",
+  "search": [
+   "Malabar Institute of Technology"
+  ],
+  "must_match": "(?<!north )malabar institute of tech"
+ },
+ {
+  "code": "BMC",
+  "institution": "Baselios Mathews II College of Engineering",
+  "openalex_institution": "",
+  "search": [
+   "Baselios Mathews II College"
+  ],
+  "must_match": "baselios mathews"
+ },
+ {
+  "code": "NIE",
+  "institution": "Nirmala College of Engineering, Chalakudy",
+  "openalex_institution": "",
+  "search": [
+   "Nirmala College of Engineering"
+  ],
+  "must_match": "nirmala college of eng"
+ },
+ {
+  "code": "HGW",
+  "institution": "Holy Grace Academy of Engineering, Mala",
+  "openalex_institution": "",
+  "search": [
+   "Holy Grace Academy"
+  ],
+  "must_match": "holy grace academy of eng"
+ },
+ {
+  "code": "MEE",
+  "institution": "MES College of Engineering and Technology, Kunnukara",
+  "openalex_institution": "",
+  "search": [
+   "MES College of Engineering and Technology"
+  ],
+  "must_match": "\\bm\\.?e\\.?s\\.? college of engineering (and|&) tech.*(kunnukara|ernakulam|kochi|kerala|aluva)"
+ },
+ {
+  "code": "JBT",
+  "institution": "Jai Bharath College of Management and Engineering Technology",
+  "openalex_institution": "",
+  "search": [
+   "Jai Bharath College of Management",
+   "Jaibharath College"
+  ],
+  "must_match": "jai ?bharath college"
+ },
+ {
+  "code": "SNM",
+  "institution": "SNM Institute of Management and Technology",
+  "openalex_institution": "",
+  "search": [
+   "SNM Institute of Management and Technology"
+  ],
+  "must_match": "\\bsnm institute of man"
+ },
+ {
+  "code": "MEK",
+  "institution": "MES Institute of Technology and Management, Chathannoor",
+  "openalex_institution": "",
+  "search": [
+   "MES Institute of Technology and Management"
+  ],
+  "must_match": "\\bmes institute of technology (and|&) man"
+ },
+ {
+  "code": "UKP",
+  "institution": "UKF College of Engineering and Technology",
+  "openalex_institution": "",
+  "search": [
+   "UKF College of Engineering"
+  ],
+  "must_match": "ukf college"
+ },
+ {
+  "code": "DMC",
+  "institution": "M. Dasan Institute of Technology",
+  "openalex_institution": "",
+  "search": [
+   "M Dasan Institute",
+   "MDIT"
+  ],
+  "must_match": "m\\.? ?dasan inst"
+ },
+ {
+  "code": "CCV",
+  "institution": "MGM College of Engineering and Pharmaceutical Sciences",
+  "openalex_institution": "",
+  "search": [
+   "MGM College of Engineering and Pharmaceutical Sciences"
+  ],
+  "must_match": "mgm college of engineering (and|&) pharm"
+ },
+ {
+  "code": "MUS",
+  "institution": "Muslim Association College of Engineering",
+  "openalex_institution": "",
+  "search": [
+   "Muslim Association College of Engineering"
+  ],
+  "must_match": "muslim association college"
+ },
+ {
+  "code": "ECE",
+  "institution": "ICCS College of Engineering and Management",
+  "openalex_institution": "",
+  "search": [
+   "ICCS College of Engineering"
+  ],
+  "must_match": "iccs college"
+ },
+ {
+  "code": "TCE",
+  "institution": "Toms College of Engineering",
+  "openalex_institution": "",
+  "search": [
+   "Toms College of Engineering"
+  ],
+  "must_match": "\\btoms college"
+ },
+ {
+  "code": "JIT",
+  "institution": "John Cox Memorial CSI Institute of Technology",
+  "openalex_institution": "",
+  "search": [
+   "John Cox Memorial CSI Institute"
+  ],
+  "must_match": "john cox"
+ },
+ {
+  "code": "AAP",
+  "institution": "Al-Ameen Engineering College, Shoranur",
+  "openalex_institution": "",
+  "search": [
+   "Al Ameen Engineering College"
+  ],
+  "must_match": "al.?ameen eng.*(kerala|shor|palakkad|kulapp)"
+ },
+ {
+  "code": "AAE",
+  "institution": "Al Azhar College of Engineering and Technology, Thodupuzha",
+  "openalex_institution": "",
+  "search": [
+   "Al Azhar College of Engineering"
+  ],
+  "must_match": "al.?azhar college of eng"
+ },
+ {
+  "code": "MCC",
+  "institution": "Musaliar College of Engineering, Chirayinkeezhu",
+  "openalex_institution": "",
+  "search": [
+   "Musaliar College of Engineering Chirayinkeezhu"
+  ],
+  "must_match": "musaliar college of eng.*(chiray|thiruv|triv)"
+ },
+ {
+  "code": "SNG",
+  "institution": "Sree Narayana Gurukulam College of Engineering",
+  "openalex_institution": "",
+  "search": [
+   "Sree Narayana Gurukulam College of Engineering"
+  ],
+  "must_match": "sree narayana gurukulam"
+ },
+ {
+  "code": "MGE",
+  "institution": "MGM College of Engineering and Technology",
+  "openalex_institution": "",
+  "search": [
+   "MGM College of Engineering and Technology"
+  ],
+  "must_match": "mgm college of engineering (and|&) tech.*(kerala|pampak|ernakulam|muvatt)"
+ },
+ {
+  "code": "SIT",
+  "institution": "Sarabhai Institute of Science and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Sarabhai Institute of Science and Technology"
+  ],
+  "must_match": "^(?!.*vikram).*sarabhai institute of science"
+ },
+ {
+  "code": "SNT",
+  "institution": "SNGIST Group of Institutions, North Paravur",
+  "openalex_institution": "",
+  "search": [
+   "SNGIST"
+  ],
+  "must_match": "^(?!.*arts).*\\bsngist"
+ },
+ {
+  "code": "IGW",
+  "institution": "Indira Gandhi Institute of Engineering and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Indira Gandhi Institute of Engineering and Technology"
+  ],
+  "must_match": "indira gandhi institute of engineering.*(kerala|kothamang|ernakulam|nellik)"
+ },
+ {
+  "code": "TEC",
+  "institution": "Travancore Engineering College, Oyoor",
+  "openalex_institution": "",
+  "search": [
+   "Travancore Engineering College"
+  ],
+  "must_match": "travancore engineering college"
+ },
+ {
+  "code": "CEN",
+  "institution": "College of Engineering and Technology, Payyanur",
+  "openalex_institution": "",
+  "search": [
+   "College of Engineering and Technology Payyanur"
+  ],
+  "must_match": "^(?!.*narayana).*college of engineering (and|&) technology,? payyan"
+ },
+ {
+  "code": "PAA",
+  "institution": "P.A. Aziz College of Engineering and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Aziz College of Engineering"
+  ],
+  "must_match": "aziz college of eng"
+ },
+ {
+  "code": "KIT",
+  "institution": "Kottayam Institute of Technology and Science",
+  "openalex_institution": "",
+  "search": [
+   "Kottayam Institute of Technology"
+  ],
+  "must_match": "kottayam institute of tech"
+ },
+ {
+  "code": "SBW",
+  "institution": "Sree Buddha College of Engineering, Elavumthitta",
+  "openalex_institution": "",
+  "search": [
+   "Sree Buddha College of Engineering for Women",
+   "Sree Buddha College of Engineering Elavumthitta"
+  ],
+  "must_match": "sree buddha college of eng.*(women|elavum|ayathil)"
+ },
+ {
+  "code": "VAK",
+  "institution": "Vidya Academy Technical Campus, Kilimanoor",
+  "openalex_institution": "",
+  "search": [
+   "Vidya Academy of Science and Technology Technical Campus",
+   "Vidya Academy of Science and Technology Kilimanoor"
+  ],
+  "must_match": "vidya academy of science.*(technical campus|kilimanoor|thiruvan|trivan)"
+ },
+ {
+  "code": "MGC",
+  "institution": "M G College of Engineering",
+  "openalex_institution": "",
+  "search": [
+   "M G College of Engineering",
+   "MG College of Engineering"
+  ],
+  "must_match": "\\bm\\.? ?g\\.? college of eng.*(thiruv|triv|kerala)"
+ },
+ {
+  "code": "HCE",
+  "institution": "Heera College of Engineering and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Heera College of Engineering"
+  ],
+  "must_match": "heera college"
+ },
+ {
+  "code": "MZW",
+  "institution": "Mount Zion Institute of Science and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Mount Zion Institute of Science and Technology"
+  ],
+  "must_match": "mount zion institute of science"
+ },
+ {
+  "code": "KMT",
+  "institution": "KMCT College of Engineering for Emerging Technology and Management",
+  "openalex_institution": "",
+  "search": [],
+  "must_match": ""
+ },
+ {
+  "code": "KMI",
+  "institution": "KMCT Institute of Technology and Management, Kuttippuram",
+  "openalex_institution": "",
+  "search": [],
+  "must_match": ""
+ },
+ {
+  "code": "KMV",
+  "institution": "KMCT College of Technology and Management, Vadakara",
+  "openalex_institution": "",
+  "search": [],
+  "must_match": ""
+ },
+ {
+  "code": "KMY",
+  "institution": "KMCT Institute of Engineering and Management, Angadippuram",
+  "openalex_institution": "",
+  "search": [],
+  "must_match": ""
+ },
+ {
+  "code": "KMZ",
+  "institution": "KMCT College of Engineering and Management, Kasaragod",
+  "openalex_institution": "",
+  "search": [],
+  "must_match": ""
+ },
+ {
+  "code": "GIK",
+  "institution": "Gregorian Institute of Technology, Kottayam",
+  "openalex_institution": "",
+  "search": [],
+  "must_match": ""
+ },
+ {
+  "code": "CIM",
+  "institution": "Mentor Academy for Design, Entrepreneurship, Innovation and Technology",
+  "openalex_institution": "",
+  "search": [],
+  "must_match": ""
+ },
+ {
+  "code": "KCT",
+  "institution": "Kelappaji College of Agricultural Engineering and Food Technology, Tavanur",
+  "openalex_institution": "",
+  "search": [
+   "Kelappaji College"
+  ],
+  "must_match": "kelappaji"
+ },
+ {
+  "code": "CDT",
+  "institution": "Verghese Kurien Institute of Dairy and Food Technology, Mannuthy",
+  "openalex_institution": "",
+  "search": [],
+  "must_match": ""
+ },
+ {
+  "code": "CDI",
+  "institution": "College of Dairy Science and Technology, Kolahalamedu",
+  "openalex_institution": "",
+  "search": [],
+  "must_match": ""
+ },
+ {
+  "code": "CDP",
+  "institution": "College of Dairy Science and Technology, Pookode",
+  "openalex_institution": "",
+  "search": [],
+  "must_match": ""
+ },
+ {
+  "code": "CDV",
+  "institution": "College of Dairy Science and Technology, Thiruvananthapuram",
+  "openalex_institution": "",
+  "search": [],
+  "must_match": ""
+ },
+ {
+  "code": "COU",
+  "institution": "KUFOS School of Ocean Engineering and Underwater Technology",
+  "openalex_institution": "",
+  "search": [],
+  "must_match": ""
+ },
+ {
+  "code": "UCK",
+  "institution": "University College of Engineering, Kariavattom",
+  "openalex_institution": "",
+  "search": [
+   "University College of Engineering Kariavattom"
+  ],
+  "must_match": "university college of eng\\w*,? kariav"
+ },
+ {
+  "code": "UCC",
+  "institution": "Calicut University Institute of Engineering and Technology",
+  "openalex_institution": "",
+  "search": [
+   "Calicut University Institute of Engineering",
+   "Institute of Engineering and Technology University of Calicut"
+  ],
+  "must_match": "calicut university institute of eng|institute of engineering (and|&) technology,? *(university of calicut|calicut university)"
+ },
+ {
+  "code": "NITC",
+  "institution": "National Institute of Technology Calicut",
+  "openalex_institution": "I114845381",
+  "search": [],
+  "must_match": "(national )?inst\\w*\\.? of tech\\w*[ ,.\\-(]*(nitc?\\)?,? ?)?(calicut|kozhikode)|nit[ ,\\-]*(calicut|kozhikode)|\\bnitc\\b"
+ },
+ {
+  "code": "IITPKD",
+  "institution": "Indian Institute of Technology Palakkad",
+  "openalex_institution": "I4210113248",
+  "search": [],
+  "must_match": "indian institute of tech\\w*[ ,\\-(]*(iit\\)?,? ?)?palakkad|iit palakkad|iit[ \\-]*pkd|institute of technology.{0,12}palakkad"
+ },
+ {
+  "code": "IIST",
+  "institution": "Indian Institute of Space Science and Technology",
+  "openalex_institution": "I882761360",
+  "search": [],
+  "must_match": "indian ins\\w* of space|\\biist\\b"
+ },
+ {
+  "code": "IIITK",
+  "institution": "Indian Institute of Information Technology Kottayam",
+  "openalex_institution": "I4405285013",
+  "search": [],
+  "must_match": "indian institute of information tech\\w*[ ,\\-(]*(iiit\\)?,? ?)?kottayam|iiit,? ?kottayam|information technology.{0,14}kottayam"
+ },
+ {
+  "code": "IISER",
+  "institution": "Indian Institute of Science Education and Research Thiruvananthapuram",
+  "openalex_institution": "I50557253",
+  "search": [],
+  "must_match": "iiser|science education (and|&) research|\\bsciences? education"
+ },
+ {
+  "code": "CUSAT",
+  "institution": "Cochin University of Science and Technology",
+  "openalex_institution": "I20497027",
+  "search": [],
+  "must_match": "cochin univ|cusat"
+ },
+ {
+  "code": "CUCEK",
+  "institution": "Cochin University College of Engineering Kuttanad",
+  "openalex_institution": "",
+  "search": [
+   "Cochin University College of Engineering Kuttanad"
+  ],
+  "must_match": "college of engineering,? kuttanad"
+ },
+ {
+  "code": "AMRITA",
+  "institution": "Amrita Vishwa Vidyapeetham, Amritapuri campus",
+  "openalex_institution": "",
+  "search": [
+   "Amrita Vishwa Vidyapeetham Amritapuri",
+   "Amritapuri"
+  ],
+  "must_match": "^(?!.*(ayurveda|medical|coimbatore|bengaluru|bangalore|chennai)).*amritapuri"
+ },
+ {
+  "code": "AMRITAK",
+  "institution": "Amrita Vishwa Vidyapeetham, Kochi campus",
+  "openalex_institution": "",
+  "search": [],
+  "must_match": ""
+ },
+ {
+  "code": "ERDCI",
+  "institution": "ER&DCI Institute of Technology (C-DAC)",
+  "openalex_institution": "",
+  "search": [
+   "ER&DCI Institute of Technology",
+   "ER DCI Institute of Technology"
+  ],
+  "must_match": "er\\s*&?(amp;)?\\s*dci"
+ },
+ {
+  "code": "NIELIT",
+  "institution": "NIELIT Calicut",
+  "openalex_institution": "",
+  "search": [
+   "NIELIT Calicut",
+   "National Institute of Electronics and Information Technology Calicut"
+  ],
+  "must_match": "(nielit|national institute of electronics (and|&) information tech\\w*).*(calicut|kozhikode)"
+ },
+ {
+  "code": "DUK",
+  "institution": "Digital University Kerala",
+  "openalex_institution": "I68695296",
+  "search": [],
+  "must_match": "iiitm|information technology (and|&) management|digital univ|digital sciences"
+ },
+ {
+  "code": "KTU",
+  "institution": "APJ Abdul Kalam Technological University",
+  "openalex_institution": "",
+  "search": [],
+  "must_match": ""
+ },
+ {
+  "code": "UOK",
+  "institution": "University of Kerala",
+  "openalex_institution": "I158338959",
+  "search": [],
+  "must_match": "univ\\w*\\.? of kerala|kerala univ"
+ },
+ {
+  "code": "MGU",
+  "institution": "Mahatma Gandhi University, Kottayam",
+  "openalex_institution": "I177436651",
+  "search": [],
+  "must_match": "mahatma gandhi univ|\\bm\\.? ?g\\.? univ"
+ },
+ {
+  "code": "CU",
+  "institution": "University of Calicut",
+  "openalex_institution": "I114176345",
+  "search": [],
+  "must_match": "univ\\w*\\.? of calicut|calicut univ"
+ },
+ {
+  "code": "KNU",
+  "institution": "Kannur University",
+  "openalex_institution": "I52703040",
+  "search": [],
+  "must_match": "kannur univ"
+ },
+ {
+  "code": "CUK",
+  "institution": "Central University of Kerala",
+  "openalex_institution": "I35340524",
+  "search": [],
+  "must_match": "central univ\\w*\\.? of kerala"
+ },
+ {
+  "code": "SCTIMST",
+  "institution": "Sree Chitra Tirunal Institute for Medical Sciences and Technology",
+  "openalex_institution": "I2800373951",
+  "search": [],
+  "must_match": "sree ?chitra|sctims|chitra tirunal"
+ }
+]

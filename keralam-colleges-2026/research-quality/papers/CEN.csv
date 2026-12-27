@@ -1,0 +1,3 @@
+openalex_id,doi,title,year,type,published_in,core_source,citations,citation_impact,world_top_10_percent,retracted,affiliation_as_printed,read_on
+W3118763507,10.1007/978-981-15-8335-3_39,Fibroid Segmentation in Ultrasound Uterus Images Using Wavelet Filter and Active Contour Model,2021,conference-paper,Lecture Notes on Data Engineering and Communications Technologies,yes,0,0.0,no,no,"Department of ECE, College of Engineering and Technology, Payyanur, India",2026-12-27
+W4285258611,10.1007/978-3-031-08757-8_5,Classification of Uterine Fibroids in Ultrasound Images Using Deep Learning Model,2022,conference-paper,Lecture Notes in Computer Science,yes,22,1.029,no,no,"Department of ECE, College of Engineering and Technology, Payyanur, India",2026-12-27
