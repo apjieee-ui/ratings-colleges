@@ -1,0 +1,36 @@
+field,What to enter as the value,Type,period,Needs an item
+inst.name,Name of the institution,text,none,
+inst.keam_code,Code in the KEAM list,text,none,
+inst.aicte_id,AICTE permanent ID,text,none,
+inst.founded,Year founded,number,none,
+inst.autonomous_until,Last academic year of autonomous status,text,none,
+inst.ror_id,"Research organisation ID, from ror.org",text,none,
+course.seats,"Approved seats, one row for each course",number,academic year,Yes
+course.admitted,"Students admitted, one row for each course",number,academic year,Yes
+accreditation.nba,Date the NBA accreditation of a course ends,date,none,Yes
+accreditation.naac_grade,NAAC grade,text,none,
+accreditation.naac_until,Date the NAAC grade ends,date,none,
+result.registered,Final-year students registered for the exam,number,year,Yes
+result.passed,"Of these, passed with a degree",number,year,Yes
+placement.eligible,Graduates who sought a job,number,year,Yes
+placement.placed,"Of these, placed",number,year,Yes
+placement.higher_studies,Graduates who went on to study,number,year,Yes
+placement.median_salary_lakh,"Median yearly salary, in lakh rupees",number,year,Yes
+students.total,All students enrolled,number,academic year,
+faculty.total,Full-time teachers,number,academic year,
+faculty.phd,"Of these, with a Ph.D.",number,academic year,
+spending.equipment_lakh,"Yearly spending on library, labs and equipment, in lakh rupees",number,academic year,
+research.funding_lakh,"Sponsored research received, in lakh rupees",number,academic year,
+research.consultancy_lakh,"Consultancy income, in lakh rupees",number,academic year,
+research.phd_awarded,Ph.D. degrees awarded,number,academic year,
+patent.granted,Title. The item is the patent number,text,year,Yes
+startup.registered,Name. The item is the DPIIT certificate number,text,year,Yes
+product.made,What it does. The item is the product or chip,text,year,Yes
+body.chapter,"Members. The item is the body, such as IEEE",number,year,Yes
+award.student,Level or place won. The item is the award,text,year,Yes
+award.faculty,"As above, for teachers, without names",text,year,Yes
+award.college,"As above, for the college",text,year,Yes
+activity.event,What took place. The item is the event,text,year,Yes
+facility.main,One line. The item is the lab or facility,text,none,Yes
+alumni.public,"Name of a public figure, with consent. The item is the role",text,none,Yes
+photo.campus,Address of the picture. The item is the credit line,url,none,Yes

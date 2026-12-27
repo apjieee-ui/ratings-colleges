@@ -1,0 +1,73 @@
+field,item,period,value,evidence_url,updated_on
+inst.name,,,Cochin University of Science and Technology,,2026-12-27
+inst.keam_code,,,CUSAT,,2026-12-27
+course.seats,B.Tech Polymer science and technology,2026-27,20,,2026-12-27
+course.seats,B.Tech Naval architecture and ship building engineering,2026-27,40,,2026-12-27
+course.seats,B.Tech Computer science and engineering,2026-27,150,,2026-12-27
+course.seats,B.Tech Electrical and electronics engineering,2026-27,60,,2026-12-27
+course.seats,B.Tech Safety and fire engineering,2026-27,90,,2026-12-27
+course.seats,B.Tech Civil engineering,2026-27,90,,2026-12-27
+course.seats,B.Tech Information technology,2026-27,90,,2026-12-27
+course.seats,B.Tech Instrumentation and control engineering,2026-27,40,,2026-12-27
+course.seats,B.Tech Marine engineering,2026-27,120,,2026-12-27
+course.seats,B.Tech Mechanical engineering,2026-27,90,,2026-12-27
+course.seats,B.Tech Electronics and communication engineering,2026-27,90,,2026-12-27
+course.seats,B.Tech Artificial intelligence and data science,2026-27,60,,2026-12-27
+course.seats,M.Tech Computer science and engineering,2026-27,24,,2026-12-27
+course.seats,M.Tech Data science and analytics,2026-27,18,,2026-12-27
+course.seats,M.Tech Computer science and engineering with specialization in data science and artificial intelligence,2026-27,18,,2026-12-27
+course.seats,M.Tech Computer science and engineering (artificial intelligence and software engineering),2026-27,18,,2026-12-27
+course.seats,M.Tech Electronic instrumentation and control engineering,2026-27,18,,2026-12-27
+course.seats,M.Tech Biotechnology,2026-27,24,,2026-12-27
+course.seats,M.Tech Synthetic biology and biomanufacturing,2026-27,18,,2026-12-27
+course.seats,M.Tech Optoelectronics and laser technology,2026-27,18,,2026-12-27
+course.seats,M.Tech Microwave and communication engineering,2026-27,18,,2026-12-27
+course.seats,M.Tech VLSI and embedded systems,2026-27,18,,2026-12-27
+course.seats,M.Tech Polymer science and technology,2026-27,10,,2026-12-27
+course.seats,M.Tech Computer aided structural analysis and design,2026-27,18,,2026-12-27
+course.seats,M.Tech Power electronics,2026-27,15,,2026-12-27
+course.seats,M.Tech Construction engineering and management,2026-27,13,,2026-12-27
+course.seats,M.Tech Process control,2026-27,13,,2026-12-27
+course.seats,M.Tech Production engineering,2026-27,18,,2026-12-27
+course.seats,M.Tech Geotechnical engineering,2026-27,18,,2026-12-27
+course.seats,M.Tech Mechanical engineering (thermal engineering),2026-27,18,,2026-12-27
+course.seats,M.Tech Industrial safety,2026-27,18,,2026-12-27
+course.seats,M.Tech Structural engineering,2026-27,18,,2026-12-27
+course.seats,M.Tech Computer science and engineering (cyber security),2026-27,18,,2026-12-27
+course.seats,M.Tech Information technology (business analytics and intelligence),2026-27,18,,2026-12-27
+accreditation.nba,B.Tech Civil engineering,,2028-12-31,,2026-12-27
+accreditation.nba,B.Tech Computer science and engineering,,2028-12-31,,2026-12-27
+accreditation.nba,B.Tech Electrical and electronics engineering,,2028-12-31,,2026-12-27
+accreditation.nba,B.Tech Electronics and communication engineering,,2028-12-31,,2026-12-27
+accreditation.nba,B.Tech Information technology,,2028-12-31,,2026-12-27
+accreditation.nba,B.Tech Mechanical engineering,,2028-12-31,,2026-12-27
+accreditation.nba,B.Tech Naval architecture and ship building engineering,,2028-06-30,,2026-12-27
+accreditation.nba,B.Tech Safety and fire engineering,,2028-12-31,,2026-12-27
+accreditation.naac_grade,,,A+,,2026-12-27
+inst.autonomous_until,,,,,
+inst.ror_id,,,,,
+course.admitted,"B.Tech, name of course",2026-27,,,
+result.registered,B.Tech,2026,,,
+result.passed,B.Tech,2026,,,
+placement.eligible,B.Tech,2026,,,
+placement.placed,B.Tech,2026,,,
+placement.higher_studies,B.Tech,2026,,,
+placement.median_salary_lakh,B.Tech,2026,,,
+students.total,,2025-26,,,
+faculty.total,,2025-26,,,
+faculty.phd,,2025-26,,,
+spending.equipment_lakh,,2025-26,,,
+research.funding_lakh,,2025-26,,,
+research.consultancy_lakh,,2025-26,,,
+research.phd_awarded,,2025-26,,,
+patent.granted,patent number,2026,,,
+startup.registered,DPIIT certificate number,2026,,,
+product.made,name of product or chip,2026,,,
+body.chapter,IEEE,2026,,,
+award.student,name of award,2026,,,
+award.faculty,name of award,2026,,,
+award.college,name of award,2026,,,
+activity.event,name of event,2026,,,
+facility.main,name of facility,,,,
+alumni.public,"public role, with consent",,,,
+photo.campus,credit line,,,,

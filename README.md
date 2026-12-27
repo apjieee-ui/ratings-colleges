@@ -3,12 +3,15 @@
 > [!WARNING]
 > **Disclaimer.** This is an independent data-driven analysis, not an official ranking. Do not use it for formal rankings, admission or counselling decisions, hiring, funding, accreditation or any other official purpose. Students should not use the ranking tables to make admission decisions. Use the insights together with feedback from several other sources. [Read the full disclaimer](DISCLAIMER.md).
 
-This repository holds two independent data-driven rankings of higher education in India, with a closer look at Keralam. It has the illustrated reports, the data behind them, and an explanation of how every score is worked out. The figures are as of December 2026.
+This repository holds two independent data-driven rankings of higher education in India, and a rated directory of every engineering college and university in Keralam. It has the illustrated reports, the data behind them, and an explanation of how every score is worked out. The figures are as of December 2026.
 
 | Study | Report | Data and explanation |
 | --- | --- | --- |
+| **Engineering Colleges and Universities of Keralam 2026**: one page for each of 164 institutions, with ratings in ten areas and an overall rating | [PDF, 193 pages](reports/keralam-colleges-2026.pdf) | [keralam-colleges-2026](keralam-colleges-2026/README.md) |
 | **Academic Quality Ranking Framework 2026 (Keralam Focus)**: engineering colleges, research, subjects, innovation and postgraduate programmes | [PDF, 63 pages](reports/academic-quality-ranking-framework-2026.pdf) | [academic-quality-framework-2026](academic-quality-framework-2026/README.md) |
 | **Administrative Quality Ranking of Indian Universities 2026**: leadership, openness, international standing, finance, innovation and research | [PDF, 45 pages](reports/administrative-quality-ranking-2026.pdf) | [administrative-quality-ranking-2026](administrative-quality-ranking-2026/README.md) |
+
+**Colleges can supply their own data.** Publish one open file on your website and it is read every quarter. [How it works](keralam-colleges-2026/open-data/README.md).
 
 ## Who comes first
 
@@ -35,7 +38,8 @@ The rankings answer different questions, so the same institution can stand high 
 - Many figures are declared by the institutions themselves, and only two were compared with annual accounts.
 - A low score or a missing rank can mean that little evidence was found.
 - Retractions do not prove wrongdoing.
-- Two errors are known in the academic study: Mahatma Gandhi University is too high in the India innovation ranking, and the national research ranks of the University of Rajasthan and the Central University of Rajasthan may be wrong. [Details](academic-quality-framework-2026/README.md#limits).
+- The academic study counted too few NBA courses for 17 Keralam colleges, so their scores and ranks there are probably too low. The new directory uses the corrected counts. [Details](academic-quality-framework-2026/README.md#limits).
+- Two more errors are known in the academic study: Mahatma Gandhi University is too high in the India innovation ranking, and the national research ranks of the University of Rajasthan and the Central University of Rajasthan may be wrong. [Details](academic-quality-framework-2026/README.md#limits).
 
 If you find a mistake, please open an issue with a link to the correct source.
 

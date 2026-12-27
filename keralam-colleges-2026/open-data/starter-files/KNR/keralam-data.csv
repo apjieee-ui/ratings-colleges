@@ -1,0 +1,47 @@
+field,item,period,value,evidence_url,updated_on
+inst.name,,,Government College of Engineering Kannur,,2026-12-27
+inst.keam_code,,,KNR,,2026-12-27
+inst.aicte_id,,,1-5340985,,2026-12-27
+course.seats,B.Tech Civil engineering,2026-27,60,,2026-12-27
+course.seats,B.Tech Computer science and engineering,2026-27,60,,2026-12-27
+course.seats,B.Tech Electrical and electronics engineering,2026-27,60,,2026-12-27
+course.seats,B.Tech Electronics and communication engineering,2026-27,90,,2026-12-27
+course.seats,B.Tech Mechanical engineering,2026-27,60,,2026-12-27
+course.seats,M.Tech Power electronics and drives,2026-27,12,,2026-12-27
+course.seats,M.Tech Advanced manufacturing and mechanical systems design,2026-27,12,,2026-12-27
+course.seats,M.Tech Computer aided structural engineering,2026-27,18,,2026-12-27
+course.seats,M.Tech Signal processing and embedded systems,2026-27,18,,2026-12-27
+course.seats,M.Tech Energy engineering,2026-27,12,,2026-12-27
+course.seats,M.Tech Power systems,2026-27,12,,2026-12-27
+course.seats,M.Tech Geotechnical and geoenvironmental energy,2026-27,18,,2026-12-27
+course.seats,M.Tech Internet of things,2026-27,18,,2026-12-27
+course.seats,M.Tech Artificial intelligence and data science,2026-27,18,,2026-12-27
+course.seats,M.Tech Industrial systems engineering,2026-27,12,,2026-12-27
+course.seats,M.Tech Robotics and artificial intelligence,2026-27,12,,2026-12-27
+inst.autonomous_until,,,,,
+inst.ror_id,,,,,
+course.admitted,"B.Tech, name of course",2026-27,,,
+result.registered,B.Tech,2026,,,
+result.passed,B.Tech,2026,,,
+placement.eligible,B.Tech,2026,,,
+placement.placed,B.Tech,2026,,,
+placement.higher_studies,B.Tech,2026,,,
+placement.median_salary_lakh,B.Tech,2026,,,
+students.total,,2025-26,,,
+faculty.total,,2025-26,,,
+faculty.phd,,2025-26,,,
+spending.equipment_lakh,,2025-26,,,
+research.funding_lakh,,2025-26,,,
+research.consultancy_lakh,,2025-26,,,
+research.phd_awarded,,2025-26,,,
+patent.granted,patent number,2026,,,
+startup.registered,DPIIT certificate number,2026,,,
+product.made,name of product or chip,2026,,,
+body.chapter,IEEE,2026,,,
+award.student,name of award,2026,,,
+award.faculty,name of award,2026,,,
+award.college,name of award,2026,,,
+activity.event,name of event,2026,,,
+facility.main,name of facility,,,,
+alumni.public,"public role, with consent",,,,
+photo.campus,credit line,,,,

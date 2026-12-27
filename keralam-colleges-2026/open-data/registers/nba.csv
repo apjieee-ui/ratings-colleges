@@ -1,0 +1,281 @@
+code,level,programme,valid_until
+TVE,B.Tech,Applied electronics and instrumentation engineering,2028-12
+TVE,B.Tech,Civil engineering,2028-12
+TVE,B.Tech,Computer science and engineering,2028-12
+TVE,B.Tech,Electrical and electronics engineering,2028-12
+TVE,B.Tech,Electronics and communication engineering,2028-12
+TVE,B.Tech,Industrial engineering,2028-12
+TVE,B.Tech,Mechanical engineering,2028-12
+TVE,M.Tech,Applied electronics and instrumentation engineering,2027-06
+TVE,M.Tech,Computer science and engineering,2027-06
+TVE,M.Tech,Control systems,2027-06
+TVE,M.Tech,Electrical machines,2027-06
+TVE,M.Tech,Environmental engineering,2027-06
+TVE,M.Tech,Geotechnical engineering,2030-06
+TVE,M.Tech,Guidance and navigation control,2027-06
+TVE,M.Tech,Hydraulics engineering,2027-06
+TVE,M.Tech,Industrial engineering,2027-06
+TVE,M.Tech,Machine design,2027-06
+TVE,M.Tech,Manufacturing and automation,2027-06
+TVE,M.Tech,Microwave and television engineering,2027-06
+TVE,M.Tech,Power systems,2027-06
+TVE,M.Tech,Robotics and automation,2027-06
+TVE,M.Tech,Signal processing,2027-06
+TVE,M.Tech,Structural engineering,2027-06
+TVE,M.Tech,Thermal science,2027-06
+TVE,M.Tech,Traffic and transportation engineering,2030-06
+TKM,B.Tech,Chemical engineering,2028-06
+TKM,B.Tech,Civil engineering,2028-12
+TKM,B.Tech,Computer science and engineering,2028-06
+TKM,B.Tech,Electrical and electronics engineering,2028-06
+TKM,B.Tech,Electronics and communication engineering,2028-06
+TKM,B.Tech,Mechanical engineering,2028-12
+AJC,B.Tech,Chemical engineering,2028-06
+AJC,B.Tech,Civil engineering,2028-06
+AJC,B.Tech,Computer science and engineering,2028-06
+AJC,B.Tech,Electrical and electronics engineering,2029-12
+AJC,B.Tech,Electronics and communication engineering,2029-12
+AJC,B.Tech,Food technology,2028-12
+AJC,B.Tech,Mechanical engineering,2028-06
+AJC,B.Tech,Mechanical engineering (auto),2028-12
+AJC,B.Tech,Metallurgical and materials engineering,2028-12
+AJC,,Master of computer application,2029-12
+TRV,B.Tech,Civil engineering,2028-12
+TRV,B.Tech,Electrical and electronics engineering,2028-12
+TRV,B.Tech,Electronics and communication engineering,2028-12
+TRV,B.Tech,Information technology,2029-12
+TRV,B.Tech,Mechanical engineering,2028-12
+MBT,B.Tech,Civil engineering,2028-12
+MBT,B.Tech,Computer science and engineering,2028-12
+MBT,B.Tech,Electrical and electronics engineering,2028-12
+MBT,B.Tech,Electronics and communication engineering,2028-12
+MBT,B.Tech,Mechanical engineering,2028-12
+MGP,B.Tech,Chemical engineering,2027-06
+MGP,B.Tech,Civil engineering,2028-12
+MGP,B.Tech,Computer science and engineering,2028-06
+MGP,B.Tech,Electrical and electronics engineering,2028-06
+MGP,B.Tech,Electronics and communication engineering,2028-06
+MGP,B.Tech,Food technology,2027-06
+MGP,B.Tech,Mechanical engineering,2028-06
+MGP,B.Tech,Robotics and automation,2028-06
+MGP,,Master of business administration,2028-06
+MGP,,Master of computer application,2028-06
+KKE,B.Tech,Electronics and communication engineering,2028-12
+MDL,B.Tech,Computer science and engineering,2028-06
+MDL,B.Tech,Electrical and electronics engineering,2028-12
+MDL,B.Tech,Electronics and biomedical engineering,2028-12
+MDL,B.Tech,Electronics and communication engineering,2028-12
+TCR,B.Tech,Electronics and communication engineering,2028-06
+TCR,B.Tech,Mechanical engineering,2028-06
+TCR,M.Tech,Health safety and environment management,2028-12
+TCR,M.Tech,Industrial engineering and management,2028-12
+TCR,M.Tech,Power electronics,2028-12
+TCR,M.Tech,Production engineering,2028-12
+TCR,M.Tech,Structural engineering,2028-12
+KTE,B.Tech,Civil engineering,2028-06
+KTE,B.Tech,Computer science and engineering,2028-06
+KTE,B.Tech,Electrical and electronics engineering,2028-06
+KTE,B.Tech,Electronics and communication engineering,2028-06
+KTE,B.Tech,Mechanical engineering,2028-06
+SJC,B.Tech,Civil engineering,2028-06
+SJC,B.Tech,Computer science and engineering,2028-06
+SJC,B.Tech,Electrical and electronics engineering,2027-06
+SJC,B.Tech,Electronics and communication engineering,2028-12
+SJC,B.Tech,Mechanical engineering,2028-12
+SJC,,Master of computer application,2027-06
+SCT,B.Tech,Computer science and engineering,2028-12
+SCT,B.Tech,Electronics and communication engineering,2028-12
+SCT,B.Tech,Mechanical engineering,2028-12
+SCT,B.Tech,Mechanical engineering (auto),2028-12
+FIT,B.Tech,Civil engineering,2027-06
+FIT,B.Tech,Computer science and engineering,2029-12
+FIT,B.Tech,Electrical and electronics engineering,2029-12
+FIT,B.Tech,Electronics and communication engineering,2029-12
+FIT,B.Tech,Electronics and instrumentation engineering,2029-12
+FIT,B.Tech,Mechanical engineering,2029-12
+FIT,,Master of business administration,2028-12
+FIT,,Master in computer applications,2028-12
+MAC,B.Tech,Civil engineering,2028-06
+MAC,B.Tech,Computer science and engineering,2028-12
+MAC,B.Tech,Electrical and electronics engineering,2028-06
+MAC,B.Tech,Electronics and communication engineering,2028-12
+MAC,B.Tech,Mechanical engineering,2028-06
+NSS,B.Tech,Civil engineering,2028-12
+NSS,B.Tech,Computer science and engineering,2028-06
+NSS,B.Tech,Electrical and electronics engineering,2028-12
+NSS,B.Tech,Electronics and communication engineering,2028-12
+NSS,B.Tech,Instrumentation and control engineering,2028-12
+NSS,B.Tech,Mechanical engineering,2028-12
+SCM,B.Tech,Automobile engineering,2028-12
+SCM,B.Tech,Civil engineering,2029-12
+SCM,B.Tech,Computer science and engineering,2029-12
+SCM,B.Tech,Electrical and electronics engineering,2027-06
+SCM,B.Tech,Electronics and communication engineering,2027-06
+SCM,B.Tech,Mechanical engineering,2029-12
+CCE,B.Tech,Civil engineering,2029-12
+CCE,B.Tech,Computer science and engineering,2029-12
+CCE,B.Tech,Electrical and electronics engineering,2029-12
+CCE,B.Tech,Electronics and communication engineering,2029-12
+CCE,B.Tech,Mechanical engineering,2029-12
+RET,B.Tech,Applied electronics and instrumentation engineering,2028-06
+RET,B.Tech,Civil engineering,2028-06
+RET,B.Tech,Computer science and engineering,2028-06
+RET,B.Tech,Electrical and electronics engineering,2028-06
+RET,B.Tech,Electronics and communication engineering,2028-06
+RET,B.Tech,Information technology,2028-06
+RET,B.Tech,Mechanical engineering,2028-06
+PKD,B.Tech,Computer science and engineering,2028-12
+PKD,B.Tech,Electrical and electronics engineering,2027-06
+PKD,B.Tech,Mechanical engineering,2028-12
+MES,B.Tech,Civil engineering,2028-12
+MES,B.Tech,Computer science and engineering,2028-12
+MES,B.Tech,Electrical and electronics engineering,2028-12
+MES,B.Tech,Electronics and communication engineering,2028-12
+AIK,B.Tech,Civil engineering,2028-06
+AIK,B.Tech,Computer science and engineering,2029-12
+AIK,B.Tech,Electrical and electronics engineering,2027-06
+AIK,B.Tech,Mechanical engineering,2027-06
+MCE,B.Tech,Civil engineering,2028-06
+MCE,B.Tech,Computer science and engineering,2028-12
+MCE,B.Tech,Electrical and electronics engineering,2028-12
+MCE,B.Tech,Electronics and communication engineering,2028-06
+MCE,B.Tech,Mechanical engineering,2028-12
+MUT,B.Tech,Civil engineering,2028-06
+MUT,B.Tech,Computer science and engineering,2028-06
+MUT,B.Tech,Computer science and engineering (artificial intelligence),2028-12
+MUT,B.Tech,Electrical and electronics engineering,2028-06
+MUT,B.Tech,Electronics and communication engineering,2028-06
+MUT,B.Tech,Mechanical engineering,2028-06
+WYD,B.Tech,Computer science and engineering,2027-06
+ASI,B.Tech,Civil engineering,2027-06
+ASI,B.Tech,Computer science and engineering,2028-12
+ASI,B.Tech,Electrical and electronics engineering,2028-12
+ASI,B.Tech,Electronics and communication engineering,2028-12
+ASI,B.Tech,Mechanical engineering,2028-12
+PRC,B.Tech,Computer science and engineering,2027-06
+MBC,B.Tech,Electrical and electronics engineering,2028-12
+LBT,B.Tech,Civil engineering,2029-12
+LBT,B.Tech,Computer science and engineering,2029-12
+LBT,B.Tech,Electronics and communication engineering,2029-12
+LBT,B.Tech,Information technology,2029-12
+VAS,B.Tech,Civil engineering,2028-12
+VAS,B.Tech,Computer science and engineering,2028-12
+RIE,B.Tech,Computer science and engineering,2028-12
+RIE,B.Tech,Electronics and communication engineering,2028-12
+RIE,B.Tech,Mechanical engineering,2028-12
+UNT,B.Tech,Civil engineering,2027-06
+UNT,B.Tech,Computer science and engineering,2027-06
+UNT,B.Tech,Electrical and electronics engineering,2028-12
+UNT,B.Tech,Electronics and communication engineering,2027-06
+UNT,B.Tech,Mechanical engineering,2028-12
+MBI,B.Tech,Computer science and engineering,2027-06
+MBI,B.Tech,Electronics and communication engineering,2027-06
+TOC,B.Tech,Civil engineering,2029-12
+TOC,B.Tech,Computer science and engineering,2029-12
+ATP,B.Tech,Computer science and engineering,2028-12
+ATP,B.Tech,Electronics and communication engineering,2028-12
+KSD,B.Tech,Civil engineering,2027-06
+KSD,B.Tech,Computer science and engineering,2027-06
+KSD,B.Tech,Electrical and electronics engineering,2028-06
+KSD,B.Tech,Electronics and communication engineering,2027-06
+KSD,B.Tech,Information technology,2027-06
+KSD,B.Tech,Mechanical engineering,2027-06
+VML,B.Tech,Artificial intelligence and data science,2028-12
+VML,B.Tech,Civil engineering,2029-12
+VML,B.Tech,Computer science and engineering,2029-12
+VML,B.Tech,Electrical and electronics engineering,2029-12
+VML,B.Tech,Electronics and communication engineering,2028-12
+VML,B.Tech,Mechanical engineering,2029-12
+JCE,B.Tech,Aeronautical engineering,2028-06
+JCE,B.Tech,Civil engineering,2028-06
+JCE,B.Tech,Computer science and engineering,2028-06
+JCE,B.Tech,Electronics and communication engineering,2028-12
+JCE,,Master of business administration,2028-12
+JEC,B.Tech,Artificial intelligence and data science,2028-12
+JEC,B.Tech,Civil engineering,2028-06
+JEC,B.Tech,Computer science and engineering,2028-06
+JEC,B.Tech,Electrical and electronics engineering,2028-06
+JEC,B.Tech,Electronics and communication engineering,2028-06
+JEC,B.Tech,Mechanical engineering,2028-06
+JEC,B.Tech,Mechatronics engineering,2029-12
+IES,B.Tech,Civil engineering,2028-12
+IES,B.Tech,Computer science and engineering,2028-12
+IES,B.Tech,Electronics and communication engineering,2028-12
+TKR,B.Tech,Computer science and engineering,2027-06
+MHP,B.Tech,Aeronautical engineering,2027-06
+MHP,B.Tech,Electronics and communication engineering,2027-06
+SHR,B.Tech,Biomedical engineering,2028-06
+SHR,B.Tech,Biotechnology,2028-06
+SHR,B.Tech,Civil engineering,2028-06
+SHR,B.Tech,Computer science and engineering,2028-06
+SHR,B.Tech,Electrical and electronics engineering,2028-06
+SHR,B.Tech,Electronics and communication engineering,2029-12
+VDA,B.Tech,Electronics and communication engineering,2028-12
+NCE,B.Tech,Computer science and engineering,2028-06
+NCE,B.Tech,Electronics and communication engineering,2028-12
+NCE,B.Tech,Mechatronics engineering,2028-06
+NCE,,Master of business administration,2028-12
+NCE,,Master in computer applications,2028-12
+SBC,B.Tech,Biotechnology and biochemical engineering,2028-12
+SBC,B.Tech,Civil engineering,2028-12
+SBC,B.Tech,Computer science and engineering,2028-12
+SPT,B.Tech,Computer science and engineering,2027-06
+ICE,B.Tech,Civil engineering,2028-06
+ICE,B.Tech,Computer science and engineering,2028-06
+STI,B.Tech,Civil engineering,2028-12
+STI,B.Tech,Computer science and engineering,2027-06
+CMA,B.Tech,Computer science and engineering,2028-12
+CMA,B.Tech,Electrical and electronics engineering,2028-12
+STC,B.Tech,Civil engineering,2028-12
+STC,B.Tech,Computer science and engineering,2028-12
+STC,B.Tech,Electronics and communication engineering,2027-06
+AWH,B.Tech,Civil engineering,2028-06
+AWH,B.Tech,Computer science and engineering,2028-06
+STM,B.Tech,Civil engineering,2028-12
+STM,B.Tech,Computer science and engineering,2028-12
+STM,B.Tech,Electronics and communication engineering,2028-12
+TKI,B.Tech,Biomedical engineering,2027-06
+TKI,B.Tech,Civil engineering,2028-06
+TKI,B.Tech,Computer science and engineering,2027-06
+TKI,B.Tech,Food technology,2027-06
+MEC,B.Tech,Computer science and engineering,2027-06
+MEC,B.Tech,Mechatronics engineering,2027-06
+MLM,B.Tech,Civil engineering,2029-12
+MLM,B.Tech,Computer science and engineering,2029-12
+MLM,B.Tech,Electrical and electronics engineering,2028-12
+MLM,B.Tech,Electronics and communication engineering,2029-12
+MLM,B.Tech,Mechanical engineering,2029-12
+BMC,B.Tech,Computer science and engineering,2028-06
+JIT,B.Tech,Electronics and communication engineering,2028-12
+SNG,,Master of computer applications,2028-12
+NITC,B.Tech,Chemical engineering,2029-06
+NITC,B.Tech,Civil engineering,2028-06
+NITC,B.Tech,Computer science and engineering,2028-06
+NITC,B.Tech,Electrical and electronics engineering,2028-06
+NITC,B.Tech,Electronics and communication engineering,2028-06
+NITC,B.Tech,Engineering physics,2030-06
+NITC,B.Tech,Mechanical engineering,2028-06
+NITC,B.Tech,Production engineering,2029-06
+NITC,M.Tech,Computer science and engineering,2027-06
+NITC,M.Tech,Electronics design and technology,2028-06
+NITC,M.Tech,Industrial engineering and management,2027-06
+NITC,M.Tech,Instrumentation and control systems,2030-06
+NITC,M.Tech,Power electronics,2030-06
+NITC,M.Tech,Power systems,2028-06
+NITC,M.Tech,Signal processing,2029-06
+NITC,M.Tech,Structural engineering,2029-06
+NITC,M.Tech,Telecommunication engineering,2029-06
+NITC,M.Tech,Thermal science,2028-06
+NITC,M.Tech,Traffic and transportation engineering,2027-06
+CUSAT,B.Tech,Civil engineering,2028-12
+CUSAT,B.Tech,Computer science and engineering,2028-12
+CUSAT,B.Tech,Electrical and electronics engineering,2028-12
+CUSAT,B.Tech,Electronics and communication engineering,2028-12
+CUSAT,B.Tech,Information technology,2028-12
+CUSAT,B.Tech,Mechanical engineering,2028-12
+CUSAT,B.Tech,Naval architecture and ship building engineering,2028-06
+CUSAT,B.Tech,Safety and fire engineering,2028-12
+AMRITA,B.Tech,Computer science and engineering,2028-06
+AMRITA,B.Tech,Electrical and electronics engineering,2027-06
+AMRITA,B.Tech,Electronics and communication engineering,2027-06
+AMRITA,B.Tech,Mechanical engineering,2027-06

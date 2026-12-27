@@ -1,0 +1,40 @@
+field,item,period,value,evidence_url,updated_on
+inst.name,,,"Al-Ameen Engineering College, Shoranur",,2026-12-27
+inst.keam_code,,,AAP,,2026-12-27
+inst.aicte_id,,,1-2501861,,2026-12-27
+course.seats,B.Tech Civil engineering,2026-27,30,,2026-12-27
+course.seats,B.Tech Mechanical engineering,2026-27,30,,2026-12-27
+course.seats,B.Tech Electrical and electronics engineering,2026-27,30,,2026-12-27
+course.seats,B.Tech Electronics and communication engineering,2026-27,30,,2026-12-27
+course.seats,B.Tech Computer science and engineering (cyber security),2026-27,60,,2026-12-27
+course.seats,B.Tech Artificial intelligence and data science,2026-27,60,,2026-12-27
+course.seats,B.Tech Computer science and engineering,2026-27,60,,2026-12-27
+course.seats,M.Tech Electrical and electronics engineering,2026-27,18,,2026-12-27
+accreditation.naac_grade,,,B,,2026-12-27
+inst.autonomous_until,,,,,
+inst.ror_id,,,,,
+course.admitted,"B.Tech, name of course",2026-27,,,
+result.registered,B.Tech,2026,,,
+result.passed,B.Tech,2026,,,
+placement.eligible,B.Tech,2026,,,
+placement.placed,B.Tech,2026,,,
+placement.higher_studies,B.Tech,2026,,,
+placement.median_salary_lakh,B.Tech,2026,,,
+students.total,,2025-26,,,
+faculty.total,,2025-26,,,
+faculty.phd,,2025-26,,,
+spending.equipment_lakh,,2025-26,,,
+research.funding_lakh,,2025-26,,,
+research.consultancy_lakh,,2025-26,,,
+research.phd_awarded,,2025-26,,,
+patent.granted,patent number,2026,,,
+startup.registered,DPIIT certificate number,2026,,,
+product.made,name of product or chip,2026,,,
+body.chapter,IEEE,2026,,,
+award.student,name of award,2026,,,
+award.faculty,name of award,2026,,,
+award.college,name of award,2026,,,
+activity.event,name of event,2026,,,
+facility.main,name of facility,,,,
+alumni.public,"public role, with consent",,,,
+photo.campus,credit line,,,,

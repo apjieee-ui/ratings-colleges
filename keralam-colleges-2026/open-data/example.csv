@@ -1,0 +1,14 @@
+field,item,period,value,evidence_url,updated_on
+inst.name,,,Example College of Engineering,,2026-12-20
+inst.keam_code,,,EXM,,2026-12-20
+course.seats,B.Tech Civil engineering,2026-27,60,https://www.example.ac.in/data/aicte-2026.pdf,2026-12-20
+accreditation.nba,B.Tech Civil engineering,,2028-12-31,https://www.example.ac.in/data/nba.html,2026-12-20
+result.registered,B.Tech,2026,412,https://www.example.ac.in/data/results-2026.html,2026-12-20
+result.passed,B.Tech,2026,301,https://www.example.ac.in/data/results-2026.html,2026-12-20
+placement.eligible,B.Tech,2026,290,https://www.example.ac.in/data/placement-2026.html,2026-12-20
+placement.placed,B.Tech,2026,214,https://www.example.ac.in/data/placement-2026.html,2026-12-20
+placement.median_salary_lakh,B.Tech,2026,4.2,https://www.example.ac.in/data/placement-2026.html,2026-12-20
+faculty.total,,2025-26,118,https://www.example.ac.in/data/staff.html,2026-12-20
+faculty.phd,,2025-26,37,https://www.example.ac.in/data/staff.html,2026-12-20
+patent.granted,512345,2026,Low-cost flow meter,https://www.example.ac.in/data/patents.html,2026-12-20
+body.chapter,IEEE,2026,85,https://www.example.ac.in/data/ieee.html,2026-12-20

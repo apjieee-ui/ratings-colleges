@@ -1,0 +1,66 @@
+field,item,period,value,evidence_url,updated_on
+inst.name,,,Government Engineering College Thrissur,,2026-12-27
+inst.keam_code,,,TCR,,2026-12-27
+inst.aicte_id,,,1-13392996,,2026-12-27
+course.seats,B.Tech Civil engineering,2026-27,120,,2026-12-27
+course.seats,B.Tech Mechanical engineering,2026-27,120,,2026-12-27
+course.seats,B.Tech Electrical and electronics engineering,2026-27,120,,2026-12-27
+course.seats,B.Tech Chemical engineering,2026-27,120,,2026-12-27
+course.seats,B.Tech Production engineering,2026-27,60,,2026-12-27
+course.seats,B.Tech Electronics and communication engineering,2026-27,120,,2026-12-27
+course.seats,B.Tech Computer science and engineering,2026-27,60,,2026-12-27
+course.seats,"B.Tech "" computer science and engineering (data science)""",2026-27,60,,2026-12-27
+course.seats,B.Tech Cyber physical systems,2026-27,60,,2026-12-27
+course.seats,M.Tech Computer science and engineering,2026-27,18,,2026-12-27
+course.seats,M.Tech Water resources and hydro informatics,2026-27,18,,2026-12-27
+course.seats,M.Tech Power systems,2026-27,18,,2026-12-27
+course.seats,M.Tech Production engineering,2026-27,18,,2026-12-27
+course.seats,M.Tech Communication engineering and signal processing,2026-27,18,,2026-12-27
+course.seats,M.Tech Internal combustion engienes and turbo machinery,2026-27,18,,2026-12-27
+course.seats,M.Tech Power electronics,2026-27,18,,2026-12-27
+course.seats,M.Tech Process control,2026-27,18,,2026-12-27
+course.seats,M.Tech Environmental engineering,2026-27,18,,2026-12-27
+course.seats,M.Tech Geotechnical engineering,2026-27,9,,2026-12-27
+course.seats,M.Tech Health safety and environment management,2026-27,18,,2026-12-27
+course.seats,M.Tech Structural engineering,2026-27,18,,2026-12-27
+course.seats,M.Tech Engineering design,2026-27,18,,2026-12-27
+course.seats,M.Tech Electrical instrumentation and control engineering,2026-27,18,,2026-12-27
+course.seats,M.Tech VLSI and embedded systems,2026-27,18,,2026-12-27
+course.seats,M.Tech Industrial engineering and management,2026-27,18,,2026-12-27
+course.seats,M.Tech Artificial intelligence and data science,2026-27,18,,2026-12-27
+course.seats,M.Tech Robotics and automation,2026-27,18,,2026-12-27
+course.seats,M.Tech Manufacturing engineering and automation,2026-27,12,,2026-12-27
+accreditation.nba,B.Tech Electronics and communication engineering,,2028-06-30,,2026-12-27
+accreditation.nba,B.Tech Mechanical engineering,,2028-06-30,,2026-12-27
+accreditation.nba,M.Tech Health safety and environment management,,2028-12-31,,2026-12-27
+accreditation.nba,M.Tech Industrial engineering and management,,2028-12-31,,2026-12-27
+accreditation.nba,M.Tech Power electronics,,2028-12-31,,2026-12-27
+accreditation.nba,M.Tech Production engineering,,2028-12-31,,2026-12-27
+accreditation.nba,M.Tech Structural engineering,,2028-12-31,,2026-12-27
+inst.autonomous_until,,,,,
+inst.ror_id,,,,,
+course.admitted,"B.Tech, name of course",2026-27,,,
+result.registered,B.Tech,2026,,,
+result.passed,B.Tech,2026,,,
+placement.eligible,B.Tech,2026,,,
+placement.placed,B.Tech,2026,,,
+placement.higher_studies,B.Tech,2026,,,
+placement.median_salary_lakh,B.Tech,2026,,,
+students.total,,2025-26,,,
+faculty.total,,2025-26,,,
+faculty.phd,,2025-26,,,
+spending.equipment_lakh,,2025-26,,,
+research.funding_lakh,,2025-26,,,
+research.consultancy_lakh,,2025-26,,,
+research.phd_awarded,,2025-26,,,
+patent.granted,patent number,2026,,,
+startup.registered,DPIIT certificate number,2026,,,
+product.made,name of product or chip,2026,,,
+body.chapter,IEEE,2026,,,
+award.student,name of award,2026,,,
+award.faculty,name of award,2026,,,
+award.college,name of award,2026,,,
+activity.event,name of event,2026,,,
+facility.main,name of facility,,,,
+alumni.public,"public role, with consent",,,,
+photo.campus,credit line,,,,
