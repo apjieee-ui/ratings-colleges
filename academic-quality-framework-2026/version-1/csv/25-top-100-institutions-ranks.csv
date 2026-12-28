@@ -1,0 +1,103 @@
+Overall rank,Institution,State,Subjects ranked,Subjects in the top 25,All computing,Artificial intelligence and machine learning,Computer vision and pattern recognition,Computer networks and communications,Information systems and data,"Software, theory and applications","Hardware, architecture and signal processing",All engineering,Electrical and power systems,"Electronics: devices, sensors and photonics",VLSI and chip design,"Communications, RF and antennas",Control and systems,Mechanical and automotive,Manufacturing and industrial,Mechanics of materials,"Civil, structural and building",Environmental and water,Biomedical,Aerospace,Chemical,"Energy, batteries and solar cells",Materials
+1,Indian Institute of Technology Bombay,Maharashtra,21,12,9,1,16,20,28,9,4,30,28,24,4,47,42,28,27,2,11,16,27,29,16,47,22
+2,Indian Institute of Technology Madras,Tamil Nadu,21,13,10,3,14,7,13,11,9,43,21,23,7,23,28,34,16,7,27,34,39,31,14,30,56
+3,Indian Institute of Technology Delhi,Delhi,21,13,8,2,7,45,3,17,26,33,46,36,11,14,21,5,11,27,4,37,34,11,19,20,42
+4,Indian Institute of Technology Kanpur,Uttar Pradesh,21,12,17,15,9,48,29,16,13,42,22,16,5,37,40,39,23,13,45,66,36,25,18,43,18
+5,Indian Institute of Technology Kharagpur,West Bengal,21,19,2,4,3,17,9,5,5,11,3,7,17,33,4,22,12,8,25,3,12,23,31,16,6
+6,Indian Institute of Technology Roorkee,Uttarakhand,21,12,16,33,10,13,20,4,15,32,31,11,8,57,32,37,22,15,30,22,47,15,52,25,39
+7,Indian Institute of Technology Hyderabad,Telangana,20,14,4,6,4,30,4,20,12,18,27,5,29,7,15,9,,14,7,60,24,8,17,64,26
+8,Indian Institute of Technology Guwahati,Assam,21,13,46,35,25,33,35,30,23,13,15,26,9,9,18,18,44,10,26,8,6,16,26,4,17
+9,Institute of Chemical Technology,Maharashtra,8,8,,,,,,,,7,2,,,,,14,,,10,12,3,,22,10,9
+10,Indian Institute of Technology Patna,Bihar,19,17,6,8,2,24,11,8,14,14,1,14,28,20,3,13,,3,24,17,4,,9,14,36
+11,Indian Institute of Technology Jodhpur,Rajasthan,21,19,29,23,19,11,17,29,6,6,4,1,13,19,7,1,1,1,2,13,17,7,25,9,27
+12,Indian Institute of Technology Indore,Madhya Pradesh,20,10,32,5,28,28,,34,48,21,38,10,27,6,25,26,31,18,1,11,16,12,11,42,54
+13,Indian Institute of Technology Mandi,Himachal Pradesh,20,11,38,61,24,39,22,18,17,31,60,4,34,61,27,12,6,4,31,45,14,,6,19,30
+14,NIT Calicut,Kerala,20,2,93,90,57,41,52,43,42,70,53,27,50,43,55,50,36,,16,67,35,17,36,50,96
+15,Indian Institute of Technology (BHU) Varanasi,Uttar Pradesh,21,10,26,32,26,40,15,22,29,41,26,38,33,28,11,27,19,25,18,21,21,5,24,54,65
+16,Indian Institute of Technology Gandhinagar,Gujarat,14,10,21,16,40,,,13,7,40,17,,22,,22,15,,,61,5,11,,23,49,34
+17,IIIT Hyderabad,Telangana,13,13,1,14,1,1,1,3,3,1,,,2,1,1,,,,6,14,2,2,,,
+18,Indian Institute of Technology Ropar,Punjab,21,16,22,36,8,21,26,19,24,20,55,6,6,15,41,10,18,9,19,18,15,4,4,29,25
+19,National Institute of Technology Rourkela,Odisha,21,6,30,37,23,34,38,25,28,58,14,22,47,59,35,41,47,28,39,24,42,21,30,28,69
+20,Indian Institute of Technology Tirupati,Andhra Pradesh,11,8,15,55,27,,5,,,9,,,,25,9,11,,,8,27,,,21,1,24
+21,Indian Institute of Technology Jammu,Jammu and Kashmir,19,15,62,47,36,18,25,12,21,10,8,,14,27,5,6,2,6,13,36,5,,13,13,4
+22,Indraprastha Institute of Information Technology Delhi,Delhi,10,10,5,9,11,4,6,2,1,39,,,18,4,14,,,,,,,10,,,
+23,National Institute of Technology Karnataka,Karnataka,21,0,100,75,87,90,71,71,58,103,87,56,61,64,50,54,42,32,49,73,60,35,53,79,101
+24,BITS Pilani,Rajasthan,21,17,3,7,6,6,18,6,10,17,5,37,24,13,10,16,5,21,5,48,31,3,1,21,29
+25,IIT Palakkad,Kerala,15,12,42,24,18,,,28,18,15,19,,,12,23,8,10,5,32,9,9,,,32,1
+26,National Institute of Technology Warangal,Telangana,21,2,86,84,80,62,62,62,45,102,73,54,38,80,57,76,21,34,44,46,20,27,64,92,111
+27,Jadavpur University,West Bengal,21,6,27,10,17,43,37,32,37,69,48,32,32,39,58,4,49,52,28,54,13,20,8,100,84
+28,Indian Institute of Technology Bhubaneswar,Odisha,18,4,75,66,62,60,,56,35,72,71,45,42,17,44,74,,24,12,80,40,22,,86,119
+29,ABV-Indian Institute of Information Technology and Management Gwalior,Madhya Pradesh,10,7,12,27,43,2,21,1,19,16,12,,12,3,,,,,,,,,,,68
+30,Indian Institute of Technology (ISM) Dhanbad,Jharkhand,21,4,25,18,50,26,32,64,51,91,24,59,63,75,19,58,28,40,50,55,46,18,46,55,110
+31,IIST Thiruvananthapuram,Kerala,11,5,104,,71,,,,,98,44,20,16,26,13,32,,,,,,9,29,39,13
+32,National Institute of Technology Tiruchirappalli,Tamil Nadu,21,0,134,134,125,116,97,70,69,180,119,79,90,110,88,104,60,55,91,109,88,41,82,149,173
+33,Visvesvaraya National Institute of Technology,Maharashtra,15,0,85,52,61,58,,,,93,72,,,42,47,62,34,30,62,79,56,,37,68,87
+34,Thapar Institute of Engineering and Technology,Punjab,21,6,7,12,34,3,2,55,47,97,74,57,72,21,54,72,52,39,21,70,61,1,57,93,135
+35,Delhi Technological University,Delhi,21,0,98,85,117,67,57,72,56,125,66,63,71,84,61,83,40,36,38,92,66,32,48,120,138
+36,National Institute of Technology Durgapur,West Bengal,21,0,128,118,105,105,88,66,64,164,96,66,70,74,78,106,48,45,73,106,74,36,65,119,154
+37,Malaviya National Institute of Technology,Rajasthan,20,7,28,54,59,29,16,24,20,52,33,13,43,70,17,65,9,17,35,52,50,,47,58,70
+38,National Institute of Technology Silchar,Assam,21,3,52,26,66,49,34,47,39,73,45,42,45,24,37,73,41,23,71,30,58,14,49,37,61
+39,Motilal Nehru National Institute of Technology,Uttar Pradesh,21,1,83,86,63,88,54,51,53,131,88,51,79,82,74,96,61,43,64,75,63,24,50,77,89
+40,Indian Institute of Technology Bhilai,Chhattisgarh,9,2,65,50,,71,,54,25,92,51,,19,,,53,,,,,,,,97,102
+41,Indian Institute of Technology Dharwad,Karnataka,12,4,47,93,,9,,40,32,53,11,28,,8,34,51,,,23,,,,,35,63
+42,National Institute of Technology Delhi,Delhi,14,8,55,40,49,25,30,,31,46,13,15,44,52,20,23,17,,,,,,,11,20
+43,Manipal Academy of Higher Education,Karnataka,21,0,51,53,47,36,59,59,30,99,52,49,57,54,59,81,32,33,53,39,54,30,66,67,92
+44,"Indian Institute of Engineering Science and Technology, Shibpur",West Bengal,20,4,58,20,35,50,36,41,33,82,54,34,46,18,51,43,15,26,33,44,1,,34,74,67
+45,National Institute of Technology Patna,Bihar,20,1,45,69,41,55,45,39,55,112,59,67,78,77,39,113,46,47,15,95,65,26,,130,164
+46,Sardar Vallabhbhai National Institute of Technology Surat,Gujarat,19,3,70,44,69,57,44,,27,104,78,25,37,31,43,69,20,22,65,78,,28,38,99,58
+47,Rajiv Gandhi Institute of Petroleum Technology,Uttar Pradesh,8,0,,120,,,,,,66,77,,,76,,46,,,,85,,,51,88,99
+48,Pandit Deendayal Energy University,Gujarat,19,0,61,48,84,77,73,69,54,126,92,61,66,88,79,67,55,,87,103,83,,71,110,152
+49,Dr. B. R. Ambedkar National Institute of Technology Jalandhar,Punjab,19,3,33,91,60,19,12,67,44,106,56,,68,40,38,61,14,46,59,88,57,,59,126,116
+50,Siksha 'O' Anusandhan,Odisha,20,0,125,111,119,106,103,80,66,152,82,68,96,97,70,119,56,54,86,117,68,,62,116,157
+51,Defence Institute of Advanced Technology,Maharashtra,17,11,73,21,52,37,48,,,64,,17,25,32,24,19,7,16,,10,26,6,10,23,48
+52,C.V. Raman Global University,Odisha,14,0,109,132,91,94,81,78,,150,104,,80,98,81,111,,,,89,,,39,143,172
+53,National Institute of Technology Raipur,Chhattisgarh,20,2,24,51,70,52,7,10,38,122,57,46,51,35,46,87,39,49,63,56,53,,58,111,165
+54,National Institute of Technology Jamshedpur,Jharkhand,18,0,60,76,31,82,69,,,138,81,65,55,87,56,91,45,51,55,90,62,,76,129,97
+55,COEP Technological University,Maharashtra,17,0,144,137,122,98,95,82,70,192,114,,77,73,86,121,58,58,84,110,,,,140,163
+56,Panjab University,Chandigarh,18,0,67,59,29,73,68,45,36,107,67,44,60,60,,47,33,44,,53,32,,63,118,88
+57,BIT Mesra,Jharkhand,21,0,74,102,98,72,50,77,67,175,103,74,81,104,76,116,54,57,79,108,82,37,73,137,134
+58,National Institute of Technology Meghalaya,Meghalaya,14,0,106,110,113,92,76,,,186,110,,84,86,80,112,70,,70,,,,77,146,166
+59,Aligarh Muslim University,Uttar Pradesh,19,1,34,77,48,47,14,75,43,55,35,,67,55,62,80,38,41,42,47,72,,67,90,57
+60,"National Institute of Food Technology Entrepreneurship and Management, Thanjavur",Tamil Nadu,2,2,,,,,,,,5,,,,,,,4,,,,,,,,3
+61,"National Institute of Food Technology Entrepreneurship and Management, Kundli",Haryana,1,0,,,,,,,,63,,,,,,,,,,,,,,,45
+62,"Indian Institute of Information Technology, Design and Manufacturing, Kancheepuram",Tamil Nadu,15,5,68,57,15,53,,50,34,119,7,12,35,58,12,60,13,,,,29,,,62,80
+63,IIIT Bangalore,Karnataka,8,6,39,34,22,23,39,15,16,4,,,3,5,,,,,,,,,,,
+64,Jamia Millia Islamia,Delhi,17,0,66,103,64,91,56,81,,123,91,77,87,99,82,120,37,,51,87,77,,,114,146
+65,National Institute of Technology Sikkim,Sikkim,6,3,13,22,,5,,,,74,10,,30,38,,,,,,,,,,38,
+66,Maulana Azad National Institute of Technology,Madhya Pradesh,19,0,122,128,90,108,100,,68,176,109,75,82,95,85,109,69,61,83,113,79,,79,141,168
+67,National Institute of Technology Kurukshetra,Haryana,20,1,36,89,95,42,31,26,61,149,94,41,75,46,71,115,43,20,81,111,76,,60,142,126
+68,National Institute of Technology Hamirpur,Himachal Pradesh,18,0,96,107,100,95,80,61,,178,99,73,95,101,83,97,66,59,88,119,,,81,112,160
+69,Netaji Subhas University of Technology,Delhi,20,0,91,108,110,81,65,,60,145,86,48,91,90,77,118,59,50,37,86,70,38,68,104,90
+70,Amrita Vishwa Vidyapeetham,Tamil Nadu,21,0,166,162,158,134,134,93,78,213,128,85,105,119,102,149,76,62,107,138,94,45,88,173,191
+71,Punjab Engineering College,Chandigarh,14,0,153,139,143,,114,,,211,129,,103,109,96,132,75,,96,128,90,,,163,182
+72,Sant Longowal Institute of Engineering and Technology,Punjab,11,2,40,38,33,54,,,,68,70,2,,66,2,56,30,,,,,,,60,71
+73,KIIT University,Odisha,21,0,157,154,142,133,120,94,77,229,140,87,110,125,107,155,81,63,114,136,97,46,90,175,194
+74,University of Hyderabad,Telangana,13,0,78,80,65,46,47,52,49,157,,53,58,,,82,29,,,,41,,,70,141
+75,Indian Institute of Information Technology Guwahati,Assam,7,4,54,42,42,12,49,,11,36,,,15,11,,,,,,,,,,,
+76,Indian Institute of Information Technology Allahabad,Uttar Pradesh,12,1,84,97,67,38,55,,46,118,30,58,62,16,45,,,,,,55,,,,83
+77,National Institute of Technology Srinagar,Jammu and Kashmir,17,0,113,116,120,104,82,,,182,113,,94,105,90,122,64,53,85,112,84,,80,152,158
+78,National Institute of Technology Puducherry,Puducherry,13,0,137,129,106,107,93,,,159,105,,,96,68,94,57,,72,104,,,,122,147
+79,Veermata Jijabai Technological Institute,Maharashtra,8,0,148,138,124,,109,,,207,118,,,,89,129,65,,92,,,,,,
+80,TKM College of Engineering,Kerala,8,0,71,70,55,,,,,90,42,,,,33,40,,,36,41,,,,,43
+81,College of Engineering Trivandrum (CET),Kerala,14,0,117,82,89,,,,41,136,69,,26,56,52,70,,,47,71,52,33,,78,100
+82,National Institute of Technology Uttarakhand,Uttarakhand,11,7,44,29,32,22,,,,28,47,,21,,8,17,,,20,,,,2,41,5
+83,National Institute of Technology Goa,Goa,10,1,103,74,83,56,,,,105,39,3,36,53,,49,,,,,,,,103,38
+84,North Eastern Regional Institute of Science and Technology,Arunachal Pradesh,9,0,56,64,,31,,,,115,32,,,29,,30,,,46,63,,,,76,113
+85,Mahindra University,Telangana,0,0,,,,,,,,,,,,,,,,,,,,,,,
+86,National Institute of Technology Arunachal Pradesh,Arunachal Pradesh,11,0,77,62,,76,,,,121,41,,59,,31,66,,,40,,64,,61,81,81
+87,Sri Sivasubramaniya Nadar College of Engineering,Tamil Nadu,20,0,195,182,177,150,148,104,82,246,158,95,117,133,115,170,88,67,127,141,104,,98,182,218
+88,"Indian Institute of Information Technology, Design and Manufacturing, Jabalpur",Madhya Pradesh,14,0,143,130,128,111,,85,,195,116,81,92,108,92,108,68,,,,85,,,139,185
+89,National Institute of Technology Manipur,Manipur,10,0,89,,77,61,,,,151,49,,52,63,,55,,,58,74,,,,82,149
+90,Maulana Abul Kalam Azad University of Technology,West Bengal,13,0,81,79,104,69,70,63,63,163,,,73,81,,,,,,76,75,,72,128,120
+91,National Institute of Technology Agartala,Tripura,16,1,53,39,108,83,24,,,137,75,71,69,83,63,102,51,,68,65,,,41,131,151
+92,PSG College of Technology,Tamil Nadu,17,0,173,160,155,135,130,90,75,227,139,,106,118,106,143,79,,104,132,93,,,166,192
+93,Sardar Patel Institute of Technology,Maharashtra,4,1,97,73,58,,53,23,,45,,,,,,,,,,,,,,,
+94,Tezpur University,Assam,15,1,111,94,88,64,58,,,94,50,43,53,45,,20,,,48,69,51,,32,63,64
+95,Dayalbagh Educational Institute,Uttar Pradesh,6,2,88,78,68,,,,,49,25,,,,,,8,,,,,,,75,109
+96,Madan Mohan Malaviya University of Technology,Uttar Pradesh,15,0,135,140,137,110,107,,,203,125,72,101,112,93,139,72,,98,127,,,,156,181
+97,Indian Institute of Technology Goa,Goa,5,3,,,,,,,,81,20,,,10,16,35,,,,,,,,,73
+98,R. V. College of Engineering,Karnataka,19,0,149,124,129,113,108,79,65,188,100,70,89,103,72,100,62,,82,97,69,40,,124,127
+99,The NorthCap University,Haryana,0,0,,,,,,,,,,,,,,,,,,,,,,,
+100,Chandigarh University,Punjab,21,0,196,182,177,158,155,104,82,264,164,96,117,136,122,175,90,68,131,151,106,49,99,195,226
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,"The 100 institutions are the top 100 in ""India engineering ratings"" on 24 December 2026. Numbers are ranks in India for each subject. Dark green: top 10. Light green: top 25. Blank: too few papers in that subject, or not measured by subject.",,,,,,,,,,,,,,,,,,,,,,,,,,

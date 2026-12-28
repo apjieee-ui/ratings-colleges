@@ -1,0 +1,38 @@
+College,Papers 2021-25 with a DOI,Retracted papers,Overall rating now,"Overall if counted once, by share",Change,Research quality now,"Research quality, by share of papers retracted",Deduction now
+TKM Institute of Technology,94,9,1.9,3.2,1.3,1,4,0.75
+UKF College of Engineering and Technology,36,2,1.6,2.7,1.1,1,4,0.1399
+Mangalam College of Engineering,246,6,1.8,2.9,1.1,1,4,0.453
+"Carmel College of Engineering and Technology, Punnapra",38,2,2.2,3.2,1,1,4,0.2091
+"Jyothi Engineering College, Cheruthuruthy",414,4,2.4,3.2,0.8,1,4,0.2045
+Baselios Mathews II College of Engineering,62,1,1.8,2.6,0.8,1,3,0.1332
+Rajagiri School of Engineering and Technology (RSET),448,6,3.3,4.1,0.8,1,3,0.3935
+Sahrdaya College of Engineering and Technology,241,5,2.7,3.5,0.8,1,3,0.3032
+KMEA Engineering College,57,1,1.9,2.6,0.7,1,4,0.1346
+"Adi Shankara Institute of Engineering and Technology, Kalady",361,4,3.3,3.9,0.6,1,3,0.2616
+"Sree Buddha College of Engineering, Pattoor",131,3,2.3,2.9,0.6,1,3,0.2657
+MEA Engineering College,94,1,2.4,2.9,0.5,1,3,0.0635
+Mar Athanasius College of Engineering (MACE),291,2,3.6,4.1,0.5,1,3,0.1403
+Ilahia College of Engineering and Technology,55,1,1.8,2.2,0.4,1,3,0.0337
+SCMS School of Engineering and Technology,320,2,3.5,3.9,0.4,2,4,0.0909
+Saintgits College of Engineering,506,2,3.7,4.1,0.4,2,4,0.1106
+Muthoot Institute of Technology and Science (MITS),254,2,3.3,3.6,0.3,1,2,0.1484
+Nehru College of Engineering and Research Centre,84,1,2.8,3.1,0.3,1,2,0.063
+Vimal Jyothi Engineering College,191,2,2.8,3.1,0.3,1,2,0.1628
+Government Engineering College Thrissur,389,2,3.6,3.9,0.3,2,3,0.0845
+"LBS College of Engineering, Kasaragod",42,1,2.5,2.8,0.3,1,2,0.1386
+Toc H Institute of Science and Technology,132,1,2.6,2.9,0.3,1,2,0.059
+"Amal Jyothi College of Engineering, Kanjirappally",840,1,3.8,4,0.2,2,3,0.0139
+John Cox Memorial CSI Institute of Technology,13,2,1.4,1.6,0.2,,,0.1462
+Sree Narayana Gurukulam College of Engineering,39,1,2,2.2,0.2,1,1,0.1391
+Jawaharlal College of Engineering and Technology,72,1,2.7,2.9,0.2,1,2,0.0654
+College of Engineering Trivandrum (CET),1510,3,4.3,4.4,0.1,3,3,0.0555
+"Rajiv Gandhi Institute of Technology (RIT), Kottayam",222,1,3.6,3.7,0.1,2,2,0.0519
+"Vidya Academy Technical Campus, Kilimanoor",10,1,2.5,2.6,0.1,,,0.1471
+College of Engineering Adoor (IHRD),13,1,2.7,2.8,0.1,,,0.0731
+NIT Calicut,4626,8,4.4,4.5,0.1,3,3,0.0256
+"NSS College of Engineering, Palakkad",337,1,3.6,3.6,0,2,2,0.0446
+TKM College of Engineering,825,1,4.3,4.3,0,3,3,0.0139
+,,,,,,,,
+"Now: each retracted paper removes 100 papers from the research count, and up to 0.75 is taken off the overall rating as well. So a retraction counts twice.",,,,,,,,
+"Tested: the research index is cut only by the share of papers retracted, and nothing more is taken off.",,,,,,,,
+The published ratings use the rule as it is now. This table only shows what the other choice would do. A retraction does not prove wrongdoing.,,,,,,,,

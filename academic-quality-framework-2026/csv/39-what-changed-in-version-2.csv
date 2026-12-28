@@ -1,0 +1,11 @@
+"Version 2, 28 December 2026",
+"Ratings, not ranks","The 130 colleges now have ratings from 1 to 5 in ten areas and one overall rating, each with a range. Colleges are listed from A to Z. The old score out of 100, the bands and the ranks for these colleges are gone. Version 1 stays in the public repository for reference."
+Missing data,In version 1 a missing figure earned a low default score. Now an area without data is not rated and does not count against the college.
+NBA accreditation,"Version 1 missed newer entries in the NBA register. The full register was read again on 28 December 2026. Counts were corrected for 18 of the 130 colleges, 52 of 792 courses and 47 of the 490 institutions in the India list (34 of them outside Keralam)."
+Research quality,The new research quality rating can be checked paper by paper. The list of papers and the script are in the public repository.
+Counts beside rates,"""Counts behind the rates"" gives the numbers behind each rate, such as students passed and registered."
+Merging two colleges,"Scores and ratings cannot be added or averaged. Add the counts, then work everything out again. ""Merge two colleges"" does this for the counts that are known."
+Limits of a weighted total,"An overall rating hides which areas are strong or weak, and it depends on the weights chosen. Read the ten areas first. The range shows how far the overall rating moves with other weights."
+Retractions,"The retraction rule has not changed. Retractions still count twice for a college, in research quality and as a deduction. ""Retraction rule test"" shows what counting them once would do."
+Still ranked,"The India list of 490 institutions, courses, subjects, research, innovation and master’s programmes are still ranked. The India list still gives a low default where a figure is missing."
+Not added to the India list,"At least ten institutions outside Keralam that now hold a valid Tier I accreditation are not among the 490, because their other figures were not collected."

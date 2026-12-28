@@ -1,5 +1,5 @@
-How the score works,Weight,Explanation
-"Yellow cells can be changed and every rating updates. The eleven weights should add up to 100%. The India-wide ratings use the same measures and weights. Figures cover 2021 to 2025 as far as sources allow; ""Years covered"" below lists the exceptions.",,
+Measures behind the evidence,Weight,Explanation
+"These eleven measures give the 0 to 100 marks in ""Evidence"". Version 2 no longer adds them into one college score. The college ratings use the ten areas and weights in ""College rating method"". The India list uses the same eleven measures with the weights in ""India rating method"". Yellow cells can be changed, and the marks in ""Evidence"" update. The scores in ""College area scores"" are fixed values and do not.",,
 Teaching quality,0.14,"55% KTU pass rate over 2022, 2024 and 2025, adjusted for the year. 45% valid NBA accreditation."
 Research quality,0.13,"55% citation impact of 2021-25 papers after the retraction cut, against leading universities abroad. 25% society index: papers on UN goals, written with companies or free to read. 20% number of papers."
 Student quality,0.1,"KEAM general-merit closing ranks, average of 2022, 2024, 2025 and 2026, scaled to the same list size. Half from the median of all courses, half from computer science. No closing rank scores zero."
@@ -14,7 +14,7 @@ Awards and recognition,0.03,"Half: best official ranking (NIRF 2025 band 101-150
 Total of weights,1,Should be 100%
 ,,
 Misconduct penalty,Value,Explanation
-Largest penalty,15,Points taken off the final score. This comes on top of the retraction rule below
+Largest penalty,15,"Points taken off the final score in the India list. For Keralam colleges it is divided by 20 and taken off the overall rating, so up to 0.75. This comes on top of the retraction rule below"
 "Points lost per weighted case per 1,000 papers",1.5,"So 10 weighted cases per 1,000 papers cost 15 points"
 Weight of a retraction with no published reason,0.5,Retraction Watch has no entry for it. Most are IEEE conference papers
 Weight of a retraction for another reason,0.25,"For example unreliable results, a data problem, or an investigation with no finding given"
@@ -22,7 +22,7 @@ Papers added to every institution before the rate is taken,500,Keeps one case at
 "A retraction counts in full when Retraction Watch lists a reason such as paper mill, compromised peer review, plagiarism, duplication, fabrication, false authorship, image manipulation or machine-generated text. These are the reasons given in public notices. They describe papers, and do not show that the college itself was at fault.",,
 ,,
 Retraction rule,Value,Explanation
-Papers removed for each retraction,100,"Your rule. Each retracted paper removes 100 papers from the count, and the citations of those papers with them. Set it to 0 to see the ratings without the rule"
+Papers removed for each retraction,100,"The rule set for this study. Each retracted paper removes 100 papers from the count, and the citations of those papers with them. Set it to 0 to see the India ratings without the rule"
 "The cut removes average papers, so citations, impact, society share and foreign partners all fall by the same share as the paper count. The retracted papers themselves are never counted. An institution with more than 1% of its papers retracted keeps nothing. The same cut is applied to the universities abroad that set the benchmarks.",,
 ,,
 Pass rate year,Weight,State average
@@ -62,12 +62,12 @@ Patents granted in 3 years,20,The highest count found (Saintgits)
 Startups,18,The Rajagiri incubator count
 Sponsored research and consultancy (lakh rupees),500,5 crore rupees over three years
 ,,
-Rating bands,Minimum score,Meaning
-A,50,Strong across most measures
-B,40,"Good, with clear gaps"
-C,28,Average
-D,18,Weak on several measures
-E,0,"Very weak, or little evidence available"
+Rating bands,Minimum score,Used in version 1 only
+"Colleges are now rated from 1 to 5. See ""College rating method"".",,
+,,
+,,
+,,
+,,
 ,,
 ERI ratings (Excellence in Research for India),Value,Explanation
 Papers needed for a research rating,50,The Australian ERA scheme needed 50 indexed articles over six years; this uses five years
@@ -81,11 +81,11 @@ Measures needed for an overall rating,5,"Out of the six core measures. Colleges 
 Course score,Weight,Explanation
 Entry rank,0.5,Closing rank for general merit seats in KEAM 2026 phase 2. A lower rank means stronger demand. A square-root scale keeps the very top ranks apart
 Programme accreditation,0.25,"NBA status of that exact programme. Tier I valid 100, Tier II valid 75, expired in 2025-26 35, not listed 0"
-College score,0.25,The score /100 of the college
+College rating,0.25,"The overall rating of the college, from 1 to 5, turned into 0 to 100. Where a college has no overall rating, the other two parts are scaled up"
 ,,
 Read this before using the ratings,,
-"Academic Quality Ranking Framework 2026 (Keralam Focus) is my own model, not an official ranking. You chose the measures; the weights are my judgement. Kerala has no published international audit of every college.",,
-"""College ratings"" covers 130 KTU-affiliated colleges with exam data. National and university institutes run their own exams, so they are on a separate sheet.",,
+"Academic Quality Ranking Framework 2026 (Keralam Focus) is an independent data-driven ranking, not an official one. The weights are a judgement. Kerala has no published international audit of every college.",,
+"""College ratings"" covers 130 KTU-affiliated colleges with exam data. National and university institutes run their own exams, so they are on a separate sheet. The ratings of NIT Calicut, IIT Palakkad and IIST are in ""Keralam college standings"".",,
 "The retraction rule is severe, and more so for small colleges: one retraction removes 100 papers, which is more than most KTU colleges published in five years. Many retractions come from journals or conferences that withdrew papers in bulk, so a retraction is a warning sign and not proof of misconduct. ""Evidence"" shows papers before and after the cut.",,
 "Top-university background is measured on active researchers (15 or more papers) found in OpenAlex, not on the official staff list. It counts any past or present affiliation with one of 82 universities: 20 in India (IITs, IISc, TIFR, leading NITs, BITS, Jadavpur) and 62 abroad. It can include research students and visiting stays, and it misses teachers who do not publish. The list of universities is mine. Below 10 researchers the score is scaled down.",,
 "Papers linked to a UN goal are labelled by software from their title and abstract. This shows the subject of the work, not proof of benefit to society.",,
@@ -93,7 +93,7 @@ Read this before using the ratings,,
 "New courses such as AI or cyber security cannot be accredited until a batch has graduated, so the course score puts them lower than older branches.",,
 "Idukki and Wayanad government colleges have no printed general rank for most courses. The Ezhava-quota rank is used instead, which understates them slightly.",,
 """Branch leaders"" lists the order under the weights set on 24 December 2026. It does not update if you change the weights.",,
-"Patents, startups, faculty and research income come from filings that colleges publish themselves. 33 of the 130 had one I could read. For the others ""Not found"" scores zero for patents and income, so colleges such as GEC Thrissur, Model Engineering College and NSS may be understated on innovation.",,
+"Patents, startups, faculty and research income come from filings that colleges publish themselves. 33 of the 130 had one that could be read. For the others the area is left unrated unless other evidence was found.",,
 "Chips made are listed by institution in ""Chips made"", from the national programme's own fabrication lists. The 10 points here are for a project in that programme. CET, Rajagiri and Model Engineering College have one.",,
 "Startup counts mix two sources: startups recognised by the national startup office in filings, and totals that colleges state on their own websites. College totals are not independently checked.",,
 "A high field rating on 50 to 100 papers can rest on a few heavily cited papers, or on authors citing one another. Only expert review can catch this.",,
@@ -101,7 +101,7 @@ Read this before using the ratings,,
 "Alumni: researchers abroad are the one group that can be counted in the same way for every college. Wikipedia articles and college alumni pages add heads of companies and other visible people, but Wikipedia covers few recent graduates and only three usable KTU alumni pages were read (CET, Mar Baselios and Amal Jyothi; one department page for Saintgits). ""Visible alumni"" shows both. This part favours older colleges and those with a good alumni page.",,
 "Years covered. 2021-25: papers, citations, retractions, society index, faculty publications. 2022, 2024, 2025: KTU results (no 2023 file was found). 2022, 2024, 2025, 2026: KEAM ranks (only part of the 2023 table was found). Last three filed years, mostly 2021-22 to 2024-25: patents, research income, equipment spending, placements. Current list only: NBA accreditation, student chapters, IDEA Labs, faculty numbers. Startup Mission accreditation: 2019-21. Alumni: at the college since 2006 and working abroad now, since five years is too short for a career.",,
 "Professional bodies and awards were checked again on 24 December 2026 on the official IEEE and ISTE lists for Kerala and on 38 college websites. ""Bodies and awards"" lists every chapter and award found, with its source. Chapters are stated by the colleges, and none was checked for current activity.",,
-"""Measures with direct evidence"" counts how many of the eleven rest on a figure found for that college. The others use a low default. Below 8, read the score as a rough guide.",,
+"""Measures with direct evidence"" in ""Evidence"" counts how many of the eleven rest on a figure found for that college. In the college ratings, an area without data is not rated.",,
 "Rajagiri, Saintgits and Mar Baselios (Thiruvananthapuram) have only 2022 KTU results. Treat their outcomes score as less certain.",,
 "The 2025 results file lists only colleges with more than 100 candidates, so small colleges are scored on 2024 and 2022.",,
 Papers were matched on the affiliation each author wrote. Papers with unusual spellings or no college name are missed. Citation figures come from OpenAlex.,,
@@ -114,7 +114,7 @@ Salary and placement figures are filed by the colleges themselves. The placement
 Not rated for lack of data: Axis; Baselios Thomas I Catholicose; Believers Church Caarmel; Cochin College of Engineering (Edayur); Cochin Institute of Science and Technology; Holy Kings; Ilahia School of Science and Technology; Mount Zion College of Engineering for Women. Colleges marked as ceased are left out.,,
 ,,
 Sources,Checked,Link
-NBA register of accredited programmes (official),22 Dec 2026,https://www.nbaind.org/Accreditationprogram
+NBA register of accredited programmes (official),28 Dec 2026,https://www.nbaind.org/Accreditationprogram
 "KTU college-wise results 2022, 2024, 2025 (independent compilation)",22 Dec 2026,https://ktustats.amithv.xyz/
 KEAM 2026 phase 2 last ranks (official),22 Dec 2026,https://cee.kerala.gov.in/
 KEAM 2025 phase 2 last ranks (official),22 Dec 2026,https://cee.kerala.gov.in/keam2025/list/lastrank/last_rank_engg_p2_final.pdf

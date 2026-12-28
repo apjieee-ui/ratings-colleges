@@ -1,0 +1,36 @@
+Branch,1st,2nd,3rd,4th,5th,Colleges with a rank
+Computer Science and Engineering,College of Engineering Trivandrum (CET) (584),"TKM College of Engineering (1,596)","Model Engineering College, Kochi (MEC) (1,595)","Mar Athanasius College of Engineering (MACE) (2,286)","Rajagiri School of Engineering and Technology (RSET) (5,818)",120
+Electronics and Communication Engineering,College of Engineering Trivandrum (CET) (601),"TKM College of Engineering (1,878)","Government Engineering College Thrissur (1,331)","Model Engineering College, Kochi (MEC) (2,064)","Government Engineering College Barton Hill (3,694)",112
+Electrical and Electronics Engineering,"College of Engineering Trivandrum (CET) (1,307)","TKM College of Engineering (3,349)","Model Engineering College, Kochi (MEC) (4,282)","Government Engineering College Barton Hill (5,941)","Rajiv Gandhi Institute of Technology (RIT), Kottayam (6,230)",91
+Mechanical Engineering,"College of Engineering Trivandrum (CET) (2,323)","TKM College of Engineering (6,120)","Government Engineering College Thrissur (4,267)","Government Engineering College Barton Hill (9,620)","Rajiv Gandhi Institute of Technology (RIT), Kottayam (9,494)",100
+Civil Engineering,"College of Engineering Trivandrum (CET) (4,984)","TKM College of Engineering (8,758)","Government Engineering College Barton Hill (10,673)","Rajagiri School of Engineering and Technology (RSET) (16,367)","Rajiv Gandhi Institute of Technology (RIT), Kottayam (11,841)",95
+Information Technology,"Rajagiri School of Engineering and Technology (RSET) (12,595)","Government Engineering College Barton Hill (7,023)","Government Engineering College Palakkad (Sreekrishnapuram) (9,645)","Government Engineering College Idukki (10,384)","LBS College of Engineering, Kasaragod (32,832)",12
+Artificial Intelligence and Data Science,"Rajagiri School of Engineering and Technology (RSET) (8,990)","Muthoot Institute of Technology and Science (MITS) (14,525)","LBS Institute of Technology for Women, Poojappura (17,097)","Amal Jyothi College of Engineering, Kanjirappally (25,066)","MES College of Engineering, Kuttippuram (26,475)",30
+Chemical Engineering,"TKM College of Engineering (6,708)","Government Engineering College Thrissur (6,213)","Government Engineering College Kozhikode (7,318)","Amal Jyothi College of Engineering, Kanjirappally (19,556)","Saintgits College of Engineering (27,947)",7
+Applied Electronics & Instrumentation,"College of Engineering Trivandrum (CET) (1,683)","Rajagiri School of Engineering and Technology (RSET) (16,028)","Government Engineering College Kozhikode (9,347)",,,3
+Bio Medical Engineering,"TKM Institute of Technology (21,054)","Sahrdaya College of Engineering and Technology (24,469)","Rajadhani Institute of Engineering and Technology (41,760)","KMCT College of Engineering for Women (47,845)","Ilahia College of Engineering and Technology (51,549)",9
+Electronics Engineering (VLSI Design & Technology),"Model Engineering College, Kochi (MEC) (4,438)","Muthoot Institute of Technology and Science (MITS) (16,281)","SCMS School of Engineering and Technology (27,772)","Saintgits College of Engineering (38,039)","Christ College of Engineering, Irinjalakuda (34,759)",5
+Robotics and Artificial Intelligence,"Rajiv Gandhi Institute of Technology (RIT), Kottayam (6,507)","Government Engineering College Idukki (9,017)","Saintgits College of Engineering (37,183)","Sreepathy Institute of Management and Technology (54,166)","IES College of Engineering (64,948)",6
+Computer Science and Engineering (Cyber Security),"Muthoot Institute of Technology and Science (MITS) (13,753)","Amal Jyothi College of Engineering, Kanjirappally (24,700)","MES College of Engineering, Kuttippuram (26,928)","St. Joseph's College of Engineering and Technology, Palai (30,607)","Jyothi Engineering College, Cheruthuruthy (32,609)",25
+Electrical and Computer Engineering,"College of Engineering Trivandrum (CET) (1,408)","TKM College of Engineering (3,309)","Mar Baselios College of Engineering and Technology (MBCET) (29,137)","Toc H Institute of Science and Technology (40,915)","Marian Engineering College (55,033)",13
+Electronics and Computer Engineering,"Saintgits College of Engineering (29,753)","LBS Institute of Technology for Women, Poojappura (22,576)","St. Joseph's College of Engineering and Technology, Palai (37,177)","College of Engineering Thalassery (CAPE) (38,162)","College of Engineering Perumon (CAPE) (40,930)",14
+,,,,,,
+National institutes,Course,"Closing rank, home state","Closing rank, other states",Exam,,
+NIT Calicut,Computer Science and Engineering,8814,5769,"JEE Main 2026, open category",,
+NIT Calicut,Electronics and Communication Engineering,11625,8179,"JEE Main 2026, open category",,
+NIT Calicut,Mathematics and Computing (dual degree),13257,7870,"JEE Main 2026, open category",,
+NIT Calicut,Electrical and Electronics Engineering,17257,12016,"JEE Main 2026, open category",,
+NIT Calicut,Mechanical Engineering,23354,18652,"JEE Main 2026, open category",,
+NIT Calicut,Engineering Physics,25594,10012,"JEE Main 2026, open category",,
+NIT Calicut,Chemical Engineering,27410,25183,"JEE Main 2026, open category",,
+NIT Calicut,Energy Engineering,31589,27156,"JEE Main 2026, open category",,
+NIT Calicut,Production Engineering,31873,29366,"JEE Main 2026, open category",,
+NIT Calicut,Materials Engineering,32892,28850,"JEE Main 2026, open category",,
+NIT Calicut,Biotechnology,34340,33484,"JEE Main 2026, open category",,
+NIT Calicut,Civil Engineering,36432,34315,"JEE Main 2026, open category",,
+IIT Palakkad,Computer Science and Engineering,7625,Same for all,"JEE Advanced 2026, open category",,
+IIT Palakkad,Data Science and Engineering,9484,Same for all,"JEE Advanced 2026, open category",,
+IIT Palakkad,Electrical Engineering,10926,Same for all,"JEE Advanced 2026, open category",,
+IIT Palakkad,Mechanical Engineering,14360,Same for all,"JEE Advanced 2026, open category",,
+IIT Palakkad,Civil Engineering,18196,Same for all,"JEE Advanced 2026, open category",,
+IIT Palakkad,Materials Science,18397,Same for all,"JEE Advanced 2026, open category",,

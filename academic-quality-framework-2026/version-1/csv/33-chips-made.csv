@@ -1,0 +1,91 @@
+Institution,What the chip does,Foundry and process,When,Status,Source
+Digital University Kerala,Serial memory interface with 128 x 16-bit memory,SCL Mohali 180 nm,"Run V, January 2026",Sent for fabrication,"Chips to Startup, designs per run"
+Digital University Kerala,Single-inductor multiple-output power converter,SCL Mohali 180 nm,"Run V, January 2026",Sent for fabrication,"Chips to Startup, designs per run"
+Digital University Kerala,Activation unit array (AURA),SCL Mohali 180 nm,"Run VI, April 2026",Sent for fabrication,"Chips to Startup, designs per run"
+Digital University Kerala,8-bit half-flash converter with transimpedance amplifier,SCL Mohali 180 nm,"Run VII, July 2026",Sent for fabrication,"Chips to Startup, designs per run"
+Digital University Kerala,Systolic array,GlobalFoundries 180 nm,Not dated,Taped out,University lab page
+Digital University Kerala,"Activation functions, analog neuron, random number generator",SkyWater 130 nm,Not dated,Taped out,University lab page
+Digital University Kerala,Analog neural computing with resistive memory,SkyWater 130 nm,Not dated,Taped out,University lab page
+Digital University Kerala,"RF peripherals, router and pulse generator",SkyWater 130 nm,Not dated,Taped out,University lab page
+NIT Calicut,OTA buffer,SCL Mohali 180 nm,"Earlier programme, no date",Listed as fabricated,"Chips to Startup, earlier programme list"
+NIT Calicut,Clock generator,SCL Mohali 180 nm,"Earlier programme, no date",Listed as fabricated,"Chips to Startup, earlier programme list"
+NIT Calicut,High-speed OTA buffer for line drivers,SCL Mohali 180 nm,"Earlier programme, no date",Listed as fabricated,"Chips to Startup, earlier programme list"
+NIT Calicut,PLL-based clock generator,SCL Mohali 180 nm,"Earlier programme, no date",Listed as fabricated,"Chips to Startup, earlier programme list"
+NIT Calicut,Programmable gain amplifier,SCL Mohali 180 nm,"Run II, April 2025","Fabricated, shown at Semicon India 2025","Chips to Startup, designs per run; ETV Bharat"
+NIT Calicut,Real-time traction control system,SCL Mohali 180 nm,"Run III, July 2025",Sent for fabrication; reported as made,"Chips to Startup, designs per run"
+"Model Engineering College, Kochi (MEC)",Neural network for object detection,SCL Mohali 180 nm,"Run III, July 2025",Sent for fabrication,"Chips to Startup, designs per run"
+"Model Engineering College, Kochi (MEC)",Kalman filter,SCL Mohali 180 nm,"Run III, July 2025",Sent for fabrication,"Chips to Startup, designs per run"
+"Model Engineering College, Kochi (MEC)",SAR analog-to-digital converter,SCL Mohali 180 nm,"Run IV, October 2025",Sent for fabrication,"Chips to Startup, designs per run"
+"Model Engineering College, Kochi (MEC)",Unscented Kalman filter for object tracking,SCL Mohali 180 nm,"Run VII, July 2026",Sent for fabrication,"Chips to Startup, designs per run"
+"Model Engineering College, Kochi (MEC)",Radar data processing for object detection,SCL Mohali 180 nm,"Run IX, January 2027",Waiting for the run; not counted,"Chips to Startup, designs per run"
+IIST,"28 GHz power amplifier, transmitter and 101-105 GHz oscillators",UMC 65 nm,December 2022,"Taped out, chip photo shown",Institute lab chip gallery
+IIST,"Test inductors, security circuit and instrumentation amplifier",UMC 180 nm,July 2022,"Taped out, chip photo shown",Institute lab chip gallery
+College of Engineering Trivandrum,"R1000 vision and IoT processor, with Netrasemi",TSMC 12 nm,About April 2026,Sent for fabrication,Economic Times; college statement
+Rajagiri School of Engineering and Technology (RSET),Multiply-accumulate core for neural networks,SCL Mohali 180 nm,"Run VI, April 2026",Sent for fabrication,"Chips to Startup, designs per run"
+Rajagiri School of Engineering and Technology (RSET),27-channel PWM controller with safety functions,SCL Mohali 180 nm,"Run IX, January 2027",Waiting for the run; not counted,"Chips to Startup, designs per run"
+IIT Palakkad,Has a funded chip project (radar that senses people through walls). No chip in the fabrication lists or on the faculty page read.,,,,
+CUSAT,Has a funded chip project (RISC-V processors). No chip in the fabrication lists or news found.,,,,
+"Designs in the national programme, by institution (SCL Mohali, 180 nm)",,,,,
+Institution,"Sent for fabrication, December 2024 to October 2026",Waiting for the January 2027 run,In Kerala,,
+Cambridge Institute of Technology,17,2,,,
+PES University,12,,,,
+C-DAC Bangalore (ChipIN Centre),11,3,,,
+IIT Indore,11,1,,,
+NIT Puducherry,8,1,,,
+IIT (ISM) Dhanbad,8,,,,
+NIT Meghalaya,7,2,,,
+BMS College of Engineering,7,1,,,
+IIT Jammu,7,1,,,
+Anna University,7,,,,
+University of Calcutta,7,,,,
+NIT Arunachal Pradesh,6,3,,,
+MNNIT Allahabad,5,1,,,
+IIT Ropar,5,,,,
+IIT Gandhinagar,4,2,,,
+"Model Engineering College, Kochi (MEC)",4,1,Yes,,
+REVA University,4,1,,,
+Digital University Kerala,4,,Yes,,
+IET DAVV Indore,4,,,,
+IIT Roorkee,4,,,,
+NIT Durgapur,4,,,,
+SVNIT Surat,4,,,,
+VES Institute of Technology,4,,,,
+NIT Rourkela,3,2,,,
+SNS College of Technology,3,1,,,
+Dr. Mahalingam College of Engineering,3,,,,
+IIIT Allahabad,3,,,,
+IIITDM Kancheepuram,3,,,,
+NIT Jalandhar,3,,,,
+C-DAC Mohali,2,1,,,
+NIT Silchar,2,1,,,
+ABV IIITM Gwalior,2,,,,
+IIT Hyderabad,2,,,,
+NIT Calicut,2,,Yes,,
+NIT Raipur,2,,,,
+NIT Warangal,1,3,,,
+IIT Bombay,1,2,,,
+KLE Technological University,1,2,,,
+Mohamed Sathak Engineering College,1,2,,,
+NIT Goa,1,2,,,
+Dhirubhai Ambani University,1,1,,,
+NIT Jamshedpur,1,1,,,
+Puducherry Technological University,1,1,,,
+Rajagiri School of Engineering and Technology (RSET),1,1,Yes,,
+SGSITS Indore,1,1,,,
+Aligarh Muslim University,1,,,,
+Chaitanya Bharathi Institute of Technology,1,,,,
+IIEST Shibpur,1,,,,
+IISc Bangalore,1,,,,
+JNTU Hyderabad,1,,,,
+Kurukshetra University,1,,,,
+NITTTR Chandigarh,1,,,,
+North Eastern Hill University,1,,,,
+Osmania University,1,,,,
+Panjab University (UIET),1,,,,
+Parala Maharaja Engineering College,1,,,,
+IIT Patna,0,3,,,
+NIT Tiruchirappalli,0,2,,,
+SLIET Longowal,0,1,,,
+Total,205,46,,,
+,,,,,
+"Source: Chips to Startup programme, Ministry of Electronics and IT (c2s.gov.in), lists for runs I to IX, read 24 December 2026. The programme has also sent designs to overseas foundries, but publishes no list of them by institution.",,,,,

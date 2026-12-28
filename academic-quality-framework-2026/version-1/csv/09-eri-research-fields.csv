@@ -1,0 +1,172 @@
+Rating,Institution,Level,Field of research,Papers 2021-25,Relative citation impact (world = 1),In world top 10%,With a foreign partner,Index after the cut (world = 1),Established universities abroad,Leading universities abroad,Retracted papers,Papers after the cut
+5,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Broad,Social Sciences,199,5.68,0.4874,0.2513,5.277,2.81797662573,3.13969319345,0,199
+5,College of Engineering Trivandrum (CET),Broad,Medicine,66,2.45,0.303,0.0606,2.74,2.02151795735,2.41748186396,0,66
+5,IIT Palakkad (national or university),Broad,Medicine,113,2.57,0.2832,0.4956,2.701,2.02151795735,2.41748186396,0,113
+5,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Broad,"Biochemistry, Genetics and Molecular Biology",71,1.99,0.2676,0.2817,2.333,1.42425,2.16277196653,0,71
+5,TKM College of Engineering,Broad,Materials Science,54,1.56,0.1667,0.2778,1.6135,1.10675,1.58958544922,0,54
+4,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Broad,Health Professions,61,2.58,0.2623,0.1475,2.6015,2.1355,2.6425,0,61
+4,IIT Palakkad (national or university),Broad,Chemistry,133,1.54,0.1805,0.1429,1.6725,1.157,1.69680345395,0,133
+4,SCMS School of Engineering and Technology,Broad,Computer Science,104,1.64,0.1635,0.4904,1.6375,1.36274463069,2.23871266927,0,104
+4,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Broad,Energy,70,1.32,0.1571,0.2143,1.4455,1.36175,1.85316610738,0,70
+4,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Broad,Chemistry,138,1.52,0.1304,0.3333,1.412,1.157,1.69680345395,0,138
+4,"Amal Jyothi College of Engineering, Kanjirappally",Broad,Materials Science,59,1.6,0.1186,0.2712,1.393,1.10675,1.58958544922,0,59
+4,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Broad,Materials Science,276,1.37,0.1304,0.2899,1.337,1.10675,1.58958544922,0,276
+4,IIST Thiruvananthapuram (national or university),Broad,Materials Science,164,1.35,0.122,0.0671,1.285,1.10675,1.58958544922,0,164
+4,NIT Calicut (national or university),Broad,Chemical Engineering,58,1.07,0.1379,0.1724,1.2245,0.927276315789,1.6055,0,58
+4,NIT Calicut (national or university),Broad,Chemistry,160,1.28,0.1125,0.275,1.2025,1.157,1.69680345395,0,160
+4,IIT Palakkad (national or university),Broad,Materials Science,91,1.62,0.0769,0.2308,1.1945,1.10675,1.58958544922,0,91
+3,"Amal Jyothi College of Engineering, Kanjirappally",Broad,Agricultural and Biological Sciences,52,1.88,0.1923,0.0385,1.9015,2.0165,2.87262783653,0,52
+3,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Broad,Environmental Science,221,2.99,0.3213,0.2896,1.69810633484,1.91025,2.33584877463,1,121
+3,NIT Calicut (national or university),Broad,Social Sciences,168,1.63,0.1726,0.1488,1.678,2.81797662573,3.13969319345,0,168
+3,TKM College of Engineering,Broad,Environmental Science,144,1.61,0.1458,0.4861,1.534,1.91025,2.33584877463,0,144
+3,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Broad,Physics and Astronomy,50,1.61,0.14,0.16,1.505,2.10925,2.21381853347,0,50
+3,Federal Institute of Science and Technology (FISAT),Broad,Agricultural and Biological Sciences,62,1.44,0.1452,0.2742,1.446,2.0165,2.87262783653,0,62
+3,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Broad,Medicine,194,2.97,0.2887,0.1959,1.41896391753,2.02151795735,2.41748186396,1,94
+3,IIT Palakkad (national or university),Broad,Environmental Science,93,1.71,0.0968,0.2903,1.339,1.91025,2.33584877463,0,93
+3,IIT Palakkad (national or university),Broad,Engineering,697,1.32,0.132,0.1779,1.32,1.52747473404,2.21108607396,0,697
+3,IIST Thiruvananthapuram (national or university),Broad,Environmental Science,79,1.39,0.1139,0.1899,1.2645,1.91025,2.33584877463,0,79
+3,College of Engineering Trivandrum (CET),Broad,Social Sciences,52,1.47,0.0962,0,1.216,2.81797662573,3.13969319345,0,52
+3,TKM College of Engineering,Broad,Engineering,323,1.11,0.1146,0.1734,1.128,1.52747473404,2.21108607396,0,323
+3,IIIT Kottayam (national or university),Broad,Engineering,64,1.15,0.1094,0.2812,1.122,1.52747473404,2.21108607396,0,64
+3,"Amal Jyothi College of Engineering, Kanjirappally",Broad,Engineering,165,1.12,0.103,0.1758,1.075,1.52747473404,2.21108607396,0,165
+3,NIT Calicut (national or university),Broad,Environmental Science,330,1.17,0.097,0.1394,1.07,1.91025,2.33584877463,0,330
+3,Rajagiri School of Engineering and Technology (RSET),Broad,Engineering,146,1.15,0.0959,0.1096,1.0545,1.52747473404,2.21108607396,0,146
+3,Saintgits College of Engineering,Broad,Engineering,191,0.97,0.1047,0.0785,1.0085,1.52747473404,2.21108607396,0,191
+3,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Broad,Engineering,757,1.57,0.1757,0.2338,1.00425297226,1.52747473404,2.21108607396,3,457
+3,IIST Thiruvananthapuram (national or university),Broad,Physics and Astronomy,253,1.05,0.0949,0.4308,0.9995,2.10925,2.21381853347,0,253
+3,NIT Calicut (national or university),Broad,Agricultural and Biological Sciences,57,1.09,0.0877,0.2281,0.9835,2.0165,2.87262783653,0,57
+3,NIT Calicut (national or university),Broad,"Biochemistry, Genetics and Molecular Biology",86,0.89,0.093,0.1163,0.91,1.42425,2.16277196653,0,86
+3,IIT Palakkad (national or university),Broad,Physics and Astronomy,88,0.9,0.0909,0.3068,0.9045,2.10925,2.21381853347,0,88
+3,NIT Calicut (national or university),Broad,Engineering,1933,1.01,0.0874,0.1117,0.893267459907,1.52747473404,2.21108607396,1,1833
+3,NIT Calicut (national or university),Broad,Materials Science,389,0.9,0.072,0.1722,0.81,1.10675,1.58958544922,0,389
+2,IIST Thiruvananthapuram (national or university),Broad,Mathematics,52,1,0.0577,0.0962,0.7885,1.287,2.0078125,0,52
+2,IIST Thiruvananthapuram (national or university),Broad,Earth and Planetary Sciences,109,0.91,0.0642,0.2752,0.776,1.685,2.41782845647,0,109
+2,"St. Joseph's College of Engineering and Technology, Palai",Broad,Engineering,67,0.93,0.0597,0.1343,0.7635,1.52747473404,2.21108607396,0,67
+2,NIT Calicut (national or university),Broad,Mathematics,112,0.81,0.0714,0.2232,0.762,1.287,2.0078125,0,112
+2,IIST Thiruvananthapuram (national or university),Broad,Engineering,654,0.87,0.0642,0.1407,0.756,1.52747473404,2.21108607396,0,654
+2,"NSS College of Engineering, Palakkad",Broad,Engineering,179,0.87,0.0615,0.1006,0.7425,1.52747473404,2.21108607396,0,179
+2,TKM College of Engineering,Broad,Computer Science,130,0.86,0.0615,0.1923,0.7375,1.36274463069,2.23871266927,0,130
+2,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Broad,Computer Science,989,1.13,0.1254,0.1274,0.709896865521,1.36274463069,2.23871266927,4,589
+2,Mar Athanasius College of Engineering (MACE),Broad,Engineering,152,0.69,0.0724,0.0855,0.707,1.52747473404,2.21108607396,0,152
+2,College of Engineering Trivandrum (CET),Broad,Computer Science,291,0.65,0.0722,0.0172,0.686,1.36274463069,2.23871266927,0,291
+2,Mar Baselios College of Engineering and Technology (MBCET),Broad,Engineering,128,0.73,0.0625,0.0859,0.6775,1.52747473404,2.21108607396,0,128
+2,Government Engineering College Barton Hill,Broad,Engineering,51,0.77,0.0588,0.0392,0.679,1.52747473404,2.21108607396,0,51
+2,College of Engineering Trivandrum (CET),Broad,Engineering,817,0.95,0.082,0.0942,0.66835373317,1.52747473404,2.21108607396,2,617
+2,"Adi Shankara Institute of Engineering and Technology, Kalady",Broad,Engineering,110,0.73,0.0545,0.0909,0.6375,1.52747473404,2.21108607396,0,110
+2,Federal Institute of Science and Technology (FISAT),Broad,Computer Science,61,0.6,0.0656,0.0328,0.628,1.36274463069,2.23871266927,0,61
+2,IIIT Kottayam (national or university),Broad,Computer Science,291,0.9,0.0962,0.1581,0.611068728522,1.36274463069,2.23871266927,1,191
+2,IIT Palakkad (national or university),Broad,Computer Science,184,0.66,0.0489,0.3967,0.5745,1.36274463069,2.23871266927,0,184
+2,Toc H Institute of Science and Technology,Broad,Engineering,65,0.59,0.0462,0.1077,0.526,1.52747473404,2.21108607396,0,65
+2,Government College of Engineering Kannur,Broad,Engineering,137,0.67,0.0365,0.1095,0.5175,1.52747473404,2.21108607396,0,137
+2,"Jyothi Engineering College, Cheruthuruthy",Broad,Engineering,163,1.21,0.1288,0.227,0.482742331288,1.52747473404,2.21108607396,1,63
+2,NIT Calicut (national or university),Broad,Computer Science,496,0.66,0.0504,0.1109,0.464661290323,1.36274463069,2.23871266927,1,396
+2,"CUSAT School of Engineering, Kochi (national or university)",Broad,Engineering,220,0.97,0.0727,0.0636,0.462818181818,1.52747473404,2.21108607396,1,120
+2,NIT Calicut (national or university),Broad,Physics and Astronomy,87,0.69,0.023,0.1379,0.46,2.10925,2.21381853347,0,87
+2,College of Engineering Trivandrum (CET),Broad,Environmental Science,60,0.5,0.0333,0,0.4165,1.91025,2.33584877463,0,60
+1,Muthoot Institute of Technology and Science (MITS),Broad,Computer Science,89,0.44,0.0337,0.0337,0.3885,1.36274463069,2.23871266927,0,89
+1,Mar Baselios College of Engineering and Technology (MBCET),Broad,Computer Science,79,0.48,0.0253,0,0.3665,1.36274463069,2.23871266927,0,79
+1,Federal Institute of Science and Technology (FISAT),Broad,Engineering,120,0.47,0.025,0.1583,0.36,1.52747473404,2.21108607396,0,120
+1,IIST Thiruvananthapuram (national or university),Broad,Computer Science,169,0.42,0.0237,0.0769,0.3285,1.36274463069,2.23871266927,0,169
+1,Government Engineering College Thrissur,Broad,Computer Science,60,0.42,0.0167,0.05,0.2935,1.36274463069,2.23871266927,0,60
+1,SCMS School of Engineering and Technology,Broad,Engineering,117,1.43,0.1624,0.2308,0.221871794872,1.52747473404,2.21108607396,1,17
+1,Vimal Jyothi Engineering College,Broad,Computer Science,71,0.28,0.0141,0.0845,0.2105,1.36274463069,2.23871266927,0,71
+1,"Amal Jyothi College of Engineering, Kanjirappally",Broad,Computer Science,301,0.35,0.0266,0.0997,0.205674418605,1.36274463069,2.23871266927,1,201
+1,Government Engineering College Thrissur,Broad,Engineering,154,0.65,0.0455,0.0195,0.193733766234,1.52747473404,2.21108607396,1,54
+1,"Rajiv Gandhi Institute of Technology (RIT), Kottayam",Broad,Computer Science,50,0.2,0,0,0.1,1.36274463069,2.23871266927,0,50
+1,Saintgits College of Engineering,Broad,Computer Science,111,0.83,0.0811,0.1171,0.0813108108108,1.36274463069,2.23871266927,1,11
+1,"Adi Shankara Institute of Engineering and Technology, Kalady",Broad,Computer Science,101,0.76,0.0594,0.0891,0,1.36274463069,2.23871266927,3,0
+1,Government Engineering College Thrissur,Broad,Environmental Science,52,0.88,0.0577,0.0962,0,1.91025,2.33584877463,1,0
+1,"Jyothi Engineering College, Cheruthuruthy",Broad,Computer Science,96,0.94,0.0938,0.125,0,1.36274463069,2.23871266927,2,0
+1,Mangalam College of Engineering,Broad,Computer Science,57,0.44,0.0351,0.1053,0,1.36274463069,2.23871266927,2,0
+1,Mangalam College of Engineering,Broad,Engineering,97,2.06,0.268,0.2268,0,1.52747473404,2.21108607396,1,0
+1,Mar Athanasius College of Engineering (MACE),Broad,Computer Science,54,0.27,0,0.037,0,1.36274463069,2.23871266927,1,0
+1,Muthoot Institute of Technology and Science (MITS),Broad,Engineering,98,0.74,0.051,0.1429,0,1.52747473404,2.21108607396,1,0
+1,"NSS College of Engineering, Palakkad",Broad,Computer Science,75,0.37,0.04,0.0133,0,1.36274463069,2.23871266927,1,0
+1,Rajagiri School of Engineering and Technology (RSET),Broad,Computer Science,146,0.41,0.0274,0.0685,0,1.36274463069,2.23871266927,2,0
+1,"Rajiv Gandhi Institute of Technology (RIT), Kottayam",Broad,Engineering,90,0.59,0.0222,0,0,1.52747473404,2.21108607396,1,0
+1,Sahrdaya College of Engineering and Technology,Broad,Computer Science,63,0.51,0.0317,0.0635,0,1.36274463069,2.23871266927,2,0
+1,Sahrdaya College of Engineering and Technology,Broad,Engineering,54,1.27,0.1667,0.037,0,1.52747473404,2.21108607396,1,0
+1,NIT Calicut (national or university),Broad,Energy,187,1.26,0.1337,0.1818,0,1.36175,1.85316610738,2,0
+1,NIT Calicut (national or university),Broad,Medicine,93,1.78,0.2258,0.172,0,2.02151795735,2.41748186396,1,0
+1,NIT Calicut (national or university),Broad,Decision Sciences,152,0.78,0.0658,0.3684,0,1.81025,2.26935719755,3,0
+1,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Broad,"Business, Management and Accounting",83,4.28,0.4096,0.1807,0,2.6815,3.2085,1,0
+1,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Broad,Agricultural and Biological Sciences,143,2.74,0.2937,0.2448,0,2.0165,2.87262783653,2,0
+1,"CUSAT School of Engineering, Kochi (national or university)",Broad,Computer Science,117,0.76,0.094,0.0684,0,1.36274463069,2.23871266927,2,0
+5,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Specific,Education,56,6.29,0.5179,0.2857,5.7345,2.44196994536,2.81,0,56
+5,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Specific,"Management, Monitoring, Policy and Law",54,4.78,0.4444,0.3519,4.612,3.18375,3.418,0,54
+5,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Specific,Sociology and Political Science,52,4.33,0.4423,0.3077,4.3765,2.93975,3.57474533716,0,52
+5,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Specific,Water Science and Technology,53,2.78,0.3585,0.3019,3.1825,1.21,1.83,0,53
+5,NIT Calicut (national or university),Specific,Fuel Technology,66,2.02,0.2273,0.197,2.1465,1.723,1.90475,0,66
+5,IIT Palakkad (national or university),Specific,Biomedical Engineering,91,1.91,0.2198,0.3077,2.054,0.8935,1.6875,0,91
+4,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Specific,Analytical Chemistry,90,1.85,0.1889,0.3333,1.8695,1.4175,1.89025,0,90
+4,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Specific,Computer Networks and Communications,122,1.52,0.2213,0.2377,1.8665,1.8265,2.27755434783,0,122
+4,IIT Palakkad (national or university),Specific,Mechanical Engineering,102,1.72,0.1863,0.2745,1.7915,1.52875,2.16125,0,102
+4,IIT Palakkad (national or university),Specific,Electrical and Electronic Engineering,186,1.34,0.1613,0.129,1.4765,1.38014115433,2.13541003888,0,186
+4,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Specific,Electrical and Electronic Engineering,278,1.46,0.1475,0.2194,1.4675,1.38014115433,2.13541003888,0,278
+4,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Specific,Polymers and Plastics,66,1.47,0.1364,0.2424,1.417,1.0985,2.2285,0,66
+4,IIIT Kottayam (national or university),Specific,Artificial Intelligence,75,1.18,0.16,0.1333,1.39,1.08375,2.06832332332,0,75
+4,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Specific,"Renewable Energy, Sustainability and the Environment",55,1.02,0.1273,0.1636,1.1465,1.077,1.8465,0,55
+4,IIT Palakkad (national or university),Specific,Organic Chemistry,53,1.12,0.1132,0.1132,1.126,1.0945,1.83075,0,53
+3,NIT Calicut (national or university),Specific,Building and Construction,63,1.74,0.1905,0.2222,1.8225,1.9895,2.5215,0,63
+3,TKM College of Engineering,Specific,Civil and Structural Engineering,81,1.44,0.1605,0.1358,1.5225,2.1925,2.209,0,81
+3,IIST Thiruvananthapuram (national or university),Specific,Astronomy and Astrophysics,111,1.46,0.1261,0.7477,1.3605,2.3225,4.31,0,111
+3,Rajagiri School of Engineering and Technology (RSET),Specific,Electrical and Electronic Engineering,71,1.41,0.1268,0.1549,1.339,1.38014115433,2.13541003888,0,71
+3,NIT Calicut (national or university),Specific,Civil and Structural Engineering,323,1.35,0.1207,0.1238,1.2785,2.1925,2.209,0,323
+3,TKM College of Engineering,Specific,Mechanical Engineering,53,1.13,0.1321,0.1509,1.2255,1.52875,2.16125,0,53
+3,"Jyothi Engineering College, Cheruthuruthy",Specific,Electrical and Electronic Engineering,69,1.24,0.1159,0.2174,1.1995,1.38014115433,2.13541003888,0,69
+3,IIST Thiruvananthapuram (national or university),Specific,Mechanical Engineering,70,1.21,0.1,0.0429,1.105,1.52875,2.16125,0,70
+3,NIT Calicut (national or university),Specific,Global and Planetary Change,62,1.38,0.0806,0.1613,1.093,1.9065,2.323,0,62
+3,NIT Calicut (national or university),Specific,Computer Networks and Communications,77,1.08,0.1039,0.0909,1.0595,1.8265,2.27755434783,0,77
+3,NIT Calicut (national or university),Specific,Water Science and Technology,120,1.12,0.1,0.1333,1.06,1.21,1.83,0,120
+3,IIST Thiruvananthapuram (national or university),Specific,Aerospace Engineering,71,1.06,0.0986,0.1408,1.023,1.64825,2.5235,0,71
+3,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Specific,Materials Chemistry,102,1.05,0.098,0.2549,1.015,1.1085,1.53125,0,102
+3,Mar Baselios College of Engineering and Technology (MBCET),Specific,Electrical and Electronic Engineering,59,0.99,0.1017,0.1186,1.0035,1.38014115433,2.13541003888,0,59
+3,College of Engineering Trivandrum (CET),Specific,Civil and Structural Engineering,105,1.03,0.0952,0.0762,0.991,2.1925,2.209,0,105
+3,IIT Palakkad (national or university),Specific,Materials Chemistry,55,1.36,0.0545,0.2182,0.9525,1.1085,1.53125,0,55
+3,IIIT Kottayam (national or university),Specific,Computer Networks and Communications,66,0.96,0.0909,0.1515,0.9345,1.8265,2.27755434783,0,66
+3,IIST Thiruvananthapuram (national or university),Specific,Materials Chemistry,54,0.93,0.0926,0.0741,0.928,1.1085,1.53125,0,54
+3,NIT Calicut (national or university),Specific,Mechanical Engineering,338,1.26,0.1361,0.1538,0.922778106509,1.52875,2.16125,1,238
+3,NIT Calicut (national or university),Specific,Environmental Engineering,74,0.99,0.0811,0.0676,0.9005,1.372,2.17025,0,74
+3,NIT Calicut (national or university),Specific,Materials Chemistry,138,0.92,0.087,0.1522,0.895,1.1085,1.53125,0,138
+3,NIT Calicut (national or university),Specific,Inorganic Chemistry,50,0.89,0.08,0.34,0.845,1.1225,1.55475,0,50
+3,NIT Calicut (national or university),Specific,Polymers and Plastics,57,0.9,0.0702,0.1228,0.801,1.0985,2.2285,0,57
+2,College of Engineering Trivandrum (CET),Specific,Mechanical Engineering,104,0.9,0.0673,0.0865,0.7865,1.52875,2.16125,0,104
+2,College of Engineering Trivandrum (CET),Specific,Control and Systems Engineering,117,0.85,0.0684,0.0256,0.767,1.316,2.07659255429,0,117
+2,NIT Calicut (national or university),Specific,Biomedical Engineering,75,0.97,0.0533,0.1733,0.7515,0.8935,1.6875,0,75
+2,NIT Calicut (national or university),Specific,Industrial and Manufacturing Engineering,84,0.87,0.0595,0.1071,0.7325,1.89775,2.07425,0,84
+2,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Specific,Information Systems,189,1.34,0.1746,0.1005,0.726597883598,1.1485,3.1433814401,1,89
+2,TKM College of Engineering,Specific,Electrical and Electronic Engineering,89,0.86,0.0562,0.1798,0.711,1.38014115433,2.13541003888,0,89
+2,"Amal Jyothi College of Engineering, Kanjirappally",Specific,Information Systems,71,0.69,0.0704,0.0563,0.697,1.1485,3.1433814401,0,71
+2,IIT Palakkad (national or university),Specific,Civil and Structural Engineering,113,0.95,0.0442,0.0796,0.696,2.1925,2.209,0,113
+2,IIST Thiruvananthapuram (national or university),Specific,Electrical and Electronic Engineering,306,0.77,0.0588,0.1961,0.679,1.38014115433,2.13541003888,0,306
+2,IIT Palakkad (national or university),Specific,Artificial Intelligence,53,0.59,0.0755,0.3585,0.6725,1.08375,2.06832332332,0,53
+2,NIT Calicut (national or university),Specific,Computational Mechanics,88,0.78,0.0568,0.0682,0.674,1.03039130435,1.8495,0,88
+2,NIT Calicut (national or university),Specific,Electrical and Electronic Engineering,571,0.79,0.0543,0.0946,0.6665,1.38014115433,2.13541003888,0,571
+2,NIT Calicut (national or university),Specific,"Electronic, Optical and Magnetic Materials",87,0.74,0.0575,0.2069,0.6575,1.098,1.77425,0,87
+2,IIT Palakkad (national or university),Specific,Control and Systems Engineering,55,0.71,0.0545,0.2,0.6275,1.316,2.07659255429,0,55
+2,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Specific,Artificial Intelligence,252,0.99,0.1071,0.1071,0.621571428571,1.08375,2.06832332332,1,152
+2,College of Engineering Trivandrum (CET),Specific,Computer Vision and Pattern Recognition,103,0.52,0.068,0.0097,0.6,1.07625,2.32829631636,0,103
+2,"CUSAT School of Engineering, Kochi (national or university)",Specific,Electrical and Electronic Engineering,77,0.66,0.0519,0.026,0.5895,1.38014115433,2.13541003888,0,77
+2,NIT Calicut (national or university),Specific,Biomaterials,69,0.85,0.029,0.1739,0.57,1.035,1.38425,0,69
+2,NIT Calicut (national or university),Specific,Control and Systems Engineering,239,0.64,0.046,0.0502,0.55,1.316,2.07659255429,0,239
+2,College of Engineering Trivandrum (CET),Specific,Artificial Intelligence,90,0.61,0.0444,0.0222,0.527,1.08375,2.06832332332,0,90
+2,IIST Thiruvananthapuram (national or university),Specific,Computational Mechanics,100,0.73,0.03,0.12,0.515,1.03039130435,1.8495,0,100
+2,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Specific,Computer Vision and Pattern Recognition,238,0.55,0.0378,0.1134,0.464,1.07625,2.32829631636,0,238
+2,Saintgits College of Engineering,Specific,Electrical and Electronic Engineering,59,0.59,0.0339,0.0508,0.4645,1.38014115433,2.13541003888,0,59
+2,Government College of Engineering Kannur,Specific,Electrical and Electronic Engineering,62,0.64,0.0161,0.0806,0.4005,1.38014115433,2.13541003888,0,62
+1,IIST Thiruvananthapuram (national or university),Specific,"Atomic and Molecular Physics, and Optics",83,0.52,0.0241,0.1928,0.3805,1.591,2.12375,0,83
+1,NIT Calicut (national or university),Specific,Artificial Intelligence,123,0.43,0.0325,0.1301,0.3775,1.08375,2.06832332332,0,123
+1,College of Engineering Trivandrum (CET),Specific,Electrical and Electronic Engineering,273,1.08,0.1026,0.1026,0.281571428571,1.38014115433,2.13541003888,2,73
+1,Saintgits College of Engineering,Specific,Civil and Structural Engineering,60,0.47,0,0.0333,0.235,2.1925,2.209,0,60
+1,NIT Calicut (national or university),Specific,Computational Theory and Mathematics,54,0.47,0,0.2222,0.235,1.3675,2.27625,0,54
+1,IIST Thiruvananthapuram (national or university),Specific,Computer Vision and Pattern Recognition,100,0.33,0.01,0.08,0.215,1.07625,2.32829631636,0,100
+1,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Specific,Control and Systems Engineering,109,1.61,0.1927,0.2569,0.14602293578,1.316,2.07659255429,1,9
+1,NIT Calicut (national or university),Specific,Computer Vision and Pattern Recognition,131,0.59,0.0611,0.1374,0.142103053435,1.07625,2.32829631636,1,31
+1,"Amal Jyothi College of Engineering, Kanjirappally",Specific,Artificial Intelligence,79,0.09,0,0.0253,0.045,1.08375,2.06832332332,0,79
+1,"Amal Jyothi College of Engineering, Kanjirappally",Specific,Computer Vision and Pattern Recognition,95,0.36,0.0316,0.1789,0,1.07625,2.32829631636,1,0
+1,NIT Calicut (national or university),Specific,"Renewable Energy, Sustainability and the Environment",116,0.82,0.0776,0.1724,0,1.077,1.8465,2,0
+1,NIT Calicut (national or university),Specific,Management Science and Operations Research,142,0.8,0.0704,0.3944,0,1.49,2.433,3,0
+1,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Specific,Biomedical Engineering,80,1.71,0.15,0.1875,0,0.8935,1.6875,1,0
+1,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Specific,Plant Science,85,2.5,0.2471,0.1059,0,2.1575,2.45485778168,2,0
+1,"Amrita Vishwa Vidyapeetham, Amritapuri (national or university)",Specific,Mechanical Engineering,82,1.45,0.1707,0.3659,0,1.52875,2.16125,1,0
+1,IIIT Kottayam (national or university),Specific,Computer Vision and Pattern Recognition,68,0.41,0.0294,0.1618,0,1.07625,2.32829631636,1,0

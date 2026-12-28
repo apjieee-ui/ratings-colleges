@@ -1,0 +1,15 @@
+College ratings: weights and steps,Exam results,Accreditation,Student intake,Teachers,Research quality,Innovation,Placements,Facilities,Alumni,Clubs and awards,Total
+Weight,0.14,0.12,0.1,0.12,0.18,0.1,0.12,0.04,0.04,0.04,1
+Score needed for a rating of 2,33,20,7,25,0.4,5,43,8,12,5,
+Score needed for a rating of 3,44,40,14,47,0.8,10,52,22,18,9,
+Score needed for a rating of 4,60,60,42,63,1.2,20,61,33,29,23,
+Score needed for a rating of 5,77,80,75,71,2.11,41,73,42,40,55,
+Based on,"KTU pass rates of three batches, adjusted for the year","70% valid NBA courses, 30% NAAC grade","KEAM closing ranks, average of recent years","Teachers with a Ph.D., their background, and active authors","Citation impact, share of papers in the world’s top tenth, and share in core journals. Every paper can be checked","Patents, start-ups, incubators, IDEA labs, chip projects and research income",Share placed and median salary,Yearly spending on equipment for each student,Researchers abroad and alumni with public profiles,"Professional body chapters, awards and official listings",
+,,,,,,,,,,,
+"Yellow cells can be changed, and the area ratings and overall ratings update. The range is a fixed value, worked out at the weights shown here.",,,,,,,,,,,
+Each area has a score. It becomes a rating from 1 to 5 by the steps above. Nine areas are scored out of 100. Research quality is an index where the world average is 1.,,,,,,,,,,,
+"The overall rating is the weighted average of the areas that could be rated, less a deduction of up to 0.75 for retracted papers. An area without data is left out and does not count against the college.",,,,,,,,,,,
+Firm: the rated areas carry 60% of the weight or more. Provisional: between 36% and 60%. Below 36% there is no overall rating.,,,,,,,,,,,
+"Range: each weight is moved at random between half and double its value, 5,000 times. The range holds the middle 90% of the results. It does not cover missing or wrong data. If two ranges overlap, a small gap between the ratings may mean little.",,,,,,,,,,,
+"These are ratings, not ranks. No college is placed first or last. They are the same ratings as in ""Engineering Colleges and Universities of Keralam 2026"".",,,,,,,,,,,
+"Retractions: each retracted paper removes 100 papers from the count used for research quality, and the deduction comes on top. A retraction does not prove wrongdoing. ""Retraction rule test"" shows the effect of counting retractions once.",,,,,,,,,,,

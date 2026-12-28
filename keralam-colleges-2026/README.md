@@ -60,7 +60,7 @@ Each area is rated from 1 to 5. The overall rating is their weighted average. No
 - Achievements, student life and facilities are what colleges say about themselves. No third party checked them.
 - The 2024 seat list could not be opened. The NAAC list is dated 14 August 2025, so newer grades may be missing.
 - 32 official websites could not be read this quarter.
-- The scores behind nine of the ten areas come from the [Academic Quality Ranking Framework 2026](../academic-quality-framework-2026/README.md), corrected for the NBA register of 27 December 2026.
+- The scores behind nine of the ten areas come from the [Academic Quality Ranking Framework 2026](../academic-quality-framework-2026/README.md), version 1, corrected for the NBA register of 27 December 2026. Version 2 of that study uses the ratings of this directory for its colleges.
 - NIT Calicut, IIT Palakkad and IIST are scored on a stricter India-wide scale, except for research and accreditation.
 
 ## Sources

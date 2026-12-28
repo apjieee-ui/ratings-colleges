@@ -1,0 +1,190 @@
+How the score works,Weight,Explanation
+"Yellow cells can be changed and every rating updates. The eleven weights should add up to 100%. The India-wide ratings use the same measures and weights. Figures cover 2021 to 2025 as far as sources allow; ""Years covered"" below lists the exceptions.",,
+Teaching quality,0.14,"55% KTU pass rate over 2022, 2024 and 2025, adjusted for the year. 45% valid NBA accreditation."
+Research quality,0.13,"55% citation impact of 2021-25 papers after the retraction cut, against leading universities abroad. 25% society index: papers on UN goals, written with companies or free to read. 20% number of papers."
+Student quality,0.1,"KEAM general-merit closing ranks, average of 2022, 2024, 2025 and 2026, scaled to the same list size. Half from the median of all courses, half from computer science. No closing rank scores zero."
+Faculty quality,0.14,40% share of faculty with a PhD. 40% share of active researchers who have worked or studied at one of 82 top universities. 20% authors with 3 or more papers in 2021-25 per 100 final-year students.
+Publication quality,0.1,"50% share of 2021-25 papers in the world top 10% by citations. 25% share in the top 1%. 25% share in core journals and proceedings, a list kept by Leiden University that leaves out weak and local outlets. All after the retraction cut."
+Innovation,0.1,"Granted patents 20, startups 20, funded incubator 20 (upgraded innovation centre 10), sponsored research and consultancy 10, AICTE IDEA Lab 10, national chip design project 10, startups with outside funding 5, Startup Mission accreditation 5."
+Facilities,0.07,"Spending a year per student on library, laboratories, workshops and other equipment, buildings left out. Average of the three years in the college filing."
+Alumni,0.07,"50% people who were at the college in 2006 or later and are now researchers at one of 62 top universities abroad. 25% alumni in technical, business or academic work with a Wikipedia article. 25% people on the alumni page of the college who work abroad or hold a global role."
+Placements,0.1,"Half share of graduates placed, half median salary. Averages of the last three graduating batches where the college filed them, otherwise the one batch found."
+Professional bodies,0.02,"Number of different professional bodies with a chapter at the college, such as IEEE, ISTE, SAE, ASME or IEI. Eight or more earn 100. From the official IEEE, ISTE and ACM lists, plus the websites of 38 colleges."
+Awards and recognition,0.03,"Half: best official ranking (NIRF 2025 band 101-150: 90; KIRF 2025 ranks 1-5: 80, ranks 6-15: 70; other official national listing 45). Half: awards to the college or its chapters in 2021-26, log scale. Each award earns 1 to 3 points, listed in ""Bodies and awards"". Magazine rankings do not count."
+Total of weights,1,Should be 100%
+,,
+Misconduct penalty,Value,Explanation
+Largest penalty,15,Points taken off the final score. This comes on top of the retraction rule below
+"Points lost per weighted case per 1,000 papers",1.5,"So 10 weighted cases per 1,000 papers cost 15 points"
+Weight of a retraction with no published reason,0.5,Retraction Watch has no entry for it. Most are IEEE conference papers
+Weight of a retraction for another reason,0.25,"For example unreliable results, a data problem, or an investigation with no finding given"
+Papers added to every institution before the rate is taken,500,Keeps one case at a small college from costing the full penalty
+"A retraction counts in full when Retraction Watch lists a reason such as paper mill, compromised peer review, plagiarism, duplication, fabrication, false authorship, image manipulation or machine-generated text. These are the reasons given in public notices. They describe papers, and do not show that the college itself was at fault.",,
+,,
+Retraction rule,Value,Explanation
+Papers removed for each retraction,100,"Your rule. Each retracted paper removes 100 papers from the count, and the citations of those papers with them. Set it to 0 to see the ratings without the rule"
+"The cut removes average papers, so citations, impact, society share and foreign partners all fall by the same share as the paper count. The retracted papers themselves are never counted. An institution with more than 1% of its papers retracted keeps nothing. The same cut is applied to the universities abroad that set the benchmarks.",,
+,,
+Pass rate year,Weight,State average
+2025,0.5,0.608590672258
+2024,0.3,0.531185185185
+2022,0.2,0.516576625598
+,,
+Yardsticks for a full score,Value,Why this level
+Last KEAM rank admitted,65500,"The last closing rank printed in phase 2 is about 65,200"
+Research index for full score,2.21108607396,"Median of 10 leading universities abroad, from ERI benchmarks"
+Society index for full score,1.373,"Same 10 universities, from ERI benchmarks"
+Citation impact for full score,2.09,"Median of the same 10 universities, engineering, after the retraction cut"
+World top 10% share for full score,0.239,"Median of the same 10 universities, engineering"
+World top 1% share for full score,0.036,"Same 10 universities, engineering and computing"
+Core journal share for full score,0.75,My setting. World 46%; the 20 universities abroad run from 39% to 75%
+Professional bodies for full score,8,Number of different bodies with a chapter. My setting; the best college lists 12
+Award points for full score,25,"Log scale. The most found is 25, at Mar Athanasius"
+Spending per student that scores 0,2,Thousand rupees a year. My setting
+Spending per student for full score,200,Thousand rupees a year. My setting. IIT Bombay spends about 288 and NIT Rourkela 56. Log scale
+Facilities score where no spending figure was found,20,"My setting, kept low because colleges with strong figures usually publish them"
+"Alumni count for full score, Kerala colleges",20,My setting. The highest KTU count is 11 (CET); NIT Calicut has 65
+"Wikipedia alumni for full score, Kerala colleges",10,My setting. CET has the most among KTU colleges
+Alumni page points for full score,15,About the count for CET (two departments read)
+Alumni score where not measured,15,The college has no record of its own in OpenAlex
+Median salary that scores 0 (lakh rupees),2,"My setting, close to the lowest figure filed"
+Placement score where nothing is published,20,"My setting, kept low for the same reason"
+Papers for full volume score,10000,My setting; above the output of any IIT
+World share of papers linked to a UN goal,0.434147913874,"All engineering and computing papers 2021-25 in OpenAlex. The link is made by its own software, not by the authors"
+World share of papers with a company co-author,0.0597301696207,Same source
+World share of papers free to read,0.501418866591,Same source
+Top-university background for full score,0.5,About the level of IIT Bombay (49%) and IIT Madras (50%)
+Research-active authors per final-year student,0.2,20 per 100. The strongest KTU colleges reach 19 to 31
+PhD share of faculty,0.5,Half the faculty; the best filing found among KTU colleges is 48%
+PhD share assumed where no filing was found,0.25,The median of the filings found
+Median salary (lakh rupees),8.25,The highest single-year figure found among KTU colleges
+Patents granted in 3 years,20,The highest count found (Saintgits)
+Startups,18,The Rajagiri incubator count
+Sponsored research and consultancy (lakh rupees),500,5 crore rupees over three years
+,,
+Rating bands,Minimum score,Meaning
+A,50,Strong across most measures
+B,40,"Good, with clear gaps"
+C,28,Average
+D,18,Weak on several measures
+E,0,"Very weak, or little evidence available"
+,,
+ERI ratings (Excellence in Research for India),Value,Explanation
+Papers needed for a research rating,50,The Australian ERA scheme needed 50 indexed articles over six years; this uses five years
+Measures needed for an overall rating,5,"Out of the six core measures. Colleges with fewer show n/r, not rated"
+"Every rating compares a college with an international benchmark. 5: at or above a leading university. 4: at or above a strong one. 3: at least 80% of the international average. 2: at least 40% of it. 1: below that. ""ERI benchmarks"" lists each figure and its source, and all of them can be changed.",,
+"ERI, Excellence in Research for India, is the name given to this scheme. It is not an official Indian government rating. The 80% and 40% steps follow Excellence in Research for Australia (ERA), whose class around the world average started at 0.8. That scheme covered research only and used expert committees; this one has none.",,
+"For research, 20 universities in 13 countries were measured in OpenAlex in the same way as the Kerala colleges, on random samples of up to 600 papers a field. Ten are leading and ten are established. The grouping is mine. Their medians set the 5 and the 4.",,
+"The overall rating is the average of six core measures, rounded down, so a college needs a true average of 3 to be called at international standard. The four measures that need a college filing are shown beside it but left out of the average, because only a quarter of the colleges have a filing and it would not be fair to the rest.",,
+"Student intake and faculty background have no fair international benchmark, so they are not in the ERI ratings. They count in the score out of 100. World ranking is no longer rated either. A college whose papers are wiped out by the retraction cut is rated 1 on research, society and international links.",,
+,,
+Course score,Weight,Explanation
+Entry rank,0.5,Closing rank for general merit seats in KEAM 2026 phase 2. A lower rank means stronger demand. A square-root scale keeps the very top ranks apart
+Programme accreditation,0.25,"NBA status of that exact programme. Tier I valid 100, Tier II valid 75, expired in 2025-26 35, not listed 0"
+College score,0.25,The score /100 of the college
+,,
+Read this before using the ratings,,
+"Academic Quality Ranking Framework 2026 (Keralam Focus) is my own model, not an official ranking. You chose the measures; the weights are my judgement. Kerala has no published international audit of every college.",,
+"""College ratings"" covers 130 KTU-affiliated colleges with exam data. National and university institutes run their own exams, so they are on a separate sheet.",,
+"The retraction rule is severe, and more so for small colleges: one retraction removes 100 papers, which is more than most KTU colleges published in five years. Many retractions come from journals or conferences that withdrew papers in bulk, so a retraction is a warning sign and not proof of misconduct. ""Evidence"" shows papers before and after the cut.",,
+"Top-university background is measured on active researchers (15 or more papers) found in OpenAlex, not on the official staff list. It counts any past or present affiliation with one of 82 universities: 20 in India (IITs, IISc, TIFR, leading NITs, BITS, Jadavpur) and 62 abroad. It can include research students and visiting stays, and it misses teachers who do not publish. The list of universities is mine. Below 10 researchers the score is scaled down.",,
+"Papers linked to a UN goal are labelled by software from their title and abstract. This shows the subject of the work, not proof of benefit to society.",,
+"KEAM closing ranks cover government merit seats only. Management and NRI seats, which are a large part of a private college, are not in them. Five colleges have no closing rank and score zero for intake.",,
+"New courses such as AI or cyber security cannot be accredited until a batch has graduated, so the course score puts them lower than older branches.",,
+"Idukki and Wayanad government colleges have no printed general rank for most courses. The Ezhava-quota rank is used instead, which understates them slightly.",,
+"""Branch leaders"" lists the order under the weights set on 24 December 2026. It does not update if you change the weights.",,
+"Patents, startups, faculty and research income come from filings that colleges publish themselves. 33 of the 130 had one I could read. For the others ""Not found"" scores zero for patents and income, so colleges such as GEC Thrissur, Model Engineering College and NSS may be understated on innovation.",,
+"Chips made are listed by institution in ""Chips made"", from the national programme's own fabrication lists. The 10 points here are for a project in that programme. CET, Rajagiri and Model Engineering College have one.",,
+"Startup counts mix two sources: startups recognised by the national startup office in filings, and totals that colleges state on their own websites. College totals are not independently checked.",,
+"A high field rating on 50 to 100 papers can rest on a few heavily cited papers, or on authors citing one another. Only expert review can catch this.",,
+"Many published patents are never granted, so only granted patents are scored.",,
+"Alumni: researchers abroad are the one group that can be counted in the same way for every college. Wikipedia articles and college alumni pages add heads of companies and other visible people, but Wikipedia covers few recent graduates and only three usable KTU alumni pages were read (CET, Mar Baselios and Amal Jyothi; one department page for Saintgits). ""Visible alumni"" shows both. This part favours older colleges and those with a good alumni page.",,
+"Years covered. 2021-25: papers, citations, retractions, society index, faculty publications. 2022, 2024, 2025: KTU results (no 2023 file was found). 2022, 2024, 2025, 2026: KEAM ranks (only part of the 2023 table was found). Last three filed years, mostly 2021-22 to 2024-25: patents, research income, equipment spending, placements. Current list only: NBA accreditation, student chapters, IDEA Labs, faculty numbers. Startup Mission accreditation: 2019-21. Alumni: at the college since 2006 and working abroad now, since five years is too short for a career.",,
+"Professional bodies and awards were checked again on 24 December 2026 on the official IEEE and ISTE lists for Kerala and on 38 college websites. ""Bodies and awards"" lists every chapter and award found, with its source. Chapters are stated by the colleges, and none was checked for current activity.",,
+"""Measures with direct evidence"" counts how many of the eleven rest on a figure found for that college. The others use a low default. Below 8, read the score as a rough guide.",,
+"Rajagiri, Saintgits and Mar Baselios (Thiruvananthapuram) have only 2022 KTU results. Treat their outcomes score as less certain.",,
+"The 2025 results file lists only colleges with more than 100 candidates, so small colleges are scored on 2024 and 2022.",,
+Papers were matched on the affiliation each author wrote. Papers with unusual spellings or no college name are missed. Citation figures come from OpenAlex.,,
+"An expired NBA entry may mean that a renewal is in process. NAAC ""Not found"" means that I did not find a grade. ",,
+Salary and placement figures are filed by the colleges themselves. The placement percentage leaves out students who went on to higher studies.,,
+"CET and GEC Thrissur have no filing of their own that I could read. Their equipment spending and research income come from the filings that NIRF published for 2021 and 2022 (years 2017-18 to 2020-21, counting only 2019-20 and later).",,
+"Startup Mission accreditation dates from 2019-21, the latest published result. The Nehru Group incubator is listed for the group, so no single college gets credit.",,
+"Wikipedia views and NAAC grades are kept in ""Evidence"" for reference. They do not count in the score. Nor do transparency or web presence.",,
+"Not scored, for lack of comparable figures: international students and staff, campus condition as seen on a visit, employer opinion and the quality of each college website. Students per teacher is shown in Evidence but not scored.",,
+Not rated for lack of data: Axis; Baselios Thomas I Catholicose; Believers Church Caarmel; Cochin College of Engineering (Edayur); Cochin Institute of Science and Technology; Holy Kings; Ilahia School of Science and Technology; Mount Zion College of Engineering for Women. Colleges marked as ceased are left out.,,
+,,
+Sources,Checked,Link
+NBA register of accredited programmes (official),22 Dec 2026,https://www.nbaind.org/Accreditationprogram
+"KTU college-wise results 2022, 2024, 2025 (independent compilation)",22 Dec 2026,https://ktustats.amithv.xyz/
+KEAM 2026 phase 2 last ranks (official),22 Dec 2026,https://cee.kerala.gov.in/
+KEAM 2025 phase 2 last ranks (official),22 Dec 2026,https://cee.kerala.gov.in/keam2025/list/lastrank/last_rank_engg_p2_final.pdf
+"KEAM 2024 phase 2 last ranks (official file, copy)",22 Dec 2026,https://assets.collegedunia.com/public/image/KEAM_2024_Engg_Phase_2_cd4dd84b52a6ab2f52a541b65504ed65.pdf
+"KEAM 2022 first phase last ranks (official file, copy)",22 Dec 2026,https://github.com/thisisashwinraj/KEAM-College-Predictor
+Alumni pages: CET electrical and mechanical,22 Dec 2026,https://ee.cet.ac.in/alumni.html
+Alumni page: Mar Baselios,22 Dec 2026,https://mbcet.ac.in/alumni/distinguished-alumni/
+Alumni page: Amal Jyothi,22 Dec 2026,https://ajce.in/alumni/distinguishedalumni.html
+NIT Calicut and IIT Palakkad closing ranks 2026,22 Dec 2026,https://josaa.admissions.nic.in/
+"OpenAlex: papers, citations, retractions, UN goals, company co-authors, researcher affiliations",22 Dec 2026,https://openalex.org/
+ERI benchmark sources are listed in the ERI benchmarks tab,22 Dec 2026,See that tab
+Australian ERA rating scale,22 Dec 2026,https://www.arc.gov.au/sites/default/files/minisite/static/4551/ERA2015/intro-11_rating-scale.html
+Australian ERA citation classes and volume threshold,22 Dec 2026,https://www.arc.gov.au/sites/default/files/2022-07/era_2023_brs_consultation.pdf
+NIRF 2025 bands and participants (official),22 Dec 2026,https://www.nirfindia.org/Rankings/2025/EngineeringRankingALL.html
+NIRF 2025 scores for Kerala,22 Dec 2026,https://aglasem.com/rankings/engineering/kerala
+"NIRF salary and placement filings, as republished by Careers360",22 Dec 2026,https://engineering.careers360.com/colleges/ranking/top-engineering-colleges-in-kerala
+"Kerala Startup Mission: accreditation, incubators, upgraded centres",22 Dec 2026,https://innovate.startupmission.in/accreditation/
+Chips to Startup programme projects (official),22 Dec 2026,https://c2s.gov.in/
+Wikipedia and Wikidata: alumni and page views,22 Dec 2026,https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala
+"Retraction Watch database, through Crossref: reasons for retractions",22 Dec 2026,https://gitlab.com/crossref/retraction-watch-data
+IEEE Communications Society chapter directory,22 Dec 2026,https://www.comsoc.org/engagement-community/chapters/directory?country=IN
+IEEE Kerala Section: student branches and awards (official),22 Dec 2026,https://ieeekerala.org/student-branches/
+IEEE student award results 2021-2025 (official),22 Dec 2026,https://students.ieee.org/student-opportunities/sac-awards-programs/award-results/
+ISTE Kerala Section: chapters and 2025-26 awards (official),22 Dec 2026,https://istekerala.in/
+ACM India chapter list,22 Dec 2026,https://india.acm.org/chapters
+AICTE IDEA Lab list (official),22 Dec 2026,https://idealnet.aicte.gov.in/idealab-list
+KIRF 2025 engineering ranks,22 Dec 2026,https://www.aisee.co.in/blog/top-engineering-colleges-in-kerala
+India Today and The Week 2026 ranks,22 Dec 2026,https://www.shiksha.com/top-engineering-colleges-in-kerala-rankingpage-44-0-107-0-0
+NAAC grades and some rankings,22 Dec 2026,https://collegedunia.com/engineering/kerala/nba-approved-colleges
+Amrita world rankings,22 Dec 2026,https://xuanxiao.org/en/universities/amrita-vishwa-vidyapeetham
+NIT Calicut world rankings,22 Dec 2026,https://xuanxiao.org/en/universities/national-institute-of-technology-calicut
+KTU 2026 results,22 Dec 2026,https://english.dhanamonline.com/business-kerala/ktu-btech-results-muthoot-institute-among-keralas-top-performing-engg-colleges-9003433
+"Adi Shankara Institute of Engineering and Technology, Kalady: NIRF 2025 filing",22 Dec 2026,https://www.adishankara.ac.in/images/files/950/Engineering_NIRF%202025.pdf
+"Adi Shankara Institute of Engineering and Technology, Kalady: NIRF 2025 innovation filing",22 Dec 2026,https://www.adishankara.ac.in/images/files/951/Innovation_NIRF%202025.pdf
+Albertian Institute of Science and Technology (AISAT): NIRF 2026 filing,22 Dec 2026,https://aisat.ac.in/wp-content/uploads/2026/04/NIRF2026-E-AISAT.pdf
+"Christ College of Engineering, Irinjalakuda: NIRF 2025 filing",22 Dec 2026,https://dnbca6q7do6n.cloudfront.net/media/NIRF_PDF/CHRIST_COLLEGE_OF_ENGINEERING20250214-_1.pdf
+College of Engineering Kidangoor (CAPE): NIRF 2025 filing,22 Dec 2026,https://ce-kgr.org/uploads/NIRF2025_FinalData.pdf
+College of Engineering Perumon (CAPE): NIRF 2026 filing,22 Dec 2026,https://perumonec.ac.in/assets/pdf/nirf2025.pdf
+College of Engineering Vadakara (CAPE): NIRF 2026 filing,22 Dec 2026,https://www.cev.ac.in/en/wp-content/uploads/2026/02/nirf-2026-1.pdf
+Federal Institute of Science and Technology (FISAT): NIRF 2025 filing,22 Dec 2026,https://fisat.ac.in/wp-content/uploads/2025/02/Engineering-NIRF-2025.pdf
+Federal Institute of Science and Technology (FISAT): NIRF 2025 innovation filing,22 Dec 2026,https://fisat.ac.in/wp-content/uploads/2025/02/Innovation-NIRF-2025.pdf
+Government Engineering College Barton Hill: NIRF 2025 filing,22 Dec 2026,https://www.gecbh.ac.in/uploads/NIRF _GECBH_2023-24.pdf
+Government Engineering College Kozhikode: NIRF 2025 filing,22 Dec 2026,https://geckkd.ac.in/upload/nirf/NIRF_2025_Engineering.pdf
+Government Engineering College Palakkad (Sreekrishnapuram): NIRF 2026 filing,22 Dec 2026,https://gecskp.ac.in/pdf/nirf/nirf_2026.pdf
+Ilahia College of Engineering and Technology: NIRF 2026 filing,22 Dec 2026,https://icet.ac.in/wp-content/uploads/2026/04/NIRF-2026-Submitted-Documents-pdf.pdf
+Jawaharlal College of Engineering and Technology: NIRF 2026 filing,22 Dec 2026,https://jawaharlalcolleges.com/downloads/nirf/2026/NIRF-2026-Overall.pdf
+Jawaharlal College of Engineering and Technology: NIRF 2024 innovation filing,22 Dec 2026,https://jawaharlalcolleges.com/downloads/nirf/2024/NIRF-INNOVATION-2024.pdf
+John Cox Memorial CSI Institute of Technology: NIRF 2026 filing,22 Dec 2026,https://www.csiit.ac.in/wp-content/uploads/2026/05/NIRF-DCS-ENGINEERING-2026.pdf
+KMEA Engineering College: NIRF 2026 filing,22 Dec 2026,https://www.kmeacollege.ac.in/kmea/NIRF/NIRF%202026.pdf
+"LBS College of Engineering, Kasaragod: NIRF 2026 filing",22 Dec 2026,http://lbscek.ac.in/wp-content/uploads/2026/04/NIRF_LBSCEK.pdf
+"MES College of Engineering, Kuttippuram: NIRF 2026 filing",22 Dec 2026,https://mesce.ac.in/files/NIRF26/MESCEK-NIRF-2026-Engineering-Report.pdf
+"MES College of Engineering, Kuttippuram: NIRF 2026 innovation filing",22 Dec 2026,https://mesce.ac.in/files/NIRF26/MESCEK-NIRF-2026-Innovation-Report.pdf
+Mangalam College of Engineering: NIRF 2026 filing,22 Dec 2026,https://www.mangalam.ac.in/assets/nirf/2026/Engineering.pdf
+Mangalam College of Engineering: NIRF 2026 innovation filing,22 Dec 2026,https://www.mangalam.ac.in/assets/nirf/2026/Innovation.pdf
+Mar Athanasius College of Engineering (MACE): NIRF 2026 filing,22 Dec 2026,https://mace.ac.in/wp-content/uploads/2026/04/NIRF-2026.pdf
+Mar Baselios College of Engineering and Technology (MBCET): NIRF 2026 filing,22 Dec 2026,https://mbcet.ac.in/wp-content/uploads/2026/04/DCS-Report-Engineering-.pdf
+Mar Baselios College of Engineering and Technology (MBCET): NIRF 2026 innovation filing,22 Dec 2026,https://mbcet.ac.in/wp-content/uploads/2026/04/DCS-Report-Innovation.pdf
+Mar Baselios Institute of Technology and Science (MBITS): NIRF 2026 filing,22 Dec 2026,https://mbits.ac.in/wp-content/uploads/2026/04/NIRF-2026.pdf
+Marian Engineering College: NIRF 2026 filing,22 Dec 2026,https://www.marian.ac.in/public/images/uploads/NIRF-2026.pdf
+Muthoot Institute of Technology and Science (MITS): NIRF 2026 filing,22 Dec 2026,https://mgmits.ac.in/storage/22812/MUTHOOT-INSTITUTE-OF-TECHNOLOGY-AND-SCIENCE20260406-.pdf
+Rajagiri School of Engineering and Technology (RSET): NIRF 2026 filing,22 Dec 2026,https://www.rajagiritech.ac.in/Home/NIRF/2026NIRF -  Engineering.pdf
+Rajagiri School of Engineering and Technology (RSET): NIRF 2026 innovation filing,22 Dec 2026,https://www.rajagiritech.ac.in/Home/NIRF/2026NIRF - NNOVATION.pdf
+"Rajiv Gandhi Institute of Technology (RIT), Kottayam: NIRF 2026 filing",22 Dec 2026,https://www.rit.ac.in/uploads/NIRF_2026_Engineering_report (2).pdf
+SCMS School of Engineering and Technology: NIRF 2026 filing,22 Dec 2026,https://scmsgroup.org/sset/wp-content/uploads/2026/02/NIRF-2026.pdf
+Saintgits College of Engineering: NIRF 2026 filing,22 Dec 2026,https://drive.google.com/uc?export=download&id=1-QpaEW6hwlMonaJgwCyhL0kvQDn3e_kI
+Saintgits College of Engineering: NIRF 2026 innovation filing,22 Dec 2026,https://drive.google.com/uc?export=download&id=1ATmFlckx5Zovu79Q8-z3I3x3f4-s-mdc
+"Sree Buddha College of Engineering, Pattoor: NIRF 2026 filing",22 Dec 2026,https://sbce.ac.in/assets/documents/accreditation/NIRF/NIRF-DCS-REPORT-SBCE.pdf
+Sree Chitra Thirunal College of Engineering (SCTCE): NIRF 2026 filing,22 Dec 2026,https://sctce.ac.in/uploads/nirf2026.pdf
+Sreepathy Institute of Management and Technology: NIRF 2025 filing,22 Dec 2026,https://simat.ac.in/wp-content/uploads/2025/01/NIRF%20-%202025.pdf
+"St. Joseph's College of Engineering and Technology, Palai: NIRF 2026 filing",22 Dec 2026,https://sjcetpalai.ac.in/wp-content/uploads/2026/02/NIRF-2026-ENGG-DATA.pdf
+TKM College of Engineering: NIRF 2026 filing,22 Dec 2026,https://tkmce-assets.s3.ap-south-1.amazonaws.com/static/nirf/downloads/nirf-2026-engineering.pdf
+TKM Institute of Technology: NIRF 2026 filing,22 Dec 2026,https://tkmit.ac.in/wp-content/uploads/2026/04/T.-K.-M.-Institute-of-Technology20260216-1-1.pdf
+"Vidya Academy of Science and Technology, Thalakkottukara: NIRF 2026 filing",22 Dec 2026,https://vidyaacademy.ac.in/admin/upload/pdf/2116477508NIRF2026submitteddata.pdf

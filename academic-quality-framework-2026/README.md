@@ -5,63 +5,89 @@
 
 This study rates engineering colleges, research institutions, subjects, innovation and postgraduate programmes. It is an independent data-driven ranking. It is not an official one, and its weights are a judgement.
 
-[Read the illustrated report (63 pages)](../reports/academic-quality-ranking-framework-2026.pdf) or open the [Excel workbook](Academic%20Quality%20Ranking%20Framework%202026%20%28Keralam%20Focus%29.xlsx), where changing a weight updates the scores that depend on it.
+[Read the illustrated report (64 pages)](../reports/academic-quality-ranking-framework-2026.pdf) or open the [Excel workbook](Academic%20Quality%20Ranking%20Framework%202026%20%28Keralam%20Focus%29.xlsx).
 
-## How a college score is built
+## Version 2, 28 December 2026
 
-1. **Collect evidence.** Papers, exam results, entrance ranks, accreditation, placements, patents and awards are gathered for each college, mostly for 2021 to 2025.
+- **Ratings, not ranks.** The 130 Keralam colleges have ratings from 1 to 5 in ten areas and one overall rating with a range. They are listed from A to Z. These are the same ratings as in the [Keralam directory](../keralam-colleges-2026/README.md).
+- **Missing data no longer counts against a college.** An area without data is not rated.
+- **NBA counts corrected.** The full register was read again. Counts changed for 18 of the 130 colleges, 52 courses and 47 of the 490 institutions in the India list.
+- **Counts beside rates.** [42-counts-behind-the-rates.csv](csv/42-counts-behind-the-rates.csv) gives the numbers behind each rate.
+- **Still ranked:** the India list, courses, subjects, research, innovation and master's programmes.
+- [Version 1](version-1/README.md) is kept for reference.
+
+## How a college rating is built
+
+1. **Collect evidence.** Papers, exam results, entrance ranks, accreditation, placements, patents and awards, mostly for 2021 to 2025. A figure that cannot be found is left blank.
 2. **Apply the retraction rule.** Each retracted paper removes 100 papers from the count, and their citations with them.
-3. **Mark each measure from 0 to 100** against a full-marks level. For research, that level comes from leading universities abroad.
-4. **Weight the eleven marks and add them.**
-5. **Take off a misconduct penalty** of up to 15 points, based on the rate of retractions and the reasons published for them.
+3. **Score each area** against a fixed yardstick.
+4. **Rate each area from 1 to 5** with the fixed steps below. An area without data is not rated.
+5. **Combine.** The overall rating is the weighted average of the rated areas, less up to 0.75 for retracted papers.
 
-| Measure | Weight | How a Keralam college is scored |
-| --- | --- | --- |
-| Teaching quality | 14% | 55% KTU pass rate over 2022, 2024 and 2025, adjusted for the year. 45% valid NBA accreditation. |
-| Research quality | 13% | 55% citation impact of 2021-25 papers after the retraction cut, against leading universities abroad. 25% society index: papers on UN goals, written with companies or free to read. 20% number of papers. |
-| Student quality | 10% | KEAM general-merit closing ranks, average of 2022, 2024, 2025 and 2026, scaled to the same list size. Half from the median of all courses, half from computer science. No closing rank scores zero. |
-| Faculty quality | 14% | 40% share of faculty with a PhD. 40% share of active researchers who have worked or studied at one of 82 top universities. 20% authors with 3 or more papers in 2021-25 per 100 final-year students. |
-| Publication quality | 10% | 50% share of 2021-25 papers in the world top 10% by citations. 25% share in the top 1%. 25% share in core journals and proceedings, a list kept by Leiden University that leaves out weak and local outlets. All after the retraction cut. |
-| Innovation | 10% | Granted patents 20, startups 20, funded incubator 20 (upgraded innovation centre 10), sponsored research and consultancy 10, AICTE IDEA Lab 10, national chip design project 10, startups with outside funding 5, Startup Mission accreditation 5. |
-| Facilities | 7% | Spending a year per student on library, laboratories, workshops and other equipment, buildings left out. Average of the three years in the college filing. |
-| Alumni | 7% | 50% people who were at the college in 2006 or later and are now researchers at one of 62 top universities abroad. 25% alumni in technical, business or academic work with a Wikipedia article. 25% people on the alumni page of the college who work abroad or hold a global role. |
-| Placements | 10% | Half share of graduates placed, half median salary. Averages of the last three graduating batches where the college filed them, otherwise the one batch found. |
-| Professional bodies | 2% | Number of different professional bodies with a chapter at the college, such as IEEE, ISTE, SAE, ASME or IEI. Eight or more earn 100. From the official IEEE, ISTE and ACM lists, plus the websites of 38 colleges. |
-| Awards and recognition | 3% | Half: best official ranking (NIRF 2025 band 101-150: 90; KIRF 2025 ranks 1-5: 80, ranks 6-15: 70; other official national listing 45). Half: awards to the college or its chapters in 2021-26, log scale. Each award earns 1 to 3 points, listed in "Bodies and awards". Magazine rankings do not count. |
+| Area | Weight | Based on | Score needed for 2, 3, 4 and 5 |
+| --- | --- | --- | --- |
+| Exam results | 14% | KTU pass rates of three batches, adjusted for the year | 33, 44, 60, 77 |
+| Accreditation | 12% | 70% valid NBA courses, 30% NAAC grade | 20, 40, 60, 80 |
+| Student intake | 10% | KEAM closing ranks, average of recent years | 7, 14, 42, 75 |
+| Teachers | 12% | Teachers with a Ph.D., their background, and active authors | 25, 47, 63, 71 |
+| Research quality | 18% | Citation impact, share of papers in the world’s top tenth, and share in core journals. [Every paper can be checked](../keralam-colleges-2026/research-quality/README.md) | 0.4, 0.8, 1.2, 2.11 |
+| Innovation | 10% | Patents, start-ups, incubators, IDEA labs, chip projects and research income | 5, 10, 20, 41 |
+| Placements | 12% | Share placed and median salary | 43, 52, 61, 73 |
+| Facilities | 4% | Yearly spending on equipment for each student | 8, 22, 33, 42 |
+| Alumni | 4% | Researchers abroad and alumni with public profiles | 12, 18, 29, 40 |
+| Clubs and awards | 4% | Professional body chapters, awards and official listings | 5, 9, 23, 55 |
 
-**[See the standing of every Keralam college](KERALAM-COLLEGES.md)**, by rank and by district.
+- Nine areas have a score out of 100. Research quality is an index where the world average is 1.
+- A rating is **firm** when the rated areas carry 60% of the weight or more (55 of the 130 colleges), and **provisional** between 36% and 60% (69). Six have no overall rating.
+- The **range** shows how much the rating depends on the weights. Each weight is moved at random between half and double its value, 5,000 times, and the range holds the middle 90% of the results. It does not cover missing or wrong data. If two ranges overlap, a small gap between the ratings may mean little.
+- Inside an area, a missing part can still get a low default. The [method table](csv/20-method.csv) lists these.
 
-The India list uses the same eleven weights, with some different evidence. Its [method table](csv/05-india-rating-method.csv) explains how entrance ranks from different states are compared.
+**[See the standing of every Keralam college](KERALAM-COLLEGES.md)**, from A to Z.
 
-**Bands**
-
-| List | A | B | C | D | E |
-| --- | --- | --- | --- | --- | --- |
-| Keralam colleges | 50 or more | 40 to 50 | 28 to 40 | 18 to 28 | Below 18 |
-| India | 55 or more | 42 to 55 | 30 to 42 | 20 to 30 | Below 20 |
-
-A low band can also mean that little evidence was found.
+The **India list** still ranks 490 institutions on a score out of 100, from eleven measures. Its [method table](csv/05-india-rating-method.csv) gives the weights and explains how entrance ranks from different states are compared. Bands: A from 55, B from 42, C from 30, D from 20, E below 20. A missing figure still gets a low default there.
 
 ## Worked example: College of Engineering Trivandrum (CET)
 
-| Measure | Mark out of 100 | Weight | Points |
-| --- | --- | --- | --- |
-| Teaching quality | 84.9 | 14% | 11.88 |
-| Research quality | 45.7 | 13% | 5.94 |
-| Student quality | 94.3 | 10% | 9.43 |
-| Faculty quality | 72.3 | 14% | 10.13 |
-| Publication quality | 35.1 | 10% | 3.51 |
-| Innovation | 59.1 | 10% | 5.91 |
-| Facilities | 38.9 | 7% | 2.72 |
-| Alumni | 90.8 | 7% | 6.36 |
-| Placements | 84.6 | 10% | 8.46 |
-| Professional bodies | 62.5 | 2% | 1.25 |
-| Awards and recognition | 85.5 | 3% | 2.56 |
-| Total before penalty | | 100% | 68.17 |
-| Misconduct penalty | | | −1.11 |
-| **Final score** | | | **67.1** |
+| Area | Score | Rating | Weight | Points |
+| --- | --- | --- | --- | --- |
+| Exam results | 88.9 | 5 | 14% | 0.70 |
+| Accreditation | 56 | 3 | 12% | 0.36 |
+| Student intake | 94.3 | 5 | 10% | 0.50 |
+| Teachers | 72.3 | 5 | 12% | 0.60 |
+| Research quality | 0.8 | 3 | 18% | 0.54 |
+| Innovation | 59.1 | 5 | 10% | 0.50 |
+| Placements | 84.6 | 5 | 12% | 0.60 |
+| Facilities | 38.9 | 4 | 4% | 0.16 |
+| Alumni | 90.8 | 5 | 4% | 0.20 |
+| Clubs and awards | 76.3 | 5 | 4% | 0.20 |
+| Weighted average | | | 100% | 4.36 |
+| Deduction for 3 retracted papers | | | | −0.06 |
+| **Overall rating** | | | | **4.3**, range 4.1 to 4.5 |
 
-The marks behind each line are explained on page 24 of the report, and the raw figures are in the [Evidence table](csv/19-evidence.csv).
+The evidence behind each line is on page 26 of the report, and the raw figures are in the [Evidence table](csv/19-evidence.csv).
+
+## Merging two colleges
+
+Scores and ratings cannot be added or averaged. Add the counts, then work out each rate, area rating and the overall rating again. Example with two separate colleges:
+
+| | TKM College of Engineering | TKM Institute of Technology | Merged |
+| --- | --- | --- | --- |
+| Overall rating | 4.3 | 1.9 | Not 3.1, and not 6.2 |
+| Students passed | 1,852 of 2,419 = 77% | 366 of 682 = 54% | 2,218 of 3,101 = 72% |
+| Teachers with a Ph.D. | 111 of 257 = 43% | 19 of 72 = 26% | 130 of 329 = 40% |
+| Papers 2021-25 | 845 | 83 | 928 |
+| Retracted papers | 1 | 9 | 10 |
+| Papers kept under the rule | 745 | 0 | 0, because 10 × 100 is more than 928 |
+
+The "Merge two colleges" tab in the workbook does this for any two.
+
+## What a weighted total hides
+
+Every index that adds weighted marks has these limits. NIRF and other national rankings share them.
+
+- **Strength can hide weakness.** Read the ten areas before the overall rating.
+- **The weights are a judgement.** The range shows by how much other weights would change the result.
+- **Size disappears.** A rate of 80% can stand for 40 students or 800, so the counts are published too.
 
 ## The other ratings and rankings
 
@@ -74,12 +100,13 @@ The marks behind each line are explained on page 24 of the report, and the raw f
 | [Keralam innovation ranking](csv/30-kerala-innovation-ranking.csv) | Products and technology transfer 35%, patents 25%, start-ups 20%, national ratings 20% |
 | [India innovation ranking](csv/31-india-innovation-ranking.csv) | National patent score 45%, national rankings 20%, income per teacher 20%, innovation council stars 15% |
 | [MTech and MSc ranking](csv/35-mtech-and-msc-ranking.csv) | Placement or further study 25%, salary 20%, completion 10%, research quality 30%, PhD students 5%, faculty background 10% |
-| [Top courses](csv/11-top-courses.csv) | Entry rank 50%, accreditation 25%, college score 25% |
+| [Top courses](csv/11-top-courses.csv) | Entry rank 50%, accreditation 25%, overall rating of the college 25% |
 
 ## Limits
 
-- **NBA courses were counted too low for 17 colleges** (note added 27 December 2026). Newer entries in the register were missed. The scores and ranks here have not been recalculated, so these colleges are probably placed too low: Amal Jyothi College of Engineering (9, not 4); Government Engineering College Barton Hill (5, not 4); FISAT (6, not 1); SCMS School of Engineering and Technology (6, not 2); Christ College of Engineering (5, not 0); Albertian Institute (AISAT) (4, not 3); Marian Engineering College (5, not 4); Muthoot Institute (MITS) (6, not 5); LBS Institute of Technology for Women (4, not 0); Vidya Academy, Thalakkottukara (2, not 0); Rajadhani Institute of Engineering and Technology (3, not 0); Toc H Institute (2, not 0); Vimal Jyothi Engineering College (6, not 1); Jyothi Engineering College (7, not 5); IES College of Engineering (3, not 0); Sahrdaya College (6, not 5); Mangalam College of Engineering (5, not 1). The [Keralam directory](../keralam-colleges-2026/README.md) uses the corrected counts.
-- **Missing figures count against a college.** The ratings table shows how many of the eleven measures rest on direct evidence. Below 8, treat the score as a rough guide.
+- **Many figures are missing.** An area without data is not rated, and 69 colleges have only a provisional rating. The India list still gives a low default, so a low score there can mean that little was published.
+- **The India list may leave some out.** At least ten institutions outside Keralam that now hold a valid Tier I accreditation are not among the 490.
+- **Retractions count twice for a college,** in research quality and as a deduction. [43-retraction-rule-test.csv](csv/43-retraction-rule-test.csv) shows what counting them once, by share of papers, would do.
 - **The retraction rule is severe for small colleges.** One retraction can remove more papers than a college published. Retractions do not prove wrongdoing.
 - **Mahatma Gandhi University is placed too high in the India innovation ranking.** The table uses income the university declared, and its annual accounts show far less.
 - **The University of Rajasthan and the Central University of Rajasthan may be ranked wrongly** in the National research ranking, because OpenAlex mixes their papers.
@@ -92,7 +119,7 @@ In the tables, "My setting" marks a value the authors chose. "Your rule" marks t
 | File | What it holds | Rows |
 | --- | --- | --- |
 | [00-disclaimer.csv](csv/00-disclaimer.csv) | What this analysis must not be used for | 6 |
-| [01-college-ratings.csv](csv/01-college-ratings.csv) | 130 engineering colleges in Keralam, with the score, band and eleven measures | 130 |
+| [01-college-ratings.csv](csv/01-college-ratings.csv) | 130 engineering colleges in Keralam: ten area ratings, overall rating and range | 130 |
 | [02-eri-ratings.csv](csv/02-eri-ratings.csv) | The same colleges rated 1 to 5 against international benchmarks | 130 |
 | [03-india-engineering-ratings.csv](csv/03-india-engineering-ratings.csv) | 490 engineering institutions across India | 490 |
 | [04-india-by-state.csv](csv/04-india-by-state.csv) | Summary of the India ratings for each state | 32 |
@@ -129,4 +156,9 @@ In the tables, "My setting" marks a value the authors chose. "Your rule" marks t
 | [35-mtech-and-msc-ranking.csv](csv/35-mtech-and-msc-ranking.csv) | Postgraduate programmes, ranked | 121 |
 | [36-mtech-and-msc-programmes.csv](csv/36-mtech-and-msc-programmes.csv) | Programmes and seats | 120 |
 | [37-research-ranking-method.csv](csv/37-research-ranking-method.csv) | Weights and settings for the research, innovation and postgraduate rankings | 81 |
-| [38-keralam-college-standings.csv](csv/38-keralam-college-standings.csv) | Every Keralam college: rank, district, score, band and rank in India, plus those not rated | 150 |
+| [38-keralam-college-standings.csv](csv/38-keralam-college-standings.csv) | Every Keralam college: overall rating, range, district and rank in India, plus those not covered | 150 |
+| [39-what-changed-in-version-2.csv](csv/39-what-changed-in-version-2.csv) | What changed since version 1 | 10 |
+| [40-college-area-scores.csv](csv/40-college-area-scores.csv) | Score and key figure for each area and college | 130 |
+| [41-college-rating-method.csv](csv/41-college-rating-method.csv) | Weights, steps and rules of the college ratings | 14 |
+| [42-counts-behind-the-rates.csv](csv/42-counts-behind-the-rates.csv) | Counts behind each rate, for checking or merging | 130 |
+| [43-retraction-rule-test.csv](csv/43-retraction-rule-test.csv) | Overall ratings if each retraction counted once | 37 |

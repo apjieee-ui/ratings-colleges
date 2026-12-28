@@ -1,0 +1,82 @@
+Weights in the two research rankings,Weight,How it is scored (0 to 100)
+Research quality,0.6,"45% citation impact against the median of 82 leading universities abroad, 25% share of papers in the world top 10% by citations, 15% share in the top 1%, 15% share in core journals and proceedings. All after the retraction cut."
+Impact,0.4,"35% papers on a UN goal, 25% papers written with a company, 25% papers with a foreign partner, 15% number of papers with 100 or more citations (log scale)."
+"Total, research",1,Should be 100%
+,,
+"Weights in ""Kerala innovation ranking""",Weight,How it is scored (0 to 100)
+Products and technology transfer,0.35,"Technologies transferred, licensed or in use, and chips made or sent for fabrication, in the steps below. A chip counts as one."
+Patents,0.25,"Indian patents granted from 1 January 2021 to 31 December 2025 that name the institution as an owner in the patent office database, log scale. Joint patents count in full for each owner."
+Start-ups,0.2,"Start-ups founded, hosted or supported, log scale."
+National innovation ratings,0.2,"Two thirds from Institution's Innovation Council (IIC) stars over three years, one third from the national innovation rankings of 2021 to 2025. Laboratories cannot take part, so for them this part is left out and the other three are scaled up."
+"Total, Kerala innovation",1,Should be 100%
+,,
+"Weights in ""India innovation ranking""",Weight,How it is scored (0 to 100)
+National patent score,0.45,"Patents published and granted over three years, from the NIRF 2025 scorecards, out of 15."
+National innovation rankings,0.2,"ARIIA 2021 and NIRF Innovation 2023, 2024 and 2025. Top 10 earns 100, ranks 11 to 50 earn 70, ranks 51 to 100 earn 40; average of the best three."
+Income per teacher,0.2,"Research and consultancy income a year per teacher, log scale."
+IIC stars,0.15,"Average over 2022-23, 2023-24 and 2024-25."
+"Total, India innovation",1,Should be 100%
+,,
+"Weights in ""MTech and MSc ranking""",Weight,How it is scored (0 to 100)
+Placed or in higher study,0.25,Share of graduates of two-year postgraduate programmes who were placed or went on to study. Full marks at 100%.
+Median salary,0.2,Log scale from 2 to 20 lakh rupees a year.
+Completion,0.1,Graduates as a share of those admitted.
+"Research quality, MTech and MSc",0.3,"Same measure as above. Engineering and computing papers for engineering institutions, all science and engineering papers for universities."
+PhD students per teacher,0.05,Full marks at 3 students per teacher; part-time students count half.
+Faculty background,0.1,Share of active researchers who worked or studied at one of 82 top universities.
+"Total, MTech and MSc",1,Should be 100%
+,,
+Setting,Value,Note
+Papers removed for each retraction,100,Your rule. A retraction also removes the credit those papers earned.
+Average papers blended in,200,"Each research score is mixed with this many papers of average standing, so an institution with 231 papers cannot lead on a few lucky ones. 200 is also the smallest number of papers needed to be ranked."
+Average score of the India list,38.4783896116,Used in the blend
+Citation impact for full score,2.09,"Median of the leading universities abroad in ""International panel"" (world average = 1)"
+Top 10% share for full score,0.239,Same basis
+Top 1% share for full score,0.036,Same basis
+Core journal share for full score,0.75,Same basis
+Papers needed for full weight,50,Below this the quality score is scaled down (used for colleges in the MTech list)
+UN goal share for full score,0.6,My setting
+Company share for full score,0.06,My setting; the leading Indian institutes reach 3% to 7%
+Foreign partner share for full score,0.5,My setting
+Papers with 100+ citations for full score,500,My setting
+Income per teacher for full score (lakh rupees a year),100,My setting
+Top-university share for full score,0.5,Used in the MTech and MSc ranking
+Patents for full score,100,My setting
+Start-ups for full score,150,My setting
+Products or licences: 1 to 2,25,Score for this many
+Products or licences: 3 to 9,50,Score for this many
+Products or licences: 10 to 29,75,Score for this many
+Products or licences: 30 or more,100,Score for this many
+IIC: score for 1 star,10,"1 star is the entry level: 6,135 of 8,011 rated institutions have it. 2, 3, 3.5 and 4 stars score 33, 67, 83 and 100. No rating scores 0."
+"Penalty per weighted case per 1,000 papers",1.5,"Used in the research rankings. A case counts 1 for misconduct-type reasons, 0.5 when no reason is published, 0.25 for other reasons; 500 papers are added to the base so small institutions are not hit by one case"
+Largest penalty,15,Points
+,,
+"Weights in ""National research ranking""",Weight,How it is scored (0 to 100)
+National: research quality and impact,0.65,"60% research quality and 40% impact, scored as in the first block and blended with the average of the national list."
+National: strong output,0.35,"Number of papers in the world top 10% by citations, after the retraction cut, on a log scale. This is what separates it from ""India research ranking"", which looks only at the average paper."
+"Total, national",1,Should be 100%
+Strong papers for a score of 0,10,My setting
+Strong papers for full score,1500,"My setting; IIT Madras has 1,499 before the retraction cut"
+Average score of the national list,30.1385487368,Used in the blend
+,,
+Read this before using the rankings,,
+"""National research ranking"" covers every Indian institution I could find with 200 or more papers in engineering, computing and the sciences in 2021-25, if at least half of its papers are in those fields. Hospitals, companies, government departments, parent bodies such as CSIR, ICAR and AcSIR, and universities whose papers come from affiliated colleges are left out. Names, states and types come from OpenAlex and my own sorting, so a few may be wrong. Below about 500 papers, read a rank as a rough guide.",,
+"""India research ranking"" is the older, narrower list: 184 leading institutions, ranked on the average paper alone. The Kerala ranks quoted against 184 come from it.",,
+"These rankings are part of Academic Quality Ranking Framework 2026 (Keralam Focus). They are my own models, not official rankings. The weights are my judgement. Research and innovation are ranked separately because you asked for that, and nothing from one enters the other. Change any yellow cell and the rankings recalculate.",,
+"The research rankings measure the average paper, not the volume of work. A small institute with strong papers can stand above a large one. IISc and the older IITs publish far more papers than those just above them.",,
+"Research list: engineering, computing, energy, materials and chemical engineering, and the natural, agricultural, environmental and life sciences. Clinical medicine, social sciences and arts are left out. Papers are from 2021 to 2025. National laboratories are included. The India list holds the 184 institutions I measured, chosen from the NIRF 2025 top 100 lists, Kerala institutions and leading national laboratories. It is not every institution in the country.",,
+"Papers with more than 50 authors are left out. Without that step, a university with a share in one particle physics experiment ranks above most IITs.",,
+"Citation impact is an average over a random sample of up to 600 papers, each capped at 20 times the world average.",,
+"""None found"" means no figure on the pages I could check. It scores 0, so institutions that publish little about patents and licences are understated. NCESS scores 0 for that reason.",,
+"Patents were counted on 24 December 2026 in the public search of the Indian Patent Office (InPASS), by owner. Two search routes, by owner name and by Kerala address, were compared. ICAR and CSIR file for their laboratories, so those patents were assigned by the laboratory named in the inventor address, and two CSIR-NIIST patents come from its own list. Patents held only by staff or start-ups, foreign patents, and patents recorded under an unusual spelling of the name are not counted. The numbers are in ""Patents by institution"".",,
+"Chips are counted from the fabrication lists of the national Chips to Startup programme and from laboratory pages. Designs waiting for the January 2027 run are not counted. A chip sent for fabrication is a prototype: most lists do not say whether it worked. Agricultural and life-science laboratories do not make chips, but their varieties and products are counted in the same way. See ""Chips made"".",,
+"Product and start-up counts are not like for like. Some cover all years, others one; some count technologies, others licences, varieties or supported start-ups. The note beside each institution says which. The step scale for products is wide so that it separates a handful from dozens, not 27 from 33.",,
+"Most start-up, licence and transfer counts are the institutions' own statements or news reports of them.",,
+"Products and licences are not published for the whole country, so the India innovation ranking leaves them out. National laboratories are missing from it because they have no national patent score. Scores in the two innovation lists are not comparable.",,
+"IIC ratings come from the Ministry of Education's Innovation Cell. They reward activities such as events, hackathons and start-up support as well as results, and institutions report their own activities. A low rating can mean little reporting. Eight institutions in the India list have no IIC rating under a name I could match. CUSAT is rated under its university entry; its departments hold separate entries, and one entry called only ""School of Engineering"" in Ernakulam (3.5, 1 and 2 stars) could not be tied to CUSAT with certainty.",,
+"Patent score: for Kerala Agricultural University and KUFOS it comes from the NIRF agriculture scorecard; for University of Calicut it is converted from the state university scorecard. For SCTIMST I set 10 of 15, because its own list shows about 86 grants in three years and the medical scorecard uses another scale. Where nothing is published I used 0.75 of 15.",,
+Income and teacher numbers come from the institutions' own NIRF 2025 filings and are not audited. IISER Thiruvananthapuram uses its 2026 filing and College of Engineering Trivandrum its 2022 filing. Central University of Kerala figures come from its annual report.,,
+"VSSC and NPOL are not ranked: their main output is rockets and naval systems, which paper counts do not show. KTU is not ranked, because its papers belong to its colleges. Amrita Vishwa Vidyapeetham is counted in Tamil Nadu, where it is registered.",,
+"MTech and MSc outcomes pool every batch in the filing, up to three. University rows include all two-year postgraduate subjects, not only science and engineering. College rows can include MBA or MCA students, because the filing has one total. Salaries are the median the institution reported, averaged over batches by number of graduates.",,
+Retraction reasons come from the Retraction Watch database. They describe papers and do not show that the institution was at fault.,,
+"Sources, read up to 24 December 2026: OpenAlex; Retraction Watch through Crossref; NIRF 2025 rankings, scorecards and filings (nirfindia.org); NIRF Innovation 2023-2025; IIC ratings (iic.mic.gov.in); Indian Patent Office public search (iprsearch.ipindia.gov.in); Chips to Startup fabrication lists (c2s.gov.in); laboratory pages of Digital University Kerala and IIST; patent or technology lists of SCTIMST, CSIR-NIIST, NIT Calicut, IIST, RGCB, University of Kerala, Kerala Agricultural University, CMFRI and KUFOS; an Indian Horticulture article on CPCRI; CTCRI, CIFT and CSIR-NIIST reports; news from the Press Trust of India, The Hindu, Onmanorama, Press Information Bureau and others; DTE Kerala MTech annexure 2026.",,

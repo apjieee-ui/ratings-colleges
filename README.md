@@ -8,7 +8,7 @@ This repository holds two independent data-driven rankings of higher education i
 | Study | Report | Data and explanation |
 | --- | --- | --- |
 | **Engineering Colleges and Universities of Keralam 2026**: one page for each of 164 institutions, with ratings in ten areas and an overall rating with its range | [PDF, 196 pages](reports/keralam-colleges-2026.pdf) | [keralam-colleges-2026](keralam-colleges-2026/README.md) |
-| **Academic Quality Ranking Framework 2026 (Keralam Focus)**: engineering colleges, research, subjects, innovation and postgraduate programmes | [PDF, 63 pages](reports/academic-quality-ranking-framework-2026.pdf) | [academic-quality-framework-2026](academic-quality-framework-2026/README.md) |
+| **Academic Quality Ranking Framework 2026 (Keralam Focus)**: ratings of engineering colleges, and rankings of research, subjects, innovation and postgraduate programmes. Version 2 | [PDF, 64 pages](reports/academic-quality-ranking-framework-2026.pdf) | [academic-quality-framework-2026](academic-quality-framework-2026/README.md) |
 | **Administrative Quality Ranking of Indian Universities 2026**: leadership, openness, international standing, finance, innovation and research | [PDF, 45 pages](reports/administrative-quality-ranking-2026.pdf) | [administrative-quality-ranking-2026](administrative-quality-ranking-2026/README.md) |
 
 **The research quality rating can be checked paper by paper.** Every paper, the script and the calculation are public. [How it works](keralam-colleges-2026/research-quality/README.md).
@@ -19,11 +19,11 @@ This repository holds two independent data-driven rankings of higher education i
 
 | Ranking | First three, with scores out of 100 |
 | --- | --- |
-| [Engineering colleges in Keralam](academic-quality-framework-2026/csv/01-college-ratings.csv), 130 rated | College of Engineering Trivandrum (67.1), TKM College of Engineering (64.0), Amal Jyothi College of Engineering, Kanjirappally (53.6) |
-| [**Every Keralam college and its standing**](academic-quality-framework-2026/KERALAM-COLLEGES.md) | The full list, by rank and by district |
 | [Engineering institutions in India](academic-quality-framework-2026/csv/03-india-engineering-ratings.csv), 490 rated | IIT Bombay (82.7), IIT Madras (81.9), IIT Delhi (81.1) |
 | [Research institutions in India](academic-quality-framework-2026/csv/29-national-research-ranking.csv), 1,006 rated | ICRISAT (74.2), IIT Kharagpur (72.4), IIT Delhi (70.1) |
 | [Administrative quality](administrative-quality-ranking-2026/csv/01-all-universities.csv), 356 ranked of 1,470 | IIIT Hyderabad (82.7), IIT Kharagpur (78.0), IIT Delhi (74.9) |
+
+**Keralam colleges are rated, not ranked.** [Every Keralam college and its rating](academic-quality-framework-2026/KERALAM-COLLEGES.md) lists them from A to Z, from 1 to 5 in ten areas.
 
 The rankings answer different questions, so the same institution can stand high in one and low in another.
 
@@ -40,8 +40,8 @@ The rankings answer different questions, so the same institution can stand high 
 - Many figures are declared by the institutions themselves, and only two were compared with annual accounts.
 - A low score or a missing rank can mean that little evidence was found.
 - Retractions do not prove wrongdoing.
-- The academic study counted too few NBA courses for 17 Keralam colleges, so their scores and ranks there are probably too low. The new directory uses the corrected counts. [Details](academic-quality-framework-2026/README.md#limits).
-- Two more errors are known in the academic study: Mahatma Gandhi University is too high in the India innovation ranking, and the national research ranks of the University of Rajasthan and the Central University of Rajasthan may be wrong. [Details](academic-quality-framework-2026/README.md#limits).
+- Version 2 of the academic study, of 28 December 2026, corrected the NBA counts and replaced college ranks with ratings. [What changed](academic-quality-framework-2026/README.md#version-2-28-december-2026).
+- Two errors are known in the academic study: Mahatma Gandhi University is too high in the India innovation ranking, and the national research ranks of the University of Rajasthan and the Central University of Rajasthan may be wrong. [Details](academic-quality-framework-2026/README.md#limits).
 
 If you find a mistake, please open an issue with a link to the correct source.
 
@@ -49,4 +49,4 @@ If you find a mistake, please open an issue with a link to the correct source.
 
 The main sources are the University Grants Commission register, the National Institutional Ranking Framework (NIRF) and the returns institutions publish for it, OpenAlex, Retraction Watch, the National Board of Accreditation, Keralam entrance and exam results, the Indian patent database, annual accounts, university websites and Wikipedia. The method tables and reports give the links.
 
-Source data stays under the terms of its publisher. The photographs in the academic report are from Wikimedia Commons, under the licences credited on its page 29. No licence has been chosen for the rest of this repository yet.
+Source data stays under the terms of its publisher. The photographs in the academic report are from Wikimedia Commons, under the licences credited on its page 31. No licence has been chosen for the rest of this repository yet.
