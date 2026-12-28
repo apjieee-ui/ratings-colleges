@@ -12,6 +12,7 @@ This study rates engineering colleges, research institutions, subjects, innovati
 - **Ratings, not ranks.** The 130 Keralam colleges have ratings from 1 to 5 in ten areas and one overall rating with a range. They are listed from A to Z. These are the same ratings as in the [Keralam directory](../keralam-colleges-2026/README.md).
 - **Missing data no longer counts against a college.** An area without data is not rated.
 - **NBA counts corrected.** The full register was read again. Counts changed for 18 of the 130 colleges, 52 courses and 47 of the 490 institutions in the India list.
+- **Retraction rule unchanged.** Each retracted paper still removes 100 papers from the count, and up to 0.75 is taken off the overall rating.
 - **Counts beside rates.** [42-counts-behind-the-rates.csv](csv/42-counts-behind-the-rates.csv) gives the numbers behind each rate.
 - **Still ranked:** the India list, courses, subjects, research, innovation and master's programmes.
 - [Version 1](version-1/README.md) is kept for reference.
@@ -106,7 +107,7 @@ Every index that adds weighted marks has these limits. NIRF and other national r
 
 - **Many figures are missing.** An area without data is not rated, and 69 colleges have only a provisional rating. The India list still gives a low default, so a low score there can mean that little was published.
 - **The India list may leave some out.** At least ten institutions outside Keralam that now hold a valid Tier I accreditation are not among the 490.
-- **Retractions count twice for a college,** in research quality and as a deduction. [43-retraction-rule-test.csv](csv/43-retraction-rule-test.csv) shows what counting them once, by share of papers, would do.
+- **Retractions count twice for a college,** in research quality and as a deduction. This is a deliberate choice, reviewed and kept on 28 December 2026. [43-retraction-rule-test.csv](csv/43-retraction-rule-test.csv) shows what counting them once, by share of papers, would do.
 - **The retraction rule is severe for small colleges.** One retraction can remove more papers than a college published. Retractions do not prove wrongdoing.
 - **Mahatma Gandhi University is placed too high in the India innovation ranking.** The table uses income the university declared, and its annual accounts show far less.
 - **The University of Rajasthan and the Central University of Rajasthan may be ranked wrongly** in the National research ranking, because OpenAlex mixes their papers.

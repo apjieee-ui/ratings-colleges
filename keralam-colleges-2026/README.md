@@ -31,7 +31,7 @@ Each area is rated from 1 to 5. The overall rating is their weighted average. No
 - An area without data is not rated and does not count against the college.
 - The overall rating is firm when the rated areas carry 60% of the weight or more (58 institutions), and provisional between 36% and 60% (69 institutions). The other 37 have no overall rating.
 - Every overall rating has a range beside it, which shows how much it depends on the weights. Each weight is moved at random between half and double its value, 5,000 times, and the range holds the middle 90% of the results. College of Engineering Trivandrum, for example, is rated 4.3, with a range of 4.1 to 4.5. The range does not cover missing or wrong data. If two ranges overlap, a small gap between the ratings may mean little.
-- Up to 0.75 is taken off for retracted papers, weighted by the published reason. A retraction does not prove wrongdoing.
+- Each retracted paper removes 100 papers from the count used for research quality. Up to 0.75 is also taken off the overall rating, weighted by the published reason. This double effect is a deliberate choice. [What counting once would do](../academic-quality-framework-2026/csv/43-retraction-rule-test.csv). A retraction does not prove wrongdoing.
 
 **Worked example.** A college rated 4 for exam results (weight 14), 3 for accreditation (12), 4 for intake (10) and 2 for clubs and awards (4) has rated areas worth 40%. Its overall rating is (4×14 + 3×12 + 4×10 + 2×4) ÷ 40 = 3.5, marked provisional.
 
