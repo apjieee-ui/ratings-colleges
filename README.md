@@ -7,7 +7,7 @@ This repository holds two independent data-driven rankings of higher education i
 
 | Study | Report | Data and explanation |
 | --- | --- | --- |
-| **Engineering Colleges and Universities of Keralam 2026**: one page for each of 164 institutions, with ratings in ten areas and an overall rating | [PDF, 196 pages](reports/keralam-colleges-2026.pdf) | [keralam-colleges-2026](keralam-colleges-2026/README.md) |
+| **Engineering Colleges and Universities of Keralam 2026**: one page for each of 164 institutions, with ratings in ten areas and an overall rating with its range | [PDF, 196 pages](reports/keralam-colleges-2026.pdf) | [keralam-colleges-2026](keralam-colleges-2026/README.md) |
 | **Academic Quality Ranking Framework 2026 (Keralam Focus)**: engineering colleges, research, subjects, innovation and postgraduate programmes | [PDF, 63 pages](reports/academic-quality-ranking-framework-2026.pdf) | [academic-quality-framework-2026](academic-quality-framework-2026/README.md) |
 | **Administrative Quality Ranking of Indian Universities 2026**: leadership, openness, international standing, finance, innovation and research | [PDF, 45 pages](reports/administrative-quality-ranking-2026.pdf) | [administrative-quality-ranking-2026](administrative-quality-ranking-2026/README.md) |
 

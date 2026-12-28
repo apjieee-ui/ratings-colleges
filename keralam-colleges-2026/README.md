@@ -30,16 +30,19 @@ Each area is rated from 1 to 5. The overall rating is their weighted average. No
 - The steps between ratings are fixed, so one college can rise without another falling. They are in [02-ratings-by-area](csv/02-ratings-by-area.csv) and [03-rating-method](csv/03-rating-method.csv).
 - An area without data is not rated and does not count against the college.
 - The overall rating is firm when the rated areas carry 60% of the weight or more (58 institutions), and provisional between 36% and 60% (69 institutions). The other 37 have no overall rating.
+- Every overall rating has a range beside it, which shows how much it depends on the weights. Each weight is moved at random between half and double its value, 5,000 times, and the range holds the middle 90% of the results. College of Engineering Trivandrum, for example, is rated 4.3, with a range of 4.1 to 4.5. The range does not cover missing or wrong data. If two ranges overlap, a small gap between the ratings may mean little.
 - Up to 0.75 is taken off for retracted papers, weighted by the published reason. A retraction does not prove wrongdoing.
 
 **Worked example.** A college rated 4 for exam results (weight 14), 3 for accreditation (12), 4 for intake (10) and 2 for clubs and awards (4) has rated areas worth 40%. Its overall rating is (4×14 + 3×12 + 4×10 + 2×4) ÷ 40 = 3.5, marked provisional.
+
+**Check it yourself.** [rating_range.py](rating_range.py) works out every overall rating and range again from the CSV files. It needs only Python 3.
 
 ## Files
 
 | File | What it holds | Rows |
 | --- | --- | --- |
-| [01-institutions.csv](csv/01-institutions.csv) | One row for each institution: what it offers best, ratings, seats, closing ranks, approvals, papers | 164 |
-| [02-ratings-by-area.csv](csv/02-ratings-by-area.csv) | Rating, score and key figure for each of the ten areas, and the overall rating | 164 |
+| [01-institutions.csv](csv/01-institutions.csv) | One row for each institution: what it offers best, ratings with their range, seats, closing ranks, approvals, papers | 164 |
+| [02-ratings-by-area.csv](csv/02-ratings-by-area.csv) | Rating, score and key figure for each of the ten areas, the overall rating and its range | 164 |
 | [03-rating-method.csv](csv/03-rating-method.csv) | Weight and fixed steps for each area | 10 |
 | [04-research-quality.csv](csv/04-research-quality.csv) | Research rating and its three measures for each institution | 164 |
 | [05-retracted-papers.csv](csv/05-retracted-papers.csv) | Every retracted paper counted, with the notice where one is registered | 132 |
