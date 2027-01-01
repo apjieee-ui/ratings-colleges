@@ -5,7 +5,15 @@
 
 This study rates engineering colleges, research institutions, subjects, innovation and postgraduate programmes. It is an independent data-driven ranking. It is not an official one, and its weights are a judgement.
 
-[Read the illustrated report (64 pages)](../reports/academic-quality-ranking-framework-2026.pdf) or open the [Excel workbook](Academic%20Quality%20Ranking%20Framework%202026%20%28Keralam%20Focus%29.xlsx).
+[Read the illustrated report (68 pages)](../reports/academic-quality-ranking-framework-2026.pdf) or open the [Excel workbook](Academic%20Quality%20Ranking%20Framework%202026%20%28Keralam%20Focus%29.xlsx).
+
+## Version 2.1, 1 January 2027
+
+- **Districts compared.** Pages 14 to 17 of the report compare the 14 districts on four separate measures: B.Tech places, graduates, pass rate, and the share of students in colleges rated 3 or more. There is no combined district score.
+- **Main finding.** For every 1,000 young people of one age, KTU colleges in Ernakulam produce 88 B.Tech graduates and those in Malappuram 5. The average for Keralam is 33. Most of the gap is in places, not in pass rates.
+- **Read with care.** The figures show where colleges are, not where students come from. They leave out NIT Calicut, which would lift Kozhikode from 11 to 34. The report lists the other limits.
+- **Figures.** [44-districts.csv](csv/44-districts.csv) has them all. This table is not in the Excel workbook.
+- No college rating or national rank has changed.
 
 ## Version 2, 28 December 2026
 
@@ -65,7 +73,7 @@ The **India list** still ranks 490 institutions on a score out of 100, from elev
 | Deduction for 3 retracted papers | | | | −0.06 |
 | **Overall rating** | | | | **4.3**, range 4.1 to 4.5 |
 
-The evidence behind each line is on page 26 of the report, and the raw figures are in the [Evidence table](csv/19-evidence.csv).
+The evidence behind each line is on page 30 of the report, and the raw figures are in the [Evidence table](csv/19-evidence.csv).
 
 ## Merging two colleges
 
@@ -163,3 +171,4 @@ In the tables, "My setting" marks a value the authors chose. "Your rule" marks t
 | [41-college-rating-method.csv](csv/41-college-rating-method.csv) | Weights, steps and rules of the college ratings | 14 |
 | [42-counts-behind-the-rates.csv](csv/42-counts-behind-the-rates.csv) | Counts behind each rate, for checking or merging | 130 |
 | [43-retraction-rule-test.csv](csv/43-retraction-rule-test.csv) | Overall ratings if each retraction counted once | 37 |
+| [44-districts.csv](csv/44-districts.csv) | The 14 districts and the state total: places, graduates, pass rate and population | 15 |

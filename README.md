@@ -8,7 +8,7 @@ This repository holds two independent data-driven rankings of higher education i
 | Study | Report | Data and explanation |
 | --- | --- | --- |
 | **Engineering Colleges and Universities of Keralam 2026**: one page for each of 164 institutions, with ratings in ten areas and an overall rating with its range | [PDF, 196 pages](reports/keralam-colleges-2026.pdf) | [keralam-colleges-2026](keralam-colleges-2026/README.md) |
-| **Academic Quality Ranking Framework 2026 (Keralam Focus)**: ratings of engineering colleges, and rankings of research, subjects, innovation and postgraduate programmes. Version 2 | [PDF, 64 pages](reports/academic-quality-ranking-framework-2026.pdf) | [academic-quality-framework-2026](academic-quality-framework-2026/README.md) |
+| **Academic Quality Ranking Framework 2026 (Keralam Focus)**: ratings of engineering colleges, and rankings of research, subjects, innovation and postgraduate programmes, and a comparison of the 14 districts. Version 2.1 | [PDF, 68 pages](reports/academic-quality-ranking-framework-2026.pdf) | [academic-quality-framework-2026](academic-quality-framework-2026/README.md) |
 | **Administrative Quality Ranking of Indian Universities 2026**: leadership, openness, international standing, finance, innovation and research | [PDF, 45 pages](reports/administrative-quality-ranking-2026.pdf) | [administrative-quality-ranking-2026](administrative-quality-ranking-2026/README.md) |
 
 **The research quality rating can be checked paper by paper.** Every paper, the script and the calculation are public. [How it works](keralam-colleges-2026/research-quality/README.md).
@@ -49,4 +49,4 @@ If you find a mistake, please open an issue with a link to the correct source.
 
 The main sources are the University Grants Commission register, the National Institutional Ranking Framework (NIRF) and the returns institutions publish for it, OpenAlex, Retraction Watch, the National Board of Accreditation, Keralam entrance and exam results, the Indian patent database, annual accounts, university websites and Wikipedia. The method tables and reports give the links.
 
-Source data stays under the terms of its publisher. The photographs in the academic report are from Wikimedia Commons, under the licences credited on its page 31. No licence has been chosen for the rest of this repository yet.
+Source data stays under the terms of its publisher. The photographs in the academic report are from Wikimedia Commons, under the licences credited on its page 35. Its district map uses boundaries by the [DataMeet India community](https://github.com/datameet/maps) (CC BY 2.5 IN). No licence has been chosen for the rest of this repository yet.
